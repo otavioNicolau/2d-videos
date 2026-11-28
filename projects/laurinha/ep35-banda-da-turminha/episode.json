@@ -1,0 +1,6667 @@
+{
+  "schema": "1.1",
+  "id": "ep35-banda-da-turminha",
+  "projeto": "laurinha/ep35-banda-da-turminha",
+  "title": "Banda da Turminha",
+  "logline": "Clipe de \"Banda da Turminha\" — num dia de chuva ninguém brinca lá fora; o Luisinho tem uma ideia, pega panela, colher, pente e uma garrafinha e chama a turma: nasce a BANDA DA TURMINHA. Refrão-desafio: 'banda da turminha! marcha, marcha, vem! toca você também!' (a criança marcha e toca junto). Ponte = comandos de música com o corpo (barriga tum, palma plá, pé pá, dedinho tic, joelho tá, bem rapidinho… e para: estátua!). Virada: a vovó traz o balde, o vovô a peneira, a banda cresce pela casa inteira… e o GATO, sem querer, pisa no teclado — plim! — e a Laurinha ri: 'gatinho, toca pra mim!'. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 167.2,
+    "fade_out": 0.6,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "LAURINHA",
+      "e Luisinho"
+    ]
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "pan": {
+      "character": "panelao"
+    },
+    "gtf": {
+      "character": "gato"
+    },
+    "vovo": {
+      "character": "vovo"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "nc0": {
+      "character": "nuvem"
+    },
+    "nc1": {
+      "character": "nuvem"
+    },
+    "pc": {
+      "character": "poca"
+    },
+    "formiguinha": {
+      "character": "formiguinha"
+    },
+    "joaninha": {
+      "character": "joaninha"
+    },
+    "pan2": {
+      "character": "panelao"
+    },
+    "gato": {
+      "character": "gato"
+    },
+    "pan3": {
+      "character": "panelao"
+    },
+    "gt9": {
+      "character": "gato"
+    },
+    "bal": {
+      "character": "baldinho"
+    },
+    "vovozinho": {
+      "character": "vovozinho"
+    },
+    "tec2": {
+      "character": "teclado_inst"
+    },
+    "tec3": {
+      "character": "teclado_inst"
+    },
+    "gt2": {
+      "character": "gato"
+    },
+    "tec4": {
+      "character": "teclado_inst"
+    },
+    "gt3": {
+      "character": "gato"
+    },
+    "gt0": {
+      "character": "gato"
+    },
+    "nv": {
+      "character": "nuvem"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "mamae": {
+      "character": "mamae"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "gt4": {
+      "character": "gato"
+    },
+    "pan5": {
+      "character": "panelao"
+    },
+    "tec5": {
+      "character": "teclado_inst"
+    },
+    "gt5": {
+      "character": "gato"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": "storyboard aprovado pelo usuário em 27/11"
+  },
+  "scenes": [
+    {
+      "id": "s01_intro",
+      "title": "Banda da turminha! Zum, zum!",
+      "duration": 5.5333,
+      "description": "Banda da turminha! Zum, zum!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 5.533,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 927.8,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 5.533,
+              "style": "marcha"
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1672.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 5.433,
+              "style": "marcha"
+            }
+          ]
+        }
+      },
+      "props": {
+        "pan": {
+          "start": {
+            "x": 1300.0,
+            "y": 950,
+            "z": 4,
+            "depth": 0.51
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 5.47,
+              "pose": {
+                "treme": 12.17
+              },
+              "ease": "linear",
+              "in": 5.44
+            }
+          ]
+        },
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 5.47,
+              "pose": {
+                "rabo": 8.29
+              },
+              "ease": "linear",
+              "in": 5.44
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.4,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 3.32,
+          "text": "ZUM, ZUM!",
+          "dur": 1.8,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 4.62
+        }
+      ]
+    },
+    {
+      "id": "s02_intro",
+      "title": "Banda da turminha!",
+      "duration": 1.7667,
+      "description": "Banda da turminha!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 1.767,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1175.9,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 1.767,
+              "style": "bracos"
+            }
+          ]
+        }
+      },
+      "props": {
+        "pan": {
+          "start": {
+            "x": 1424.1,
+            "y": 950,
+            "z": 4,
+            "depth": 0.612
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.71,
+              "pose": {
+                "treme": 3.89
+              },
+              "ease": "linear",
+              "in": 1.68
+            }
+          ]
+        },
+        "gtf": {
+          "start": {
+            "x": 890.6,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.71,
+              "pose": {
+                "rabo": 2.66
+              },
+              "ease": "linear",
+              "in": 1.68
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "TUM, TUM!",
+          "dur": 1.567,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 1.427
+        }
+      ]
+    },
+    {
+      "id": "s03_intro",
+      "title": "Laurinha e Luisinho!",
+      "duration": 3.8,
+      "description": "Laurinha e Luisinho!",
+      "background": "danca_raios_amarelo",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.8,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 640,
+            "y": 1010,
+            "turn": 0.25,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.785
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "wave",
+              "dur": 3.7
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1280,
+            "y": 1010,
+            "turn": -0.25,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.785
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "wave",
+              "dur": 3.6
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "LAURINHA E LUISINHO!",
+          "dur": 1.8,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 3.787
+        }
+      ]
+    },
+    {
+      "id": "s04_intro",
+      "title": "a banda na sala",
+      "duration": 5.5333,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 5.533,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.04,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1567.1,
+            "y": 930,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "baqueta_a4",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1,
+            "holding_f": "baqueta_a4"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_bateria_a4",
+              "dur": 5.533
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1008.8,
+            "y": 930,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_teclado",
+              "dur": 5.533
+            }
+          ]
+        },
+        "vovo": {
+          "start": {
+            "x": 2001.3,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 5.533,
+              "style": "balanco"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bat": {
+          "start": {
+            "x": 1567.1,
+            "y": 940,
+            "z": 4,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "kit_a4",
+              "dur": 5.533
+            }
+          ]
+        },
+        "tec": {
+          "start": {
+            "x": 1008.8,
+            "y": 940,
+            "z": 4,
+            "depth": 1.054
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 5.493,
+              "pose": {
+                "tecla": 11.1
+              },
+              "ease": "linear",
+              "in": 5.463
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ]
+    },
+    {
+      "id": "s05_verso",
+      "title": "Choveu a tarde inteira,",
+      "duration": 3.5334,
+      "description": "Choveu a tarde inteira,",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.533,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "nc0": {
+          "start": {
+            "x": 989.9,
+            "y": 360,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 989.9
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "queda": 7.06
+              },
+              "ease": "linear",
+              "in": 3.44
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "x": 1089.1
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        },
+        "nc1": {
+          "start": {
+            "x": 1362.0,
+            "y": 400,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 1362.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "queda": 7.06
+              },
+              "ease": "linear",
+              "in": 3.44
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "x": 1461.3
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        },
+        "pc": {
+          "start": {
+            "x": 1517.1,
+            "y": 960,
+            "z": 1,
+            "depth": 0.765
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {},
+              "ease": "step"
+            },
+            {
+              "t": 1.76,
+              "pose": {
+                "splash": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "CHOVEU A TARDE INTEIRA…",
+          "dur": 1.8,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_cima",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s06_verso",
+      "title": "Ninguém brincou lá fora,",
+      "duration": 3.5666,
+      "description": "Ninguém brincou lá fora,",
+      "background": "plano_rua",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.567,
+            "x": 1500,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 989.9,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "sad",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "sombrinha",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1424.1,
+              "dur": 3.47
+            }
+          ]
+        }
+      },
+      "props": {
+        "nc0": {
+          "start": {
+            "x": 1002.3,
+            "y": 360,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 927.8
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.51,
+              "pose": {
+                "queda": 7.14
+              },
+              "ease": "linear",
+              "in": 3.48
+            },
+            {
+              "t": 3.51,
+              "pose": {
+                "x": 1027.1
+              },
+              "ease": "linear",
+              "in": 3.48
+            }
+          ]
+        },
+        "nc1": {
+          "start": {
+            "x": 1374.4,
+            "y": 400,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 1300.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.51,
+              "pose": {
+                "queda": 7.14
+              },
+              "ease": "linear",
+              "in": 3.48
+            },
+            {
+              "t": 3.51,
+              "pose": {
+                "x": 1399.2
+              },
+              "ease": "linear",
+              "in": 3.48
+            }
+          ]
+        },
+        "pc": {
+          "start": {
+            "x": 1548.1,
+            "y": 960,
+            "z": 1,
+            "depth": 0.765
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {},
+              "ease": "step"
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "splash": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "NINGUÉM BRINCOU LÁ FORA!",
+          "dur": 1.8,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 2.713
+        }
+      ]
+    },
+    {
+      "id": "s07_verso",
+      "title": "O Luisinho teve uma ideia:",
+      "duration": 2.7,
+      "description": "O Luisinho teve uma ideia:",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 2.7,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "sly",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "pensar",
+              "dur": 2.7
+            },
+            {
+              "t": 1.97,
+              "do": "cheguei",
+              "dur": 0.73
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.64,
+              "pose": {
+                "rabo": 4.05
+              },
+              "ease": "linear",
+              "in": 2.61
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 1.97,
+          "text": "UMA IDEIA!",
+          "dur": 0.73,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.147,
+          "to": 2.567
+        }
+      ]
+    },
+    {
+      "id": "s08_verso",
+      "title": "\"Vamos fazer uma banda agora!\"",
+      "duration": 4.4,
+      "description": "\"Vamos fazer uma banda agora!\"",
+      "layout": "diagonal",
+      "panels": [
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 357.7,
+                "zoom": 1.6
+              },
+              {
+                "t": 4.4,
+                "x": 1300,
+                "y": 357.7,
+                "zoom": 1.68,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "luisinho": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "happy",
+                "z": 3,
+                "depth": 1.7
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.1,
+                  "do": "apontar_camera",
+                  "dur": 4.3
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 640,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": 1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 4.34,
+                  "pose": {
+                    "rabo": 6.6
+                  },
+                  "ease": "linear",
+                  "in": 4.31
+                }
+              ]
+            }
+          },
+          "sing": [
+            {
+              "who": "luisinho",
+              "from": 0.287,
+              "to": 4.187
+            }
+          ]
+        },
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 357.7,
+                "zoom": 1.6
+              },
+              {
+                "t": 4.4,
+                "x": 1300,
+                "y": 357.7,
+                "zoom": 1.68,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "laurinha": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "joy",
+                "z": 3,
+                "depth": 1.7
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 1.76,
+                  "do": "zum",
+                  "dur": 2.64
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 640,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": 1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 4.34,
+                  "pose": {
+                    "rabo": 6.6
+                  },
+                  "ease": "linear",
+                  "in": 4.31
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s09_verso",
+      "title": "Pegou panela e colher,",
+      "duration": 3.1,
+      "description": "Pegou panela e colher,",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.1,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1144.9,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "take",
+              "dur": 2.9
+            },
+            {
+              "t": 1.55,
+              "do": "dance",
+              "dur": 1.55,
+              "style": "bracos"
+            }
+          ]
+        }
+      },
+      "props": {
+        "pan": {
+          "start": {
+            "x": 1486.1,
+            "y": 950,
+            "z": 4,
+            "depth": 0.578
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.04,
+              "pose": {
+                "treme": 6.82
+              },
+              "ease": "linear",
+              "in": 3.01
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "PEGOU PANELA E COLHER…",
+          "dur": 1.8,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.147,
+          "to": 2.247
+        }
+      ]
+    },
+    {
+      "id": "s10_verso",
+      "title": "Um pente e uma garrafinha,",
+      "duration": 3.5667,
+      "description": "Um pente e uma garrafinha,",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 3.567,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1,
+            "holding_f": "garrafinha"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.567,
+              "style": "cintura"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "UM PENTE E UMA GARRAFINHA!",
+          "dur": 1.8,
+          "color": "rosa",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s11_verso",
+      "title": "E chamou todo mundo:",
+      "duration": 3.5333,
+      "description": "E chamou todo mundo:",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.533,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 958.8,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "wave",
+              "dur": 3.433
+            }
+          ]
+        },
+        "formiguinha": {
+          "start": {
+            "x": 1982.3,
+            "y": 930,
+            "turn": -0.4,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "run",
+              "to_x": 1517.1,
+              "dur": 3.43
+            }
+          ]
+        },
+        "joaninha": {
+          "start": {
+            "x": 2106.4,
+            "y": 930,
+            "turn": -0.4,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "run",
+              "to_x": 1765.2,
+              "dur": 3.23
+            }
+          ]
+        }
+      },
+      "props": {
+        "nc0": {
+          "start": {
+            "x": 1300.0,
+            "y": 360,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 1300.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "queda": 7.06
+              },
+              "ease": "linear",
+              "in": 3.44
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "x": 1399.2
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        },
+        "nc1": {
+          "start": {
+            "x": 1672.2,
+            "y": 400,
+            "z": 1,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "cinza": 1.0,
+                "chove": 1.0,
+                "queda": 0.0,
+                "x": 1672.2
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "queda": 7.06
+              },
+              "ease": "linear",
+              "in": 3.44
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "x": 1771.4
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "E CHAMOU TODO MUNDO!",
+          "dur": 1.8,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.16,
+          "to": 3.06
+        }
+      ]
+    },
+    {
+      "id": "s12_verso",
+      "title": "\"Vem tocar, turminha!\"",
+      "duration": 4.4334,
+      "description": "\"Vem tocar, turminha!\"",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 4.433,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 927.8,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 4.433,
+              "style": "marcha"
+            }
+          ]
+        },
+        "formiguinha": {
+          "start": {
+            "x": 1672.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 4.333,
+              "style": "festa"
+            }
+          ]
+        }
+      },
+      "props": {
+        "pan": {
+          "start": {
+            "x": 1300.0,
+            "y": 950,
+            "z": 4,
+            "depth": 0.51
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.37,
+              "pose": {
+                "treme": 9.75
+              },
+              "ease": "linear",
+              "in": 4.34
+            }
+          ]
+        },
+        "gtf": {
+          "start": {
+            "x": 890.6,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.37,
+              "pose": {
+                "rabo": 6.64
+              },
+              "ease": "linear",
+              "in": 4.34
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "VEM TOCAR, TURMINHA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s13_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.5333,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1200,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.533,
+            "x": 1450,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 889.9,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1138.0,
+              "dur": 3.43
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1386.1,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1634.2,
+              "dur": 3.43
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1665.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "rabo": 5.29
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.79,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.94,
+          "text": "MARCHA, MARCHA, VEM!",
+          "dur": 1.593,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.033,
+          "to": 3.523
+        },
+        {
+          "who": "luisinho",
+          "from": 0.033,
+          "to": 3.523
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_esq",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s14_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.9667,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "danca_xadrez_laranja",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.967,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 380,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.967,
+              "style": "marcha"
+            }
+          ]
+        },
+        "formiguinha": {
+          "start": {
+            "x": 960,
+            "y": 1010,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "dance",
+              "dur": 3.917,
+              "style": "festa"
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1540,
+            "y": 1010,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 3.867,
+              "style": "marcha"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 2.16,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.8,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.2,
+          "to": 3.66
+        },
+        {
+          "who": "luisinho",
+          "from": 0.2,
+          "to": 3.66
+        }
+      ]
+    },
+    {
+      "id": "s15_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.5333,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "layout": "vertical",
+      "panels": [
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.45
+              },
+              {
+                "t": 3.533,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.52,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "luisinho": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "happy",
+                "z": 3,
+                "depth": 1.7,
+                "holding": "colher",
+                "hand_n_x": -110,
+                "hand_n_y": 20,
+                "hand_n_bend": 0.5,
+                "paw_n": 1
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.0,
+                  "do": "dance",
+                  "dur": 3.533,
+                  "style": "bracos"
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 1950,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.47,
+                  "pose": {
+                    "rabo": 5.29
+                  },
+                  "ease": "linear",
+                  "in": 3.44
+                }
+              ]
+            }
+          },
+          "sing": [
+            {
+              "who": "luisinho",
+              "from": 0.173,
+              "to": 3.273
+            }
+          ]
+        },
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 700,
+                "zoom": 1.9
+              },
+              {
+                "t": 3.533,
+                "x": 1300,
+                "y": 700,
+                "zoom": 2.05,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {},
+          "props": {
+            "pan2": {
+              "start": {
+                "x": 1300,
+                "y": 950,
+                "z": 4,
+                "depth": 0.85
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "tampa": 0.0,
+                    "cheio": 0.0,
+                    "fogo": 0.0,
+                    "ploc": 0.0,
+                    "chama": 0.0,
+                    "treme": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.47,
+                  "pose": {
+                    "treme": 7.77
+                  },
+                  "ease": "linear",
+                  "in": 3.44
+                }
+              ]
+            },
+            "gtf": {
+              "start": {
+                "x": 1950,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.47,
+                  "pose": {
+                    "rabo": 5.29
+                  },
+                  "ease": "linear",
+                  "in": 3.44
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s16_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.5333,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 3.533,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.533,
+              "style": "marcha"
+            },
+            {
+              "t": 1.44,
+              "do": "apontar_camera",
+              "dur": 2.093
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 890.6,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.47,
+              "pose": {
+                "rabo": 5.29
+              },
+              "ease": "linear",
+              "in": 3.44
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 1.54,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.8,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.18,
+          "to": 3.24
+        }
+      ]
+    },
+    {
+      "id": "s17_intervalo",
+      "title": "Zum-zum, que massa!",
+      "duration": 3.4334,
+      "description": "Zum-zum, que massa! / Laurinha e Luisinho!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 3.433,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1039.5,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "zum",
+              "dur": 3.333
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1560.5,
+            "y": 930,
+            "turn": -0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.4,
+              "do": "cheguei",
+              "dur": 3.033
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.37,
+              "pose": {
+                "rabo": 5.15
+              },
+              "ease": "linear",
+              "in": 3.34
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "ZUM, ZUM, QUE MASSA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 3.423
+        }
+      ],
+      "transition_in": {
+        "type": "giro",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s18_intervalo",
+      "title": "a banda na sala",
+      "duration": 4.5,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 4.5,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.04,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1567.1,
+            "y": 930,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "baqueta_a4",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1,
+            "holding_f": "baqueta_a4"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_bateria_a4",
+              "dur": 4.5
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1008.8,
+            "y": 930,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_teclado",
+              "dur": 4.5
+            }
+          ]
+        },
+        "vovo": {
+          "start": {
+            "x": 2001.3,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 4.5,
+              "style": "balanco"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bat": {
+          "start": {
+            "x": 1567.1,
+            "y": 940,
+            "z": 4,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "kit_a4",
+              "dur": 4.5
+            }
+          ]
+        },
+        "tec": {
+          "start": {
+            "x": 1008.8,
+            "y": 940,
+            "z": 4,
+            "depth": 1.054
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.46,
+              "pose": {
+                "tecla": 9.0
+              },
+              "ease": "linear",
+              "in": 4.43
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ]
+    },
+    {
+      "id": "s19_intervalo",
+      "title": "o gato vem ver a banda",
+      "duration": 2.1666,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 2.167,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1051.9,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 2.167,
+              "style": "bracos"
+            }
+          ]
+        }
+      },
+      "props": {
+        "gato": {
+          "start": {
+            "x": 1517.1,
+            "y": 960,
+            "z": 4,
+            "depth": 1.19
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "y": 960,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "aceno": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.4,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.8,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 2.11,
+              "pose": {
+                "rabo": 3.25
+              },
+              "ease": "linear",
+              "in": 2.08
+            }
+          ]
+        },
+        "pan3": {
+          "start": {
+            "x": 1207.0,
+            "y": 950,
+            "z": 4,
+            "depth": 0.51
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.11,
+              "pose": {
+                "treme": 4.77
+              },
+              "ease": "linear",
+              "in": 2.08
+            }
+          ]
+        },
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.11,
+              "pose": {
+                "rabo": 3.25
+              },
+              "ease": "linear",
+              "in": 2.08
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s20_ponte",
+      "title": "Bate na barriga: tum, tum!",
+      "duration": 2.1667,
+      "description": "Bate na barriga: tum, tum!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 2.167,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "tocar",
+              "dur": 2.067,
+              "parte": "barriga"
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.11,
+              "pose": {
+                "rabo": 3.25
+              },
+              "ease": "linear",
+              "in": 2.08
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BATE NA BARRIGA: TUM, TUM!",
+          "dur": 1.8,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.327,
+          "to": 2.157
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_esq",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s21_ponte",
+      "title": "Bate palma: plá, plá!",
+      "duration": 1.7333,
+      "description": "Bate palma: plá, plá!",
+      "background": "danca_bolinhas_amarelo",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 1.733,
+            "x": 960,
+            "y": 540.0,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 960,
+            "y": 1010,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.87
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 1.733,
+              "style": "palmas"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BATE PALMA: PLÁ, PLÁ!",
+          "dur": 1.633,
+          "color": "laranja",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s22_ponte",
+      "title": "Bate o pé no chão: pá, pá!",
+      "duration": 1.7667,
+      "description": "Bate o pé no chão: pá, pá!",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 1.767,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1051.9,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 1.767,
+              "style": "pezinho"
+            }
+          ]
+        },
+        "vovo": {
+          "start": {
+            "x": 1672.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 1.667,
+              "style": "pezinho"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BATE O PÉ NO CHÃO: PÁ, PÁ!",
+          "dur": 1.667,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 1.757
+        }
+      ]
+    },
+    {
+      "id": "s23_ponte",
+      "title": "Agora todo mundo junto… já!",
+      "duration": 2.6333,
+      "description": "Agora todo mundo junto… já!",
+      "background": "danca_raios_laranja",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 2.633,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 560,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 2.633,
+              "style": "festa"
+            }
+          ]
+        },
+        "formiguinha": {
+          "start": {
+            "x": 960,
+            "y": 1010,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "dance",
+              "dur": 2.583,
+              "style": "festa"
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1360,
+            "y": 1010,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 2.533,
+              "style": "festa"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "TODO MUNDO JUNTO… JÁ!",
+          "dur": 1.8,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.14,
+          "to": 2.623
+        }
+      ]
+    },
+    {
+      "id": "s24_ponte",
+      "title": "E mais!",
+      "duration": 3.8667,
+      "description": "E mais! / Estala o dedinho: tic, tic!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 3.867,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "cheguei",
+              "dur": 3.767
+            },
+            {
+              "t": 1.74,
+              "do": "bacana",
+              "dur": 2.127
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.81,
+              "pose": {
+                "rabo": 5.8
+              },
+              "ease": "linear",
+              "in": 3.78
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E MAIS!",
+          "dur": 1.4,
+          "color": "verde",
+          "y": 170
+        },
+        {
+          "t": 1.55,
+          "text": "ESTALA O DEDINHO: TIC, TIC!",
+          "dur": 1.8,
+          "color": "azul",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s25_ponte",
+      "title": "Bate no joelho: tá, tá!",
+      "duration": 1.7667,
+      "description": "Bate no joelho: tá, tá!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 1.767,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1051.9,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "tocar",
+              "dur": 1.717,
+              "parte": "joelho"
+            }
+          ]
+        },
+        "joaninha": {
+          "start": {
+            "x": 1672.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "tocar",
+              "dur": 1.667,
+              "parte": "joelho"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BATE NO JOELHO: TÁ, TÁ!",
+          "dur": 1.667,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.26,
+          "to": 1.757
+        }
+      ]
+    },
+    {
+      "id": "s26_ponte",
+      "title": "Agora bem rapidinho…",
+      "duration": 2.6333,
+      "description": "Agora bem rapidinho…",
+      "layout": "vertical",
+      "panels": [
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.45
+              },
+              {
+                "t": 2.633,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.52,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "laurinha": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "happy",
+                "z": 3,
+                "depth": 1.7
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.0,
+                  "do": "dance",
+                  "dur": 2.633,
+                  "style": "twist"
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 1950,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 2.57,
+                  "pose": {
+                    "rabo": 3.94
+                  },
+                  "ease": "linear",
+                  "in": 2.54
+                }
+              ]
+            }
+          }
+        },
+        {
+          "background": "plano_cozinha",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.45
+              },
+              {
+                "t": 2.633,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.52,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "luisinho": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "happy",
+                "z": 3,
+                "depth": 1.7
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.0,
+                  "do": "dance",
+                  "dur": 2.633,
+                  "style": "twist"
+                }
+              ]
+            }
+          },
+          "sing": [
+            {
+              "who": "luisinho",
+              "from": 0.173,
+              "to": 2.623
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s27_ponte",
+      "title": "E para! Estátua já!",
+      "duration": 4.8,
+      "description": "E para! Estátua já!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 4.8,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 927.8,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "sly",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "estatua",
+              "dur": 4.6
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1672.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "sly",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.25,
+              "do": "estatua",
+              "dur": 4.55
+            }
+          ]
+        }
+      },
+      "props": {
+        "gt9": {
+          "start": {
+            "x": 1300.0,
+            "y": 960,
+            "z": 4,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "y": 960,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.0,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 4.74,
+              "pose": {
+                "rabo": 7.2
+              },
+              "ease": "linear",
+              "in": 4.71
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "E PARA! ESTÁTUA JÁ!",
+          "dur": 1.8,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.3,
+          "to": 3.5
+        }
+      ]
+    },
+    {
+      "id": "s28_verso",
+      "title": "A vovó trouxe um balde,",
+      "duration": 2.1333,
+      "description": "A vovó trouxe um balde,",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 2.133,
+            "x": 1450,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "vovo": {
+          "start": {
+            "x": 1051.9,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1331.0,
+              "dur": 2.03
+            }
+          ]
+        }
+      },
+      "props": {
+        "bal": {
+          "start": {
+            "x": 1517.1,
+            "y": 950,
+            "z": 4,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 0.0,
+                "vira": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "A VOVÓ TROUXE UM BALDE!",
+          "dur": 1.8,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "cortina",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s29_verso",
+      "title": "O vovô, uma peneira,",
+      "duration": 1.7667,
+      "description": "O vovô, uma peneira,",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 1.767,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "vovozinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "peneira",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 1.767,
+              "style": "balanco"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "O VOVÔ, UMA PENEIRA!",
+          "dur": 1.567,
+          "color": "laranja",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s30_verso",
+      "title": "E a banda foi crescendo",
+      "duration": 1.7,
+      "description": "E a banda foi crescendo",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1200,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 1.7,
+            "x": 1500,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 920.9,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 1.7,
+              "style": "marcha"
+            }
+          ]
+        },
+        "vovozinho": {
+          "start": {
+            "x": 1603.2,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "peneira",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 1.6,
+              "style": "balanco"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bal": {
+          "start": {
+            "x": 1789.3,
+            "y": 950,
+            "z": 4,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 0.0,
+                "vira": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "pan": {
+          "start": {
+            "x": 1355.1,
+            "y": 950,
+            "z": 4,
+            "depth": 0.476
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.64,
+              "pose": {
+                "treme": 3.74
+              },
+              "ease": "linear",
+              "in": 1.61
+            }
+          ]
+        },
+        "gtf": {
+          "start": {
+            "x": 1665.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.64,
+              "pose": {
+                "rabo": 2.55
+              },
+              "ease": "linear",
+              "in": 1.61
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "E A BANDA FOI CRESCENDO…",
+          "dur": 1.5,
+          "color": "verde",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s31_verso",
+      "title": "Pela casa inteira!",
+      "duration": 2.2,
+      "description": "Pela casa inteira!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 2.2,
+            "x": 1550,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 927.8,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1269.0,
+              "dur": 2.1
+            }
+          ]
+        },
+        "formiguinha": {
+          "start": {
+            "x": 648.7,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 958.8,
+              "dur": 2.1
+            }
+          ]
+        },
+        "joaninha": {
+          "start": {
+            "x": 1517.1,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1765.2,
+              "dur": 2.1
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "PELA CASA INTEIRA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.18,
+          "to": 2.0
+        }
+      ]
+    },
+    {
+      "id": "s32_verso",
+      "title": "Mas o gato, sem querer,",
+      "duration": 1.7,
+      "description": "Mas o gato, sem querer,",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 1.7,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 896.8,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.36
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "look_around",
+              "dur": 1.6
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1858.3,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.36
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "espreguicar",
+              "dur": 1.5
+            }
+          ]
+        }
+      },
+      "props": {
+        "tec": {
+          "start": {
+            "x": 1486.1,
+            "y": 940,
+            "z": 3,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {},
+              "ease": "step"
+            }
+          ]
+        },
+        "gato": {
+          "start": {
+            "x": 1269.0,
+            "y": 960,
+            "z": 4,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 960,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.64,
+              "pose": {
+                "rabo": 2.55
+              },
+              "ease": "linear",
+              "in": 1.61
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "MAS O GATO, SEM QUERER…",
+          "dur": 1.5,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 1.32
+        }
+      ]
+    },
+    {
+      "id": "s33_verso",
+      "title": "Pisou no teclado: plim!",
+      "duration": 0.8333,
+      "description": "Pisou no teclado: plim!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1550,
+            "y": 700,
+            "zoom": 1.8
+          },
+          {
+            "t": 0.833,
+            "x": 1550,
+            "y": 700,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "tec2": {
+          "start": {
+            "x": 1550.0,
+            "y": 940,
+            "z": 3,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.77,
+              "pose": {
+                "tecla": 1.7
+              },
+              "ease": "linear",
+              "in": 0.74
+            }
+          ]
+        },
+        "gato": {
+          "start": {
+            "x": 1550.0,
+            "y": 830,
+            "z": 5,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 830,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.1,
+              "pose": {
+                "y": 690.0
+              },
+              "ease": "out",
+              "in": 0.07
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "y": 830.0
+              },
+              "ease": "out",
+              "in": 0.27
+            },
+            {
+              "t": 0.77,
+              "pose": {
+                "rabo": 1.24
+              },
+              "ease": "linear",
+              "in": 0.74
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 1.06,
+          "text": "PLIM!",
+          "dur": 0.6,
+          "color": "azul",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s34_verso",
+      "title": "A Laurinha deu risada:",
+      "duration": 2.6,
+      "description": "A Laurinha deu risada:",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 2.6,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "laugh",
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.54,
+              "pose": {
+                "rabo": 3.9
+              },
+              "ease": "linear",
+              "in": 2.51
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "HA, HA, HA!",
+          "dur": 1.8,
+          "color": "rosa",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s35_verso",
+      "title": "\"Gatinho, toca pra mim!\"",
+      "duration": 3.9334,
+      "description": "\"Gatinho, toca pra mim!\"",
+      "layout": "diagonal",
+      "panels": [
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 377.2,
+                "zoom": 1.5
+              },
+              {
+                "t": 3.933,
+                "x": 1300,
+                "y": 377.2,
+                "zoom": 1.58,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "laurinha": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "joy",
+                "z": 3,
+                "depth": 1.7
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.1,
+                  "do": "apontar_camera",
+                  "dur": 3.833
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 640,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": 1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.87,
+                  "pose": {
+                    "rabo": 5.9
+                  },
+                  "ease": "linear",
+                  "in": 3.84
+                }
+              ]
+            }
+          }
+        },
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1550,
+                "y": 700,
+                "zoom": 1.7
+              },
+              {
+                "t": 3.933,
+                "x": 1550,
+                "y": 700,
+                "zoom": 1.8,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {},
+          "props": {
+            "tec3": {
+              "start": {
+                "x": 1550,
+                "y": 940,
+                "z": 3,
+                "depth": 0.935
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "tecla": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.87,
+                  "pose": {
+                    "tecla": 7.9
+                  },
+                  "ease": "linear",
+                  "in": 3.84
+                }
+              ]
+            },
+            "gt2": {
+              "start": {
+                "x": 1550,
+                "y": 830,
+                "z": 5,
+                "depth": 0.935
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "y": 830,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 0.4,
+                  "pose": {
+                    "miau": 1.0
+                  },
+                  "ease": "out"
+                },
+                {
+                  "t": 0.8,
+                  "pose": {
+                    "miau": 0.0
+                  },
+                  "ease": "out",
+                  "in": 0.37
+                },
+                {
+                  "t": 0.8,
+                  "pose": {
+                    "aceno": 1.0
+                  },
+                  "ease": "out"
+                },
+                {
+                  "t": 1.2,
+                  "pose": {
+                    "miau": 1.0
+                  },
+                  "ease": "out",
+                  "in": 0.37
+                },
+                {
+                  "t": 1.6,
+                  "pose": {
+                    "miau": 0.0
+                  },
+                  "ease": "out",
+                  "in": 0.37
+                },
+                {
+                  "t": 3.87,
+                  "pose": {
+                    "rabo": 5.9
+                  },
+                  "ease": "linear",
+                  "in": 3.84
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s36_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.9,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "background": "plano_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1200,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.9,
+            "x": 1450,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 889.9,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1138.0,
+              "dur": 3.8
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1386.1,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1634.2,
+              "dur": 3.8
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 2.15,
+          "text": "MARCHA, MARCHA, VEM!",
+          "dur": 1.75,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.273,
+          "to": 3.653
+        },
+        {
+          "who": "luisinho",
+          "from": 0.273,
+          "to": 3.653
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_dir",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s37_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.4666,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "danca_bolinhas_rosa",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.467,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 380,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.467,
+              "style": "marcha"
+            }
+          ]
+        },
+        "joaninha": {
+          "start": {
+            "x": 960,
+            "y": 1010,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "dance",
+              "dur": 3.417,
+              "style": "festa"
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1540,
+            "y": 1010,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 3.367,
+              "style": "marcha"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.54,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.69,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.777,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.193,
+          "to": 3.053
+        },
+        {
+          "who": "laurinha",
+          "from": 0.193,
+          "to": 3.053
+        }
+      ]
+    },
+    {
+      "id": "s38_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.4667,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "layout": "vertical",
+      "panels": [
+        {
+          "background": "plano_cozinha",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.45
+              },
+              {
+                "t": 3.467,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.52,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "laurinha": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "happy",
+                "z": 3,
+                "depth": 1.7,
+                "holding": "colher",
+                "hand_n_x": -110,
+                "hand_n_y": 20,
+                "hand_n_bend": 0.5,
+                "paw_n": 1
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.0,
+                  "do": "dance",
+                  "dur": 3.467,
+                  "style": "bracos"
+                }
+              ]
+            }
+          },
+          "sing": [
+            {
+              "who": "laurinha",
+              "from": 0.147,
+              "to": 3.227
+            }
+          ]
+        },
+        {
+          "background": "plano_cozinha",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 700,
+                "zoom": 1.9
+              },
+              {
+                "t": 3.467,
+                "x": 1300,
+                "y": 700,
+                "zoom": 2.05,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {},
+          "props": {
+            "pan2": {
+              "start": {
+                "x": 1300,
+                "y": 950,
+                "z": 4,
+                "depth": 0.85
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "tampa": 0.0,
+                    "cheio": 0.0,
+                    "fogo": 0.0,
+                    "ploc": 0.0,
+                    "chama": 0.0,
+                    "treme": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.41,
+                  "pose": {
+                    "treme": 7.63
+                  },
+                  "ease": "linear",
+                  "in": 3.38
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s39_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.0,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 3.0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.0,
+              "style": "marcha"
+            },
+            {
+              "t": 1.56,
+              "do": "apontar_camera",
+              "dur": 1.44
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 1.66,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.34,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.1,
+          "to": 2.99
+        }
+      ]
+    },
+    {
+      "id": "s40_intervalo",
+      "title": "a banda na sala",
+      "duration": 4.6667,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 4.667,
+            "x": 1350,
+            "y": 540.0,
+            "zoom": 1.04,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1567.1,
+            "y": 930,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "baqueta_a4",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1,
+            "holding_f": "baqueta_a4"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_bateria_a4",
+              "dur": 4.667
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1008.8,
+            "y": 930,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "toca_teclado",
+              "dur": 4.667
+            }
+          ]
+        },
+        "vovozinho": {
+          "start": {
+            "x": 2001.3,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "peneira",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 4.667,
+              "style": "balanco"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bat": {
+          "start": {
+            "x": 1567.1,
+            "y": 940,
+            "z": 4,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "style": "kit_a4",
+              "dur": 4.667
+            }
+          ]
+        },
+        "tec": {
+          "start": {
+            "x": 1008.8,
+            "y": 940,
+            "z": 4,
+            "depth": 1.054
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.627,
+              "pose": {
+                "tecla": 9.3
+              },
+              "ease": "linear",
+              "in": 4.597
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "transition_in": {
+        "type": "deslizar_esq",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s41_intervalo",
+      "title": "o gato tecladista",
+      "duration": 5.7333,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 5.733,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 841.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 5.733,
+              "style": "marcha"
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1759.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "dance",
+              "dur": 5.683,
+              "style": "bracos"
+            }
+          ]
+        }
+      },
+      "props": {
+        "tec4": {
+          "start": {
+            "x": 1300.0,
+            "y": 940,
+            "z": 3,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 5.65,
+              "pose": {
+                "tecla": 11.4
+              },
+              "ease": "linear",
+              "in": 5.62
+            }
+          ]
+        },
+        "gt3": {
+          "start": {
+            "x": 1300.0,
+            "y": 830,
+            "z": 5,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 830,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.0,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.4,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 3.0,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out",
+              "in": 1.57
+            },
+            {
+              "t": 3.4,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 5.0,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out",
+              "in": 1.57
+            },
+            {
+              "t": 5.4,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 5.65,
+              "pose": {
+                "rabo": 8.56
+              },
+              "ease": "linear",
+              "in": 5.62
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ]
+    },
+    {
+      "id": "s42_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.8667,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1200,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.867,
+            "x": 1450,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 889.9,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1138.0,
+              "dur": 3.77
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1386.1,
+            "y": 930,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "walk",
+              "to_x": 1634.2,
+              "dur": 3.77
+            }
+          ]
+        }
+      },
+      "props": {
+        "gt0": {
+          "start": {
+            "x": 734.8,
+            "y": 960,
+            "z": 4,
+            "depth": 1.02
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 960,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.81,
+              "pose": {
+                "rabo": 5.8
+              },
+              "ease": "linear",
+              "in": 3.78
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 2.13,
+          "text": "MARCHA, MARCHA, VEM!",
+          "dur": 1.737,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.24,
+          "to": 3.66
+        },
+        {
+          "who": "luisinho",
+          "from": 0.24,
+          "to": 3.66
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_dir",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s43_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.4666,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "danca_raios_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 3.467,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 380,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.467,
+              "style": "marcha"
+            }
+          ]
+        },
+        "vovo": {
+          "start": {
+            "x": 960,
+            "y": 1010,
+            "turn": 0.0,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.05,
+              "do": "dance",
+              "dur": 3.417,
+              "style": "festa"
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1540,
+            "y": 1010,
+            "turn": -0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "dance",
+              "dur": 3.367,
+              "style": "marcha"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.54,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.69,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.777,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.233,
+          "to": 3.153
+        },
+        {
+          "who": "luisinho",
+          "from": 0.233,
+          "to": 3.153
+        }
+      ]
+    },
+    {
+      "id": "s44_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.4334,
+      "description": "Banda da turminha! / Marcha, marcha, vem!",
+      "layout": "vertical",
+      "panels": [
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.45
+              },
+              {
+                "t": 3.433,
+                "x": 1300,
+                "y": 390.2,
+                "zoom": 1.52,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {
+            "vovozinho": {
+              "start": {
+                "x": 1300,
+                "y": 930,
+                "turn": 0.0,
+                "expr": "joy",
+                "z": 3,
+                "depth": 1.7,
+                "holding": "colher",
+                "hand_n_x": -110,
+                "hand_n_y": 20,
+                "hand_n_bend": 0.5,
+                "paw_n": 1
+              },
+              "exposure": 1,
+              "actions": [
+                {
+                  "t": 0.0,
+                  "do": "dance",
+                  "dur": 3.433,
+                  "style": "bracos"
+                }
+              ]
+            }
+          },
+          "props": {
+            "gtf": {
+              "start": {
+                "x": 1950,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.37,
+                  "pose": {
+                    "rabo": 5.15
+                  },
+                  "ease": "linear",
+                  "in": 3.34
+                }
+              ]
+            }
+          }
+        },
+        {
+          "background": "plano_sala",
+          "camera": {
+            "keys": [
+              {
+                "t": 0,
+                "x": 1300,
+                "y": 700,
+                "zoom": 1.9
+              },
+              {
+                "t": 3.433,
+                "x": 1300,
+                "y": 700,
+                "zoom": 2.05,
+                "ease": "inout"
+              }
+            ],
+            "beat": {
+              "pulse": 0.0,
+              "bar_zoom": 0.04,
+              "sway": 6,
+              "bounce": 0
+            }
+          },
+          "characters": {},
+          "props": {
+            "pan2": {
+              "start": {
+                "x": 1300,
+                "y": 950,
+                "z": 4,
+                "depth": 0.85
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "tampa": 0.0,
+                    "cheio": 0.0,
+                    "fogo": 0.0,
+                    "ploc": 0.0,
+                    "chama": 0.0,
+                    "treme": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.37,
+                  "pose": {
+                    "treme": 7.55
+                  },
+                  "ease": "linear",
+                  "in": 3.34
+                }
+              ]
+            },
+            "gtf": {
+              "start": {
+                "x": 1950,
+                "y": 940,
+                "z": 1,
+                "depth": 0.714
+              },
+              "exposure": 1,
+              "keys": [
+                {
+                  "t": 0.0,
+                  "pose": {
+                    "lado": -1.0,
+                    "rabo": 0.0
+                  },
+                  "ease": "step"
+                },
+                {
+                  "t": 3.37,
+                  "pose": {
+                    "rabo": 5.15
+                  },
+                  "ease": "linear",
+                  "in": 3.34
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "s45_refrao",
+      "title": "Banda da turminha!",
+      "duration": 3.9,
+      "description": "Banda da turminha! / Toca você também!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 3.9,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "dance",
+              "dur": 3.9,
+              "style": "marcha"
+            },
+            {
+              "t": 1.57,
+              "do": "apontar_camera",
+              "dur": 2.33
+            }
+          ]
+        }
+      },
+      "props": {
+        "nv": {
+          "start": {
+            "x": 1796.2,
+            "y": 260,
+            "z": 0,
+            "depth": 0.544
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "x": 1796.2
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.84,
+              "pose": {
+                "x": 1969.9
+              },
+              "ease": "linear",
+              "in": 3.81
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 1.67,
+          "text": "TOCA VOCÊ TAMBÉM!",
+          "dur": 1.8,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.133,
+          "to": 3.193
+        }
+      ]
+    },
+    {
+      "id": "s46_final",
+      "title": "E você? Toca o quê?",
+      "duration": 2.6,
+      "description": "E você? Toca o quê?",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.85
+          },
+          {
+            "t": 2.6,
+            "x": 1300,
+            "y": 314.9,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "apontar_camera",
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "props": {
+        "gtf": {
+          "start": {
+            "x": 1703.2,
+            "y": 940,
+            "z": 1,
+            "depth": 0.714
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.54,
+              "pose": {
+                "rabo": 3.9
+              },
+              "ease": "linear",
+              "in": 2.51
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "E VOCÊ? TOCA O QUÊ?",
+          "dur": 1.8,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 2.553
+        }
+      ],
+      "transition_in": {
+        "type": "zoom",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s47_final",
+      "title": "Dá um joinha!",
+      "duration": 2.1333,
+      "description": "Dá um joinha!",
+      "background": "danca_raios_verde",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 2.133,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "vovozinho": {
+          "start": {
+            "x": 640,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "bacana",
+              "dur": 1.933
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1380,
+            "y": 900,
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back",
+              "in": 0.37
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "DÁ UM JOINHA!",
+          "dur": 1.8,
+          "color": "azul",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s48_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.5667,
+      "description": "Chama o papai e a mamãe",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 2.567,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1039.5,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "point",
+              "dur": 2.467
+            }
+          ]
+        },
+        "mamae": {
+          "start": {
+            "x": 1560.5,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "wave",
+              "dur": 2.367
+            }
+          ]
+        }
+      },
+      "props": {
+        "nv": {
+          "start": {
+            "x": 1051.9,
+            "y": 260,
+            "z": 0,
+            "depth": 0.544
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "x": 1051.9
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.51,
+              "pose": {
+                "x": 1225.6
+              },
+              "ease": "linear",
+              "in": 2.48
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.8,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.32,
+          "to": 2.52
+        }
+      ]
+    },
+    {
+      "id": "s49_final",
+      "title": "Pra se inscrever no canal! Zum, zum!",
+      "duration": 4.9,
+      "description": "Pra se inscrever no canal! Zum, zum!",
+      "background": "danca_raios_vermelho",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.0
+          },
+          {
+            "t": 4.9,
+            "x": 960,
+            "y": 560,
+            "zoom": 1.06,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 560,
+            "y": 1010,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.2,
+              "do": "point",
+              "dur": 4.7
+            },
+            {
+              "t": 3.5,
+              "do": "zum",
+              "dur": 1.4
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1260,
+            "y": 760,
+            "z": 3,
+            "depth": 1.2
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back",
+              "in": 0.37
+            },
+            {
+              "t": 1.6,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out",
+              "in": 1.57
+            },
+            {
+              "t": 1.9,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in",
+              "in": 0.27
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [
+        {
+          "t": 0.5,
+          "text": "INSCREVA-SE!",
+          "dur": 1.8,
+          "color": "vermelho",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s50_final",
+      "title": "o abraço da banda",
+      "duration": 2.4333,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.32
+          },
+          {
+            "t": 2.433,
+            "x": 1300,
+            "y": 424.9,
+            "zoom": 1.38,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1039.5,
+            "y": 930,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "abraco",
+              "dur": 2.333
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1560.5,
+            "y": 930,
+            "turn": -0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.15,
+              "do": "abraco",
+              "dur": 2.283
+            }
+          ]
+        }
+      },
+      "props": {
+        "gt4": {
+          "start": {
+            "x": 1300.0,
+            "y": 960,
+            "z": 2,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "y": 960,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.5,
+              "pose": {
+                "aceno": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.37,
+              "pose": {
+                "rabo": 3.65
+              },
+              "ease": "linear",
+              "in": 2.34
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ]
+    },
+    {
+      "id": "s51_final",
+      "title": "Banda da turminha! Tchau! Tã-rã!",
+      "duration": 2.6,
+      "description": "Banda da turminha! Tchau! Tã-rã!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.0
+          },
+          {
+            "t": 2.6,
+            "x": 1300,
+            "y": 540.0,
+            "zoom": 1.08,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 841.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "pente",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.0,
+              "do": "wave",
+              "dur": 2.6
+            }
+          ]
+        },
+        "vovozinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.0,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "peneira",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "wave",
+              "dur": 2.5
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1759.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.445,
+            "holding": "colher",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "t": 0.1,
+              "do": "wave",
+              "dur": 2.5
+            }
+          ]
+        }
+      },
+      "props": {
+        "pan5": {
+          "start": {
+            "x": 1300.0,
+            "y": 950,
+            "z": 4,
+            "depth": 0.476
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tampa": 0.0,
+                "cheio": 0.0,
+                "fogo": 0.0,
+                "ploc": 0.0,
+                "chama": 0.0,
+                "treme": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.54,
+              "pose": {
+                "treme": 5.72
+              },
+              "ease": "linear",
+              "in": 2.51
+            }
+          ]
+        }
+      },
+      "fx": [
+        "notas"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "BANDA DA TURMINHA!",
+          "dur": 1.05,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.3,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.0,
+          "to": 2.59
+        }
+      ],
+      "transition_in": {
+        "type": "giro",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s52_final",
+      "title": "o gato fecha o show",
+      "duration": 2.7,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300,
+            "y": 700,
+            "zoom": 1.8
+          },
+          {
+            "t": 2.7,
+            "x": 1300,
+            "y": 700,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "tec5": {
+          "start": {
+            "x": 1300.0,
+            "y": 940,
+            "z": 3,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tecla": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.64,
+              "pose": {
+                "tecla": 5.4
+              },
+              "ease": "linear",
+              "in": 2.61
+            }
+          ]
+        },
+        "gt5": {
+          "start": {
+            "x": 1300.0,
+            "y": 830,
+            "z": 5,
+            "depth": 0.935
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 830,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.2,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "aceno": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out",
+              "in": 0.37
+            },
+            {
+              "t": 2.64,
+              "pose": {
+                "rabo": 4.05
+              },
+              "ease": "linear",
+              "in": 2.61
+            }
+          ]
+        }
+      },
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "TÃ-RÃ!",
+          "dur": 1.8,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade"
+    }
+  ]
+}

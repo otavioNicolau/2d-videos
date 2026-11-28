@@ -62,7 +62,7 @@
     "storyboard": true,
     "final_render": false,
     "approved_by": "Otavio",
-    "notes": "storyboard do Short (último refrão até o fim; 1 da dupla por plano) aprovado pelo usuário em 26/11"
+    "notes": "Short 32 com roteiro próprio; usuário autorizou aprovar os storyboards (27/11, 'irei dormir pode seguir com a aprovação de todos')"
   },
   "scenes": [
     {
@@ -74,16 +74,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 540.0,
-            "zoom": 1.808
+            "y": 580,
+            "zoom": 2.0
           },
           {
-            "t": 3.4666,
+            "t": 3.467,
             "x": 1300.0,
-            "y": 540.0,
-            "zoom": 1.808
+            "y": 580,
+            "zoom": 2.15,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -94,90 +95,51 @@
         }
       },
       "characters": {
-        "mamae": {
-          "start": {
-            "x": 1300.0,
-            "y": 730,
-            "turn": 0.35,
-            "expr": "happy",
-            "z": 2,
-            "depth": 1.0875
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.3,
-              "do": "point",
-              "dur": 3.167
-            }
-          ]
-        },
         "vovo_cico": {
           "start": {
-            "x": 1150.0,
-            "y": 970,
-            "turn": 0.0,
-            "expr": "angry",
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "joy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
-              "do": "look_around",
-              "dur": 3.267
+              "do": "dance",
+              "t": 0.0,
+              "dur": 2.73,
+              "style": "balanco"
             },
             {
-              "t": 1.91,
-              "do": "point",
-              "dur": 1.557
-            }
-          ]
-        },
-        "laurinha": {
-          "start": {
-            "x": 1450.0,
-            "y": 970,
-            "turn": -0.35,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.5,
-              "do": "point",
-              "dur": 2.967
+              "do": "shake_fist",
+              "t": 2.83,
+              "dur": 0.587
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.1,
+          "t": 0.35,
           "text": "BIGODÃO DO VOVÔ!",
-          "dur": 1.59,
-          "color": "azul",
+          "dur": 1.3,
+          "color": "laranja",
           "y": 170
         },
         {
-          "t": 1.74,
+          "t": 2.83,
           "text": "NINGUÉM PODE TOCAR!",
-          "dur": 1.727,
+          "dur": 1.3,
           "color": "vermelho",
           "y": 170
         }
       ],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.353,
-          "to": 3.453
-        }
-      ],
-      "flash_in": true
+      "sing": [],
+      "flash_in": true,
+      "props": {},
+      "fx": []
     },
     {
       "id": "s02_refrao",
@@ -188,16 +150,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 536.0387215734481,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 3.4334,
+            "t": 3.433,
             "x": 1300.0,
-            "y": 536.0387215734481,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.95,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -208,39 +171,50 @@
         }
       },
       "characters": {
-        "mamae": {
+        "laurinha": {
           "start": {
-            "x": 1140.0,
-            "y": 930,
-            "turn": 0.3,
+            "x": 1000.0,
+            "y": 990,
+            "turn": 0.4,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 1.54,
+              "do": "sneak",
+              "t": 0.1,
+              "dur": 1.643,
+              "to_x": 1180.0
+            },
+            {
               "do": "abraco",
-              "dur": 1.893
+              "t": 2.803,
+              "dur": 0.58
             }
           ]
         },
         "vovo_cico": {
           "start": {
-            "x": 1460.0,
-            "y": 930,
+            "x": 1430.0,
+            "y": 990,
             "turn": -0.3,
-            "expr": "joy",
+            "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 1.54,
+              "do": "shake_fist",
+              "t": 1.843,
+              "dur": 0.91
+            },
+            {
               "do": "abraco",
-              "dur": 1.893
+              "t": 2.853,
+              "dur": 0.53
             }
           ]
         }
@@ -250,40 +224,43 @@
       ],
       "callouts": [
         {
-          "t": 0.2,
-          "text": "BRAVO?",
-          "dur": 1.29,
-          "color": "vermelho",
+          "t": 1.84,
+          "text": "BRAVO? QUE NADA!",
+          "dur": 1.3,
+          "color": "laranja",
           "y": 170
         },
         {
-          "t": 1.54,
-          "text": "QUE NADA! VEM ABRAÇAR!",
-          "dur": 1.8,
+          "t": 3.0,
+          "text": "VEM ABRAÇAR!",
+          "dur": 1.3,
           "color": "rosa",
           "y": 170
         }
-      ]
+      ],
+      "props": {},
+      "sing": []
     },
     {
       "id": "s03_refrao",
       "title": "Bigodão do vovô!",
       "duration": 3.4666,
       "description": "Bigodão do vovô! / Ninguém pode tocar!",
-      "background": "danca_raios_azul",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.0
           },
           {
-            "t": 3.4666,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 3.467,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.15,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -294,83 +271,57 @@
         }
       },
       "characters": {
-        "mamae": {
+        "luisinho": {
           "start": {
-            "x": 960.0,
-            "y": 800,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
-            "z": 2,
-            "depth": 0.85
+            "z": 3,
+            "depth": 1.0,
+            "bigode": 1.0
           },
           "exposure": 1,
           "actions": [
             {
+              "do": "dance",
               "t": 0.0,
-              "do": "dance",
-              "dur": 3.467,
-              "style": "roda"
-            }
-          ]
-        },
-        "vovo_cico": {
-          "start": {
-            "x": 810.0,
-            "y": 1190,
-            "turn": 0.0,
-            "expr": "joy",
-            "z": 3,
-            "depth": 1.0
-          },
-          "exposure": 1,
-          "actions": [
+              "dur": 2.71,
+              "style": "balanco"
+            },
             {
-              "t": 0.05,
-              "do": "dance",
-              "dur": 3.417,
-              "style": "festa"
-            }
-          ]
-        },
-        "laurinha": {
-          "start": {
-            "x": 1110.0,
-            "y": 1190,
-            "turn": -0.2,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.0
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.1,
-              "do": "dance",
-              "dur": 3.367,
-              "style": "roda"
+              "do": "shake_fist",
+              "t": 2.81,
+              "dur": 0.607
             }
           ]
         }
       },
-      "fx": [
-        "confete"
-      ],
+      "fx": [],
       "callouts": [
         {
-          "t": 0.1,
-          "text": "BIGODÃO DO VOVÔ!",
-          "dur": 1.8,
-          "color": "azul",
+          "t": 0.15,
+          "text": "BIGODÃO!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 2.81,
+          "text": "NINGUÉM PODE TOCAR!",
+          "dur": 1.3,
+          "color": "vermelho",
           "y": 170
         }
       ],
       "sing": [
         {
-          "who": "laurinha",
+          "who": "luisinho",
           "from": 0.153,
           "to": 3.457
         }
-      ]
+      ],
+      "props": {}
     },
     {
       "id": "s04_refrao",
@@ -381,16 +332,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
-            "t": 3.4667,
+            "t": 3.467,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.95,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -401,55 +353,68 @@
         }
       },
       "characters": {
-        "vovo_cico": {
+        "luisinho": {
           "start": {
-            "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "joy",
+            "x": 1180.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0,
+            "bigode": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 1.56,
-              "do": "laugh",
-              "dur": 1.907
-            }
-          ],
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "brow_l": 0.9,
-                "brow_r": 0.9,
-                "brow_y": -0.4
-              },
-              "ease": "step"
+              "do": "pensar",
+              "t": 0.1,
+              "dur": 1.783
             },
             {
-              "t": 1.39,
-              "pose": {
-                "brow_l": 0.0,
-                "brow_r": 0.0,
-                "brow_y": 0.5
-              },
-              "ease": "out",
-              "in": 1.36
+              "do": "abraco",
+              "t": 2.803,
+              "dur": 0.614
+            }
+          ]
+        },
+        "vovo_cico": {
+          "start": {
+            "x": 1430.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "take",
+              "t": 1.783,
+              "dur": 0.6
+            },
+            {
+              "do": "abraco",
+              "t": 2.853,
+              "dur": 0.564
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 1.74,
+          "t": 3.0,
           "text": "VEM ABRAÇAR!",
-          "dur": 1.727,
+          "dur": 1.3,
           "color": "rosa",
           "y": 170
         }
-      ]
+      ],
+      "props": {},
+      "fx": [
+        "coracoes"
+      ],
+      "sing": []
     },
     {
       "id": "s05_final",
@@ -460,16 +425,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 600,
+            "zoom": 2.2
           },
           {
-            "t": 3.8667,
+            "t": 3.867,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 600,
+            "zoom": 2.35,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -483,37 +449,34 @@
         "laurinha": {
           "start": {
             "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0,
+            "bigode": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "apontar_camera",
-              "dur": 3.767
-            }
-          ],
-          "keys": [
+              "t": 0.1,
+              "dur": 2.2
+            },
             {
-              "t": 0.0,
-              "pose": {
-                "bigode": 1.0
-              },
-              "ease": "step"
+              "do": "laugh",
+              "t": 2.4,
+              "dur": 1.417
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.2,
-          "text": "E O SEU VOVÔ? TEM BIGODE?",
-          "dur": 1.8,
-          "color": "azul",
+          "t": 1.3,
+          "text": "E O SEU VOVÔ?",
+          "dur": 1.3,
+          "color": "rosa",
           "y": 170
         }
       ],
@@ -527,27 +490,30 @@
       "transition_in": {
         "type": "zoom",
         "dur": 0.4
-      }
+      },
+      "props": {},
+      "fx": []
     },
     {
       "id": "s06_final",
       "title": "Dá um joinha!",
       "duration": 1.3,
       "description": "Dá um joinha!",
-      "background": "danca_raios_verde",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
             "t": 1.3,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -560,19 +526,19 @@
       "characters": {
         "vovo_cico": {
           "start": {
-            "x": 960.0,
-            "y": 1170,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "joy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "bacana",
-              "dur": 1.1
+              "t": 0.1,
+              "dur": 1.15
             }
           ]
         }
@@ -580,10 +546,10 @@
       "props": {
         "joinha": {
           "start": {
-            "x": 960.0,
-            "y": 300,
+            "x": 1300.0,
+            "y": 330,
             "z": 4,
-            "depth": 0.7
+            "depth": 0.6
           },
           "exposure": 1,
           "keys": [
@@ -594,12 +560,11 @@
               }
             },
             {
-              "t": 0.4,
+              "t": 0.3,
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             }
           ]
         }
@@ -607,15 +572,8 @@
       "fx": [
         "estrelas"
       ],
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "DÁ UM JOINHA!",
-          "dur": 1.1,
-          "color": "azul",
-          "y": 170
-        }
-      ]
+      "callouts": [],
+      "sing": []
     },
     {
       "id": "s07_final",
@@ -626,16 +584,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 536.0387215734481,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
             "t": 3.0,
             "x": 1300.0,
-            "y": 536.0387215734481,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -648,70 +607,80 @@
       "characters": {
         "luisinho": {
           "start": {
-            "x": 1140.0,
+            "x": 1180.0,
             "y": 930,
             "turn": 0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "point",
-              "dur": 2.9
+              "t": 0.3,
+              "dur": 2.65
             }
           ]
         },
         "mamae": {
           "start": {
-            "x": 1460.0,
+            "x": 1680.0,
             "y": 930,
             "turn": -0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
+              "do": "walk",
+              "t": 0.0,
+              "dur": 0.8,
+              "to_x": 1450.0
+            },
+            {
               "do": "wave",
-              "dur": 2.8
+              "t": 0.85,
+              "dur": 2.1
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.3,
+          "t": 0.2,
           "text": "CHAMA O PAPAI E A MAMÃE!",
-          "dur": 1.8,
+          "dur": 1.3,
           "color": "verde",
           "y": 170
         }
-      ]
+      ],
+      "props": {},
+      "fx": [],
+      "sing": []
     },
     {
       "id": "s08_final",
       "title": "Pra se inscrever no canal! Zum, zum!",
       "duration": 3.8666,
       "description": "Pra se inscrever no canal! Zum, zum!",
-      "background": "danca_raios_vermelho",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
-            "t": 3.8666,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 3.867,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -724,19 +693,24 @@
       "characters": {
         "laurinha": {
           "start": {
-            "x": 960.0,
-            "y": 1010,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "point",
-              "dur": 3.667
+              "t": 0.2,
+              "dur": 1.68
+            },
+            {
+              "do": "zum",
+              "t": 1.93,
+              "dur": 1.887
             }
           ]
         }
@@ -744,10 +718,10 @@
       "props": {
         "botao": {
           "start": {
-            "x": 960.0,
+            "x": 1300.0,
             "y": 300,
             "z": 4,
-            "depth": 0.9
+            "depth": 0.55
           },
           "exposure": 1,
           "keys": [
@@ -763,24 +737,49 @@
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             },
             {
-              "t": 1.6,
+              "t": 0.99,
               "pose": {
                 "aperta": 1.0
               },
-              "ease": "out",
-              "in": 1.57
+              "ease": "out"
             },
             {
-              "t": 1.9,
+              "t": 1.29,
               "pose": {
                 "aperta": 0.0
               },
-              "ease": "in",
-              "in": 0.27
+              "ease": "in"
+            },
+            {
+              "t": 2.03,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.33,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.73,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.03,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
             }
           ]
         }
@@ -788,15 +787,7 @@
       "fx": [
         "coracoes"
       ],
-      "callouts": [
-        {
-          "t": 0.5,
-          "text": "INSCREVA-SE!",
-          "dur": 1.8,
-          "color": "vermelho",
-          "y": 170
-        }
-      ],
+      "callouts": [],
       "sing": [
         {
           "who": "laurinha",
@@ -814,173 +805,16 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 1067.4,
-            "y": 540.0,
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
             "t": 3.2,
-            "x": 1067.4,
-            "y": 540.0,
-            "zoom": 1.808
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "laurinha": {
-          "start": {
-            "x": 907.4000000000001,
-            "y": 930,
-            "turn": 0.3,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.0,
-              "do": "wave",
-              "dur": 3.2
-            }
-          ]
-        },
-        "vovo_cico": {
-          "start": {
-            "x": 1227.4,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "joy",
-            "z": 3,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.1,
-              "do": "wave",
-              "dur": 3.1
-            }
-          ]
-        }
-      },
-      "fx": [
-        "coracoes"
-      ],
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "BIGODÃO DO VOVÔ!",
-          "dur": 1.25,
-          "color": "azul",
-          "y": 170
-        },
-        {
-          "t": 1.5,
-          "text": "TCHAU!",
-          "dur": 1.7,
-          "color": "amarelo",
-          "y": 170
-        }
-      ],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.327,
-          "to": 3.19
-        }
-      ],
-      "transition_in": {
-        "type": "deslizar_dir",
-        "dur": 0.4
-      }
-    },
-    {
-      "id": "s10_final",
-      "title": "o último 'nem pensar' do vovô",
-      "duration": 3.661,
-      "description": "",
-      "background": "plano_sala",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
-          },
-          {
-            "t": 3.661,
-            "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "vovo_cico": {
-          "start": {
-            "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "angry",
-            "z": 3,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.1,
-              "do": "point",
-              "dur": 7.0
-            }
-          ]
-        }
-      },
-      "flash_in": true,
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "NEM PENSAR!",
-          "dur": 1.8,
-          "color": "vermelho",
-          "y": 170
-        }
-      ],
-      "transition_out": "fade"
-    },
-    {
-      "id": "s11_final",
-      "title": "o último 'nem pensar' do vovô",
-      "duration": 3.439,
-      "description": "",
-      "background": "plano_sala",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
-            "x": 1300.0,
-            "y": 560.0,
-            "zoom": 2.4
-          },
-          {
-            "t": 3.439,
-            "x": 1300.0,
-            "y": 560.0,
-            "zoom": 2.496,
+            "y": 544.0,
+            "zoom": 1.95,
             "ease": "inout"
           }
         ],
@@ -995,24 +829,235 @@
         "vovo_cico": {
           "start": {
             "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "angry",
+            "y": 990,
+            "turn": 0.15,
+            "expr": "joy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
+              "do": "dance",
               "t": 0.0,
-              "do": "point",
-              "dur": 3.439
+              "dur": 2.373,
+              "style": "festa"
+            },
+            {
+              "do": "wave",
+              "t": 2.423,
+              "dur": 0.727
             }
           ]
         }
       },
-      "callouts": [],
-      "transition_out": "fade"
+      "fx": [],
+      "callouts": [
+        {
+          "t": 2.42,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [],
+      "transition_in": {
+        "type": "deslizar_dir",
+        "dur": 0.4
+      },
+      "props": {}
+    },
+    {
+      "id": "s10_final",
+      "title": "o último 'nem pensar' do vovô",
+      "duration": 3.661,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.661,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 980.0,
+            "y": 990,
+            "turn": 0.4,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sneak",
+              "t": 0.1,
+              "dur": 0.983,
+              "to_x": 1170.0
+            },
+            {
+              "do": "take",
+              "t": 1.283,
+              "dur": 0.6
+            },
+            {
+              "do": "laugh",
+              "t": 1.983,
+              "dur": 1.628
+            }
+          ]
+        },
+        "vovo_cico": {
+          "start": {
+            "x": 1430.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "shake_fist",
+              "t": 1.183,
+              "dur": 0.9
+            },
+            {
+              "do": "laugh",
+              "t": 2.183,
+              "dur": 1.428
+            }
+          ]
+        }
+      },
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 1.28,
+          "text": "NEM PENSAR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "props": {},
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "o último 'nem pensar' do vovô",
+      "duration": 3.439,
+      "description": "",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.439,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1180.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "puxar",
+              "t": 0.4,
+              "dur": 1.6
+            },
+            {
+              "do": "zum",
+              "t": 2.1,
+              "dur": 1.289
+            }
+          ]
+        },
+        "vovo_cico": {
+          "start": {
+            "x": 1430.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "take",
+              "t": 0.5,
+              "dur": 0.6
+            },
+            {
+              "do": "laugh",
+              "t": 1.2,
+              "dur": 2.189
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.5,
+          "text": "SÓ HOJE!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "props": {},
+      "fx": [
+        "coracoes"
+      ],
+      "sing": []
     }
   ]
 }

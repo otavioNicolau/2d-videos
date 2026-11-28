@@ -492,3 +492,48 @@ def zum(char, st, a):
             (max(0.5, d - 0.35), {"body_y": -10, "squash": 1.03, "head_tilt": -0.04}, "inout"),   # segura
             (d, {"body_y": 0, "squash": 1.0, "buzz": 0.0, "jaw": 0.0, "mouth": "X", "head_tilt": 0.0}, "inout")]
     return ActionResult(keys=keys, dur=d, ex=1)
+
+
+ESFREGA = {      # onde as mãos esfregam (n = mão da frente, f = de trás), no espaço dos bracinhos do personagem
+    "orelha": ((-165, -120), (165, -120), 0.0),
+    "cabeca": ((-125, -205), (125, -205), 0.0),
+    "chifre": ((-115, -245), (115, -245), 0.0),
+    "barriga": ((-25, 45), (25, 45), 0.0),
+    "pe": ((10, 150), (-10, 150), 40.0),
+}
+
+
+@action("esfregar", "acting", "Esfrega com as DUAS mãos (banho, Fofolucos 10): `onde` = orelha, cabeca, chifre, barriga ou pe "
+        "(agacha); as mãozinhas vão e voltam rapidinho, olhinhos fechados de gostoso… quer dizer, de contente.",
+        {"onde": "orelha|cabeca|chifre|barriga|pe", "dur": "s"})
+def esfregar(char, st, a):
+    d = _d(a, 1.4)
+    (nx, ny), (fx, fy), agacha = ESFREGA.get(a.get("onde", "cabeca"), ESFREGA["cabeca"])
+    base = {"hand_n_x": nx, "hand_n_y": ny, "hand_n_bend": 0.6, "paw_n": 1, "hand_f_x": fx, "hand_f_y": fy,
+            "hand_f_bend": -0.6, "paw_f": 1, "body_y": agacha, "squash": 1.0 - agacha / 600}
+    keys = [(0.0, {}, "step"), (0.2, {**base, **expression("joy"), "mouth": "D"}, "out")]
+    t, k = 0.2, 0
+    while t < d - 0.3:
+        t += 0.13
+        k += 1
+        s = 1 if k % 2 else -1
+        keys.append((round(t, 3), {"hand_n_x": nx + 18 * s, "hand_n_y": ny - 10 * s, "hand_f_x": fx - 18 * s,
+                                   "hand_f_y": fy + 10 * s, "head_tilt": 0.05 * s}, "inout"))
+    keys.append((d, {**REST, "body_y": 0, "squash": 1.0, "head_tilt": 0.0}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
+@action("sacudir", "acting", "SACODE o corpo inteiro igual cachorrinho saindo da água (banho, Fofolucos 10): olhos fechados, "
+        "corpo e cabeça chacoalham rapidinho de um lado para o outro e para.", {"dur": "s"})
+def sacudir(char, st, a):
+    d = _d(a, 1.2)
+    keys = [(0.0, {}, "step"), (0.12, {"lid": 1.0, "body_y": 8, "squash": 0.95, "mouth": "D"}, "out")]
+    t, k = 0.12, 0
+    while t < d - 0.25:
+        t += 0.06
+        k += 1
+        s = 1 if k % 2 else -1
+        keys.append((round(t, 3), {"body_x": 12 * s, "head_tilt": 0.16 * s, "rot": 0.05 * s}, "step"))
+    keys.append((d, {"body_x": 0, "head_tilt": 0.0, "rot": 0.0, "lid": 0.0, "body_y": 0, "squash": 1.0, "mouth": "X",
+                     **expression("joy")}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)

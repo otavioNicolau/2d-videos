@@ -57,8 +57,10 @@
   "alternativas": [
     "frevo"
   ],
-  "status": "letra_revisada",
-  "versoes": [],
+  "status": "aprovada",
+  "versoes": [
+    "Banda da Turminha"
+  ],
   "youtube": {
     "resumo": "BANDA DA TURMINHA! 🥁 O Luisinho achou uma panela, uma colher e um pente… e virou banda! A panela faz tum, o pente faz zum e a colher faz plim! Bate na barriga, bate palma, bate o pé!",
     "resumo_short": "BANDA DA TURMINHA! 🥁 Tum, tum, fiu, fiu com a Laurinha e o Luisinho!",
@@ -101,7 +103,8 @@
           "hand_n_x": -120,
           "hand_n_y": -150,
           "hand_n_bend": 0.5,
-          "paw_n": 3
+          "paw_n": 1,
+          "holding": "colher"
         }
       },
       "par": {
@@ -109,16 +112,45 @@
         "pose": {
           "expr": "joy",
           "turn": -0.2,
-          "mouth": "D"
+          "mouth": "D",
+          "holding": "pente",
+          "hand_n_x": -110,
+          "hand_n_y": -120,
+          "paw_n": 1
         },
         "tam": 520,
         "x": 1060,
         "corte": 120
       },
-      "objetos": [],
-      "frente": []
+      "objetos": [
+        {
+          "id": "panelao",
+          "pose": {
+            "fogo": 0.0,
+            "tampa": 0.0,
+            "ploc": 0.0,
+            "cheio": 0.0
+          },
+          "tam": 230,
+          "x": 770,
+          "base": 690
+        }
+      ],
+      "frente": [
+        {
+          "id": "gato",
+          "pose": {
+            "miau": 1.0,
+            "aceno": 1.0
+          },
+          "tam": 170,
+          "x": 620,
+          "base": 715
+        }
+      ]
     }
   },
   "persona": "luisinho",
-  "revisao": "18/11/2026: jeito da referência (premissa engraçada, molde, rima, bloco que volta, uma voz) · 23/11/2026: reescrita para 5 a 8 anos"
+  "revisao": "18/11/2026: jeito da referência (premissa engraçada, molde, rima, bloco que volta, uma voz) · 23/11/2026: reescrita para 5 a 8 anos",
+  "escolhida": "Banda da Turminha"
 }

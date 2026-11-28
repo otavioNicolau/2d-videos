@@ -11,20 +11,20 @@
 
 ## Cenas
 
-- **s01_refrao** — 96 quadros; laurinha: 96 desenhos, luisinho: 96 desenhos, d: 96 desenhos, gato: 96 desenhos
-- **s02_refrao** — 97 quadros; luisinho: 97 desenhos, laurinha: 85 desenhos, d: 97 desenhos
-- **s03_refrao** — 84 quadros; laurinha: 84 desenhos, luisinho: 84 desenhos, d: 84 desenhos, gato: 84 desenhos
-- **s04_refrao** — 109 quadros; luisinho: 109 desenhos, laurinha: 95 desenhos, d: 109 desenhos
-- **s05_intervalo** — 121 quadros; laurinha: 121 desenhos, luisinho: 121 desenhos, d: 121 desenhos
-- **s06_intervalo** — 120 quadros; vovo: 120 desenhos, laurinha: 120 desenhos
-- **s07_intervalo** — 121 quadros; laurinha: 121 desenhos, luisinho: 121 desenhos, vovo: 121 desenhos, d: 120 desenhos, gato: 121 desenhos
-- **s08_final** — 60 quadros; luisinho: 60 desenhos
-- **s09_final** — 36 quadros; luisinho: 36 desenhos, joinha: 36 desenhos
-  - ⚠ joinha: 1 quadros vazios (ex.: [1])
-- **s10_final** — 60 quadros; mamae: 60 desenhos, luisinho: 60 desenhos, d: 60 desenhos
-- **s11_final** — 108 quadros; luisinho: 108 desenhos, botao: 108 desenhos
-  - ⚠ botao: 1 quadros vazios (ex.: [1])
-- **s12_final** — 102 quadros; laurinha: 102 desenhos, luisinho: 102 desenhos, d: 102 desenhos, gato: 102 desenhos
+- **s01_refrao** — 96 quadros; d: 96 desenhos
+- **s02_refrao** — 97 quadros; luisinho: 97 desenhos, d: 97 desenhos
+- **s03_refrao** — 84 quadros; laurinha: 84 desenhos, gato: 84 desenhos
+- **s04_refrao** — 109 quadros; laurinha: 109 desenhos, d: 109 desenhos
+- **s05_intervalo** — 121 quadros; luisinho: 121 desenhos, d: 120 desenhos
+- **s06_intervalo** — 120 quadros; laurinha: 120 desenhos, d: 118 desenhos
+- **s07_intervalo** — 121 quadros; vovo: 121 desenhos, d: 121 desenhos
+- **s08_final** — 60 quadros; d: 60 desenhos
+- **s09_final** — 36 quadros; laurinha: 36 desenhos, joinha: 36 desenhos
+  - ⚠ joinha: 2 quadros vazios (ex.: [1, 2])
+- **s10_final** — 60 quadros; luisinho: 60 desenhos, mamae: 60 desenhos
+- **s11_final** — 108 quadros; luisinho: 108 desenhos, botao: 107 desenhos
+  - ⚠ botao: 5 quadros vazios (ex.: [1, 2, 3, 4, 5])
+- **s12_final** — 102 quadros; laurinha: 102 desenhos, d: 102 desenhos
 
 ## Avisos
 

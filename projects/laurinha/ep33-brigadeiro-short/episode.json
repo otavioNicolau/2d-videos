@@ -86,7 +86,7 @@
     "storyboard": true,
     "final_render": false,
     "approved_by": "Otavio",
-    "notes": "storyboard do Short (último refrão até o fim; 1 da dupla por plano) aprovado pelo usuário em 26/11"
+    "notes": "Short 33 com roteiro próprio; usuário autorizou aprovar os storyboards (27/11, 'irei dormir pode seguir com a aprovação de todos')"
   },
   "scenes": [
     {
@@ -94,27 +94,20 @@
       "title": "Brigadeiro, brigadeiro!",
       "duration": 3.5333,
       "description": "Brigadeiro, brigadeiro! / Quem comeu o brigadeiro?",
-      "background": "plano_jardim",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 772.8,
-            "y": 540.0,
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 3.43,
-            "x": 1548.1,
-            "y": 540.0,
-            "zoom": 1.808,
-            "ease": "inout"
-          },
-          {
-            "t": 3.5333,
-            "x": 1548.1,
-            "y": 540.0,
-            "zoom": 1.808,
+            "t": 3.533,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
             "ease": "inout"
           }
         ],
@@ -128,99 +121,125 @@
       "characters": {
         "laurinha": {
           "start": {
-            "x": 772.8,
+            "x": 1300.0,
             "y": 990,
-            "turn": 0.4,
-            "expr": "determined",
-            "z": 6,
-            "depth": 1.7,
-            "holding": "lupa",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "lupa"
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.0,
-              "do": "sneak",
-              "to_x": 1548.1,
-              "dur": 3.43
+              "do": "take",
+              "t": 1.97,
+              "dur": 0.8
+            },
+            {
+              "do": "look_around",
+              "t": 2.87,
+              "dur": 0.613
             }
           ]
         }
       },
       "props": {
-        "peg": {
+        "bdj": {
           "start": {
-            "x": 961.5092808850645,
-            "y": 1000,
-            "z": 2,
-            "depth": 1.02
+            "x": 1300.0,
+            "y": 430,
+            "z": 4,
+            "depth": 0.42
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
+                "quantos": 0.0,
                 "brilho": 0.0,
-                "lado": 1.0,
-                "n": 3.0
+                "treme": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 3.47,
+              "t": 3.533,
               "pose": {
-                "n": 7.0
+                "treme": 7.07
               },
-              "ease": "linear",
-              "in": 3.44
+              "ease": "linear"
             }
           ]
         },
-        "nv": {
+        "bal0": {
           "start": {
-            "x": 679.7,
-            "y": 260,
-            "z": 0,
-            "depth": 0.544
+            "x": 1070.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cara": 1.0,
-                "x": 679.7
+                "cor": 0.0,
+                "balanco": 0.0,
+                "enche": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 3.47,
+              "t": 3.533,
               "pose": {
-                "x": 853.4
+                "balanco": 3.5
               },
-              "ease": "linear",
-              "in": 3.44
+              "ease": "linear"
+            }
+          ]
+        },
+        "bal1": {
+          "start": {
+            "x": 1530.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cor": 1.0,
+                "balanco": 0.0,
+                "enche": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.533,
+              "pose": {
+                "balanco": 3.5
+              },
+              "ease": "linear"
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.1,
-          "text": "BRIGADEIRO, BRIGADEIRO!",
-          "dur": 1.8,
+          "t": 0.05,
+          "text": "BRIGADEIRO!",
+          "dur": 1.3,
           "color": "laranja",
           "y": 170
         },
         {
           "t": 2.07,
           "text": "QUEM COMEU?",
-          "dur": 1.463,
-          "color": "roxo",
+          "dur": 1.3,
+          "color": "vermelho",
           "y": 170
         }
       ],
@@ -231,268 +250,29 @@
           "to": 3.523
         }
       ],
-      "flash_in": true
+      "flash_in": true,
+      "fx": []
     },
     {
       "id": "s02_refrao",
       "title": "Brigadeiro, brigadeiro!",
       "duration": 3.9667,
       "description": "Brigadeiro, brigadeiro! / Foi você? Fala primeiro!",
-      "background": "plano_jardim",
+      "background": "plano_sala",
       "fx": [],
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 1300,
-            "y": 536.0387215734481,
-            "zoom": 1.808
-          },
-          {
-            "t": 3.9667,
-            "x": 1300,
-            "y": 536.0387215734481,
-            "zoom": 1.808
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "laurinha": {
-          "start": {
-            "x": 1300,
-            "y": 930,
-            "turn": 0.3,
-            "expr": "determined",
-            "z": 3,
-            "depth": 1.7,
-            "holding": "lupa",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 2.06,
-              "do": "point",
-              "dur": 1.907
-            }
-          ]
-        }
-      },
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.28,
-          "to": 3.7
-        }
-      ]
-    },
-    {
-      "id": "s03_refrao",
-      "title": "Brigadeiro, brigadeiro!",
-      "duration": 3.1333,
-      "description": "Brigadeiro, brigadeiro! / Quem comeu o brigadeiro?",
-      "background": "danca_raios_azul",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
-          },
-          {
-            "t": 3.1333,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "laurinha": {
-          "start": {
-            "x": 800.0,
-            "y": 1010,
-            "turn": 0.2,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.445
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.0,
-              "do": "dance",
-              "dur": 3.133,
-              "style": "pulinho"
-            }
-          ]
-        },
-        "vovo_cico": {
-          "start": {
-            "x": 1120.0,
-            "y": 1010,
-            "turn": 0.0,
-            "expr": "joy",
-            "z": 3,
-            "depth": 1.445
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.05,
-              "do": "dance",
-              "dur": 3.083,
-              "style": "balanco"
-            }
-          ]
-        }
-      },
-      "fx": [
-        "confete"
-      ],
-      "callouts": [
-        {
-          "t": 0.1,
-          "text": "BRIGADEIRO, BRIGADEIRO!",
-          "dur": 1.8,
-          "color": "laranja",
-          "y": 170
-        }
-      ],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.203,
-          "to": 3.123
-        }
-      ]
-    },
-    {
-      "id": "s04_refrao",
-      "title": "Brigadeiro, brigadeiro!",
-      "duration": 2.216,
-      "description": "Brigadeiro, brigadeiro! / Foi você? Fala primeiro!",
-      "background": "plano_jardim",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 600,
+            "zoom": 2.2
           },
           {
-            "t": 2.216,
+            "t": 3.967,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "laurinha": {
-          "start": {
-            "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "sly",
-            "z": 3,
-            "depth": 1.7,
-            "holding": "lupa",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 2.06,
-              "do": "apontar_camera",
-              "dur": 2.807
-            }
-          ]
-        }
-      },
-      "props": {
-        "nv": {
-          "start": {
-            "x": 1796.2,
-            "y": 260,
-            "z": 0,
-            "depth": 0.544
-          },
-          "exposure": 1,
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "cara": 1.0,
-                "x": 1796.2
-              },
-              "ease": "step"
-            },
-            {
-              "t": 2.216,
-              "pose": {
-                "x": 1969.9
-              },
-              "ease": "linear",
-              "in": 4.78
-            }
-          ]
-        }
-      },
-      "callouts": [],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.28,
-          "to": 2.196
-        }
-      ]
-    },
-    {
-      "id": "s05_refrao",
-      "title": "Brigadeiro, brigadeiro!",
-      "duration": 2.6507,
-      "description": "Brigadeiro, brigadeiro! / Foi você? Fala primeiro!",
-      "background": "plano_jardim",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
-            "x": 1300.0,
-            "y": 560.0,
-            "zoom": 2.4
-          },
-          {
-            "t": 2.651,
-            "x": 1300.0,
-            "y": 560.0,
-            "zoom": 2.496,
+            "y": 600,
+            "zoom": 2.35,
             "ease": "inout"
           }
         ],
@@ -507,72 +287,346 @@
         "laurinha": {
           "start": {
             "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "sly",
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
             "z": 3,
-            "depth": 1.7,
-            "holding": "lupa",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
+            "depth": 1.0,
+            "holding": "lupa"
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.0,
-              "do": "apontar_camera",
-              "dur": 2.651
-            }
-          ]
-        }
-      },
-      "props": {
-        "nv": {
-          "start": {
-            "x": 1796.2,
-            "y": 260,
-            "z": 0,
-            "depth": 0.544
-          },
-          "exposure": 1,
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "cara": 1.0,
-                "x": 1796.2
-              },
-              "ease": "step"
+              "do": "look_around",
+              "t": 0.1,
+              "dur": 1.857
             },
             {
-              "t": 2.594,
-              "pose": {
-                "x": 1969.9
-              },
-              "ease": "linear",
-              "in": 4.78
+              "do": "apontar_camera",
+              "t": 2.057,
+              "dur": 1.86
             }
           ]
         }
       },
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.28,
+          "to": 3.7
+        }
+      ],
+      "props": {},
       "callouts": [
         {
-          "t": 0.0,
-          "text": "FOI VOCÊ? FALA PRIMEIRO!",
-          "dur": 1.8,
+          "t": 2.06,
+          "text": "FOI VOCÊ?",
+          "dur": 1.3,
           "color": "roxo",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Brigadeiro, brigadeiro!",
+      "duration": 3.1333,
+      "description": "Brigadeiro, brigadeiro! / Quem comeu o brigadeiro?",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.133,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1170.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "lupa"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sneak",
+              "t": 0.1,
+              "dur": 1.0,
+              "to_x": 1190.0
+            },
+            {
+              "do": "point",
+              "t": 1.67,
+              "dur": 1.413
+            }
+          ]
+        },
+        "vovo_cico": {
+          "start": {
+            "x": 1440.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "shake_fist",
+              "t": 1.87,
+              "dur": 1.213
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 1.67,
+          "text": "QUEM COMEU?",
+          "dur": 1.3,
+          "color": "vermelho",
           "y": 170
         }
       ],
       "sing": [
         {
           "who": "laurinha",
+          "from": 0.203,
+          "to": 3.123
+        }
+      ],
+      "props": {
+        "bal0": {
+          "start": {
+            "x": 1070.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cor": 1.0,
+                "balanco": 0.0,
+                "enche": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.133,
+              "pose": {
+                "balanco": 3.1
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bal1": {
+          "start": {
+            "x": 1530.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cor": 2.0,
+                "balanco": 0.0,
+                "enche": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.133,
+              "pose": {
+                "balanco": 3.1
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Brigadeiro, brigadeiro!",
+      "duration": 2.216,
+      "description": "Brigadeiro, brigadeiro! / Foi você? Fala primeiro!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.0
+          },
+          {
+            "t": 2.216,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.1,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "peg": {
+          "start": {
+            "x": 1050.0,
+            "y": 1010,
+            "z": 2,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "n": 7.0,
+                "lado": 1.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.5,
+          "text": "PEGADAS!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [],
+      "fx": []
+    },
+    {
+      "id": "s05_refrao",
+      "title": "Brigadeiro, brigadeiro!",
+      "duration": 2.6507,
+      "description": "Brigadeiro, brigadeiro! / Foi você? Fala primeiro!",
+      "background": "plano_sala",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.651,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "chocolate": 1.0,
+            "holding": "brigadeiro"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "take",
+              "t": 0.1,
+              "dur": 0.8
+            },
+            {
+              "do": "entregar",
+              "t": 1.521,
+              "dur": 1.08
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": -0.16,
+          "text": "FOI VOCÊ?",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        },
+        {
+          "t": 1.72,
+          "text": "GUARDEI PRA VOCÊ!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
           "from": 0.0,
           "to": 2.631
         }
-      ]
+      ],
+      "fx": []
     },
     {
       "id": "s06_final",
@@ -583,16 +637,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
-            "t": 2.6333,
+            "t": 2.633,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.95,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -606,23 +661,24 @@
         "laurinha": {
           "start": {
             "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.7,
-            "holding": "brigadeiro",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
+            "depth": 1.0,
+            "holding": "brigadeiro_mordido"
           },
           "exposure": 1,
           "actions": [
             {
+              "do": "eat",
               "t": 0.1,
+              "dur": 1.51
+            },
+            {
               "do": "apontar_camera",
-              "dur": 2.533
+              "t": 1.71,
+              "dur": 0.873
             }
           ]
         }
@@ -630,37 +686,10 @@
       "props": {
         "bal0": {
           "start": {
-            "x": 1111.2907191149354,
-            "y": 640,
+            "x": 1070.0,
+            "y": 520,
             "z": 1,
-            "depth": 0.935
-          },
-          "exposure": 1,
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "cor": 0.0,
-                "balanco": 0.0
-              },
-              "ease": "step"
-            },
-            {
-              "t": 2.57,
-              "pose": {
-                "balanco": 1.6
-              },
-              "ease": "linear",
-              "in": 2.54
-            }
-          ]
-        },
-        "bal1": {
-          "start": {
-            "x": 1488.7092808850646,
-            "y": 640,
-            "z": 1,
-            "depth": 0.935
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
@@ -668,26 +697,53 @@
               "t": 0.0,
               "pose": {
                 "cor": 2.0,
-                "balanco": 0.0
+                "balanco": 0.0,
+                "enche": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 2.57,
+              "t": 2.633,
               "pose": {
-                "balanco": 1.6
+                "balanco": 2.6
               },
-              "ease": "linear",
-              "in": 2.54
+              "ease": "linear"
+            }
+          ]
+        },
+        "bal1": {
+          "start": {
+            "x": 1530.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cor": 3.0,
+                "balanco": 0.0,
+                "enche": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.633,
+              "pose": {
+                "balanco": 2.6
+              },
+              "ease": "linear"
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.2,
-          "text": "E VOCÊ? DIVIDE O SEU?",
-          "dur": 1.8,
+          "t": 1.71,
+          "text": "DIVIDE O SEU?",
+          "dur": 1.3,
           "color": "rosa",
           "y": 170
         }
@@ -702,27 +758,29 @@
       "transition_in": {
         "type": "deslizar_cima",
         "dur": 0.4
-      }
+      },
+      "fx": []
     },
     {
       "id": "s07_final",
       "title": "Dá um joinha!",
       "duration": 1.8,
       "description": "Dá um joinha!",
-      "background": "danca_raios_verde",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
             "t": 1.8,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -735,19 +793,19 @@
       "characters": {
         "vovo_cico": {
           "start": {
-            "x": 960.0,
-            "y": 1170,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "joy",
             "z": 3,
-            "depth": 1.7
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "bacana",
-              "dur": 1.6
+              "t": 0.1,
+              "dur": 1.65
             }
           ]
         }
@@ -755,10 +813,10 @@
       "props": {
         "joinha": {
           "start": {
-            "x": 960.0,
-            "y": 300,
+            "x": 1300.0,
+            "y": 330,
             "z": 4,
-            "depth": 0.7
+            "depth": 0.6
           },
           "exposure": 1,
           "keys": [
@@ -769,12 +827,11 @@
               }
             },
             {
-              "t": 0.4,
+              "t": 0.3,
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             }
           ]
         }
@@ -782,15 +839,8 @@
       "fx": [
         "estrelas"
       ],
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "DÁ UM JOINHA!",
-          "dur": 1.6,
-          "color": "azul",
-          "y": 170
-        }
-      ]
+      "callouts": [],
+      "sing": []
     },
     {
       "id": "s08_final",
@@ -801,16 +851,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 536.0387215734481,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 2.6333,
+            "t": 2.633,
             "x": 1300.0,
-            "y": 536.0387215734481,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -823,108 +874,103 @@
       "characters": {
         "luisinho": {
           "start": {
-            "x": 1140.0,
+            "x": 1180.0,
             "y": 930,
             "turn": 0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.7
+            "depth": 1.0,
+            "chocolate": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "point",
-              "dur": 2.533
-            }
-          ],
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "chocolate": 1.0
-              },
-              "ease": "step"
+              "t": 0.3,
+              "dur": 2.283
             }
           ]
         },
         "mamae": {
           "start": {
-            "x": 1460.0,
+            "x": 1450.0,
             "y": 930,
             "turn": -0.3,
-            "expr": "happy",
+            "expr": "joy",
             "z": 3,
-            "depth": 1.7
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "wave",
-              "dur": 2.433
+              "t": 0.3,
+              "dur": 2.283
             }
           ]
         }
       },
       "props": {
-        "nv": {
+        "bdj": {
           "start": {
-            "x": 1051.9,
-            "y": 260,
-            "z": 0,
-            "depth": 0.544
+            "x": 1450.0,
+            "y": 410,
+            "z": 4,
+            "depth": 0.36
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cara": 1.0,
-                "x": 1051.9
+                "quantos": 12.0,
+                "brilho": 0.0,
+                "treme": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 2.57,
+              "t": 2.633,
               "pose": {
-                "x": 1225.6
+                "treme": 5.27
               },
-              "ease": "linear",
-              "in": 2.54
+              "ease": "linear"
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.3,
+          "t": 0.2,
           "text": "CHAMA O PAPAI E A MAMÃE!",
-          "dur": 1.8,
+          "dur": 1.3,
           "color": "verde",
           "y": 170
         }
-      ]
+      ],
+      "fx": [],
+      "sing": []
     },
     {
       "id": "s09_final",
       "title": "Pra se inscrever no canal! Zum, zum!",
       "duration": 3.1,
       "description": "Pra se inscrever no canal! Zum, zum!",
-      "background": "danca_raios_vermelho",
+      "background": "plano_sala",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
             "t": 3.1,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -937,19 +983,24 @@
       "characters": {
         "laurinha": {
           "start": {
-            "x": 960.0,
-            "y": 1010,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.7
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "point",
-              "dur": 2.9
+              "t": 0.2,
+              "dur": 1.793
+            },
+            {
+              "do": "zum",
+              "t": 2.043,
+              "dur": 1.007
             }
           ]
         }
@@ -957,10 +1008,10 @@
       "props": {
         "botao": {
           "start": {
-            "x": 960.0,
+            "x": 1300.0,
             "y": 300,
             "z": 4,
-            "depth": 0.9
+            "depth": 0.55
           },
           "exposure": 1,
           "keys": [
@@ -976,24 +1027,49 @@
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             },
             {
-              "t": 1.6,
+              "t": 1.363,
               "pose": {
                 "aperta": 1.0
               },
-              "ease": "out",
-              "in": 1.57
+              "ease": "out"
             },
             {
-              "t": 1.9,
+              "t": 1.663,
               "pose": {
                 "aperta": 0.0
               },
-              "ease": "in",
-              "in": 0.27
+              "ease": "in"
+            },
+            {
+              "t": 2.143,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.443,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 3.003,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.303,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
             }
           ]
         }
@@ -1001,15 +1077,7 @@
       "fx": [
         "coracoes"
       ],
-      "callouts": [
-        {
-          "t": 0.5,
-          "text": "INSCREVA-SE!",
-          "dur": 1.8,
-          "color": "vermelho",
-          "y": 170
-        }
-      ],
+      "callouts": [],
       "sing": [
         {
           "who": "laurinha",
@@ -1027,16 +1095,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 1070.5,
-            "y": 540.0,
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
             "t": 2.6,
-            "x": 1070.5,
-            "y": 540.0,
-            "zoom": 1.808
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -1047,95 +1116,110 @@
         }
       },
       "characters": {
-        "laurinha": {
-          "start": {
-            "x": 881.7907191149354,
-            "y": 930,
-            "turn": 0.3,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.445
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.0,
-              "do": "wave",
-              "dur": 2.6
-            }
-          ]
-        },
         "vovo": {
           "start": {
-            "x": 1259.2092808850646,
-            "y": 930,
-            "turn": 0.0,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "joy",
             "z": 3,
-            "depth": 1.445
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.433,
+              "style": "balanco"
+            },
+            {
               "do": "wave",
-              "dur": 2.5
+              "t": 1.483,
+              "dur": 1.067
             }
           ]
         }
       },
       "props": {
-        "bal0": {
+        "bdj": {
           "start": {
-            "x": 881.7907191149354,
-            "y": 640,
-            "z": 1,
-            "depth": 0.935
+            "x": 1300.0,
+            "y": 430,
+            "z": 4,
+            "depth": 0.42
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cor": 0.0,
-                "balanco": 0.0
+                "quantos": 12.0,
+                "brilho": 1.0,
+                "treme": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 2.54,
+              "t": 2.6,
               "pose": {
-                "balanco": 1.6
+                "treme": 5.2
               },
-              "ease": "linear",
-              "in": 2.51
+              "ease": "linear"
+            }
+          ]
+        },
+        "bal0": {
+          "start": {
+            "x": 1070.0,
+            "y": 520,
+            "z": 1,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cor": 3.0,
+                "balanco": 0.0,
+                "enche": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "balanco": 2.6
+              },
+              "ease": "linear"
             }
           ]
         },
         "bal1": {
           "start": {
-            "x": 1259.2092808850646,
-            "y": 640,
+            "x": 1530.0,
+            "y": 520,
             "z": 1,
-            "depth": 0.935
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cor": 2.0,
-                "balanco": 0.0
+                "cor": 4.0,
+                "balanco": 0.0,
+                "enche": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 2.54,
+              "t": 2.6,
               "pose": {
-                "balanco": 1.6
+                "balanco": 2.6
               },
-              "ease": "linear",
-              "in": 2.51
+              "ease": "linear"
             }
           ]
         }
@@ -1145,27 +1229,14 @@
       ],
       "callouts": [
         {
-          "t": 0.2,
-          "text": "BRIGADEIRO!",
-          "dur": 1.05,
-          "color": "laranja",
-          "y": 170
-        },
-        {
-          "t": 1.3,
+          "t": 1.48,
           "text": "TCHAU!",
           "dur": 1.3,
           "color": "amarelo",
           "y": 170
         }
       ],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.207,
-          "to": 2.59
-        }
-      ],
+      "sing": [],
       "transition_in": {
         "type": "giro",
         "dur": 0.4
@@ -1180,16 +1251,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 580,
+            "zoom": 2.0
           },
           {
-            "t": 1.9334,
+            "t": 1.933,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 580,
+            "zoom": 2.15,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -1203,32 +1275,25 @@
         "luisinho": {
           "start": {
             "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "joy",
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
             "z": 3,
-            "depth": 1.7,
-            "holding": "brigadeiro",
-            "hand_n_x": -110,
-            "hand_n_y": 20,
-            "hand_n_bend": 0.5,
-            "paw_n": 1
+            "depth": 1.0,
+            "chocolate": 1.0,
+            "holding": "brigadeiro"
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "eat",
-              "dur": 1.833
-            }
-          ],
-          "keys": [
+              "t": 0.05,
+              "dur": 1.0
+            },
             {
-              "t": 0.0,
-              "pose": {
-                "chocolate": 1.0
-              },
-              "ease": "step"
+              "do": "laugh",
+              "t": 1.1,
+              "dur": 0.783
             }
           ]
         }
@@ -1236,55 +1301,55 @@
       "props": {
         "bal0": {
           "start": {
-            "x": 1111.2907191149354,
-            "y": 640,
+            "x": 1070.0,
+            "y": 520,
             "z": 1,
-            "depth": 0.935
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cor": 1.0,
-                "balanco": 0.0
+                "cor": 4.0,
+                "balanco": 0.0,
+                "enche": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 1.87,
+              "t": 1.933,
               "pose": {
-                "balanco": 1.2
+                "balanco": 1.9
               },
-              "ease": "linear",
-              "in": 1.84
+              "ease": "linear"
             }
           ]
         },
         "bal1": {
           "start": {
-            "x": 1488.7092808850646,
-            "y": 640,
+            "x": 1530.0,
+            "y": 520,
             "z": 1,
-            "depth": 0.935
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cor": 3.0,
-                "balanco": 0.0
+                "cor": 0.0,
+                "balanco": 0.0,
+                "enche": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 1.87,
+              "t": 1.933,
               "pose": {
-                "balanco": 1.2
+                "balanco": 1.9
               },
-              "ease": "linear",
-              "in": 1.84
+              "ease": "linear"
             }
           ]
         }
@@ -1292,14 +1357,16 @@
       "flash_in": true,
       "callouts": [
         {
-          "t": 0.2,
+          "t": 0.1,
           "text": "NHAC!",
-          "dur": 1.733,
-          "color": "vermelho",
+          "dur": 1.3,
+          "color": "laranja",
           "y": 170
         }
       ],
-      "transition_out": "fade"
+      "transition_out": "fade",
+      "fx": [],
+      "sing": []
     }
   ]
 }

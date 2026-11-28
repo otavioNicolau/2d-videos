@@ -23,7 +23,7 @@ from .plano import Flat, _surf
 
 W_INT, H = 2600, 1080
 CHAO_Y = 760
-CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar")
+CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro")
 GRAF_KINDS = ("raios", "xadrez", "brilho")
 CORES = {"roxo": ("#4A158F", "#9B4FF0"), "azul": ("#0A4FC0", "#3AA6FF"), "verde": ("#0B8740", "#46D677"),
          "laranja": ("#E85A08", "#FFA63A"), "rosa": ("#C2166C", "#FF6AB2"), "vermelho": ("#B00D28", "#FF4A5E")}
@@ -550,8 +550,53 @@ def jantar(rng):
     return s, W_INT
 
 
+def banheiro(rng):
+    """BANHEIRO da Vila Monstrinha (Fofolucos 10, "Banho de Monstrinho!"): azulejos lilás-clarinho (a Mimi rosa e o Gogo
+    verde aparecem bem), faixa de azulejos com bolinhas, janelinha redonda com céu, espelho oval e pia à esquerda,
+    toalheiro com toalhas coloridas e prateleira com frascos de xampu e um patinho à direita, piso xadrez branco/azul e
+    tapetinho. A BANHEIRA é objeto (`banheira`), posta no meio pelo roteiro."""
+    s, c = _surf(W_INT, H, ESC_CENA)
+    p = P(c)
+    p.rect(0, 0, W_INT, CHAO_Y, "#EEE6FF")
+    for x in range(0, W_INT, 120):                                               # azulejos
+        p.rect(x, 0, x + 4, CHAO_Y, "#DCD0F7")
+    for y in range(0, CHAO_Y, 120):
+        p.rect(0, y, W_INT, y + 4, "#DCD0F7")
+    p.rect(0, CHAO_Y - 330, W_INT, CHAO_Y - 270, "#BFE3FF")                        # faixa com bolinhas
+    for x in range(40, W_INT, 80):
+        p.circ(x, CHAO_Y - 300, 12, "#FFFFFF")
+    p.circ(1300, 230, 120, "#FFFFFF")                                             # janelinha redonda com céu
+    p.circ(1300, 230, 100, "#8FD3FF")
+    p.nuvem(1270, 250, 0.45)
+    p.rect(1296, 130, 1304, 330, "#FFFFFF")
+    p.oval(420, 330, 130, 160, "#C98A3A")                                         # espelho oval
+    p.oval(420, 330, 110, 140, "#DFF3FF")
+    p.poly([(350, 250), (400, 220), (380, 300)], "#FFFFFF", alpha=0.7)
+    p.rect(300, 560, 540, 600, "#FFFFFF", r=14)                                   # pia
+    p.rect(330, 600, 510, CHAO_Y, "#F4F4FA", r=12)
+    p.rect(405, 520, 435, 565, "#B8C4D0", r=6)
+    p.rect(2040, 300, 2440, 318, "#B8C4D0", r=8)                                   # toalheiro com toalhas
+    for x, cor, lis in ((2080, "#FF8FB8", "#FFC2D6"), (2230, "#7FD8C8", "#B8F0E6"), (2360, "#FFD23F", "#FFF0A0")):
+        p.rect(x, 310, x + 110, 560, cor, r=12)
+        p.rect(x, 500, x + 110, 520, lis)
+    p.rect(1700, 420, 1960, 440, "#C98A3A", r=8)                                   # prateleira: xampus e patinho
+    for x, cor, h in ((1720, "#FF7A59", 90), (1780, "#5BB8FF", 120), (1840, "#B98CFF", 80)):
+        p.rect(x, 420 - h, x + 44, 420, cor, r=12)
+        p.rect(x + 14, 420 - h - 18, x + 30, 420 - h, "#FFFFFF", r=4)
+    p.oval(1915, 395, 30, 22, "#FFD23F")
+    p.circ(1930, 365, 17, "#FFD23F")
+    p.poly([(1944, 362), (1964, 368), (1944, 374)], "#FF8A3D", smooth=False)
+    for i, x in enumerate(range(0, W_INT, 100)):                                  # piso xadrez
+        for j, y in enumerate(range(CHAO_Y, H, 100)):
+            p.rect(x, y, x + 100, y + 100, "#FFFFFF" if (i + j) % 2 == 0 else "#CFE8FF")
+    p.rect(0, CHAO_Y, W_INT, CHAO_Y + 14, "#B8C4E0")
+    p.oval(1300, 990, 360, 50, "#FF9EC4")                                         # tapetinho
+    p.oval(1300, 990, 300, 38, "#FFC2D6")
+    return s, W_INT
+
+
 SCENES = {"mon_parque": parque, "mon_vila": vila, "mon_quarto": quarto, "mon_palco": palco, "mon_noite": noite,
-          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar}
+          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro}
 
 
 # ───────────────────────── fundos gráficos ─────────────────────────

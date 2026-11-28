@@ -48,3 +48,13 @@ Andamento mais rápido encurta a música (a mesma letra a 130 em vez de 108 BPM 
 **1 bordão + intervalo de 6 s**, **ponte cantada 2 vezes** ("De novo!" no meio), **intervalo de 8 s** e **último refrão
 inteiro**. O verificador estima a duração com o andamento (≈1,3 compasso por linha cantada, medido nos takes reais:
 Fofolucos 02/03 e Laurinha 29) e avisa abaixo de 140 s. Laurinha 29–49: estimativa 2:23–2:33.
+
+## Músicas "DANÇA DO/DA ___" (27/11/2026 — usuário: "o Animadinhos faz muita música tipo dança do calango, dança do siri, dança do egito… quero criar nesse estilo também")
+Tipo de música FIXO dos dois canais: **"Dança do/da ___"** — cada música ensina UMA dança com passos fáceis para a
+criança dançar junto (receita completa em `canais/laurinha/musicas/BIBLIA_MUSICAL.md → Músicas "DANÇA DO/DA ___"`).
+Não copiar nome nem tema do Animadinhos; temas NOSSOS. No Fofolucos, a dança é **fofinha e assustadora** (5–8 anos,
+sem medo de verdade) e sempre com o RAWR num passo; nunca "monstro" (sempre "monstrinho").
+- Ideias (Fofolucos): Dança da Múmia (braço esticado, enrola o papel, tropeça — o "Egito" nosso), Dança do Esqueletinho
+  (balança os ossinhos, plec-plec), Dança do Fantasminha (flutua, "buuu!", some e aparece), Dança do Monstrinho (garra,
+  rawr, pisa forte), Dança da Gosma (derrete no chão e levanta), Dança do Vampirinho (capa pra lá e pra cá, sorriso de
+  dentinho), Dança da Aranha (oito patinhas, faz teia), Dança da Abóbora (rola, "Halloween" fofinho).

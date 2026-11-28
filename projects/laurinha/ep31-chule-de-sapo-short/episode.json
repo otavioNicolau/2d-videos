@@ -80,13 +80,16 @@
     },
     "botao": {
       "character": "botao_inscrever"
+    },
+    "poca": {
+      "character": "poca"
     }
   },
   "approval": {
     "storyboard": true,
     "final_render": false,
     "approved_by": "Otavio",
-    "notes": "storyboard do Short (último refrão até o fim; 1 da dupla por plano) aprovado pelo usuário em 26/11"
+    "notes": "Short 31 com roteiro próprio; usuário autorizou aprovar os storyboards (27/11, 'irei dormir pode seguir com a aprovação de todos')"
   },
   "scenes": [
     {
@@ -98,16 +101,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 540.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 3.6667,
+            "t": 3.667,
             "x": 1300.0,
-            "y": 540.0,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -118,256 +122,151 @@
         }
       },
       "characters": {
-        "mamae": {
-          "start": {
-            "x": 1300.0,
-            "y": 730,
-            "turn": 0.3,
-            "expr": "azedo",
-            "z": 2,
-            "depth": 1.0875
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.3,
-              "do": "tampar_nariz",
-              "dur": 3.367
-            }
-          ]
-        },
         "luisinho": {
           "start": {
-            "x": 1450.0,
-            "y": 970,
-            "turn": -0.3,
-            "expr": "azedo",
+            "x": 1185.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.5,
+              "do": "dance",
+              "t": 0.0,
+              "dur": 0.8,
+              "style": "festa"
+            },
+            {
               "do": "tampar_nariz",
-              "dur": 3.167
+              "t": 0.9,
+              "dur": 2.717
             }
           ]
         }
       },
       "props": {
-        "nv": {
-          "start": {
-            "x": 2230.5,
-            "y": 700,
-            "z": 5,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "keys": [
-            {
-              "t": 0.0,
-              "pose": {
-                "x": 2230.5,
-                "onda": 0.0,
-                "tam": 1.0
-              },
-              "ease": "step"
-            },
-            {
-              "t": 3.61,
-              "pose": {
-                "x": 369.5
-              },
-              "ease": "linear",
-              "in": 3.58
-            },
-            {
-              "t": 3.61,
-              "pose": {
-                "onda": 5.5
-              },
-              "ease": "linear",
-              "in": 3.58
-            },
-            {
-              "t": 3.61,
-              "pose": {
-                "tam": 1.0
-              },
-              "ease": "linear",
-              "in": 3.58
-            }
-          ]
-        },
         "sapo": {
           "start": {
-            "x": 1150.0,
-            "y": 970,
+            "x": 1450.0,
+            "y": 1000,
             "z": 3,
-            "depth": 1.885,
-            "lado": 1.0
+            "depth": 0.6,
+            "lado": -1.0
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "lid": 0.0
+                "croac": 0.0,
+                "pulo": 0.0,
+                "microfone": 0.0,
+                "lid": 0.0,
+                "coroa": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 0.0,
+              "t": 3.46,
               "pose": {
-                "pulo": 0.0
+                "croac": 0.0
+              }
+            },
+            {
+              "t": 3.66,
+              "pose": {
+                "croac": 1.0
               },
               "ease": "out"
             },
             {
-              "t": 0.21,
+              "t": 3.96,
               "pose": {
-                "pulo": 0.45
+                "croac": 0.0
               },
-              "ease": "out",
-              "in": 0.18
+              "ease": "in"
+            }
+          ]
+        },
+        "bota": {
+          "start": {
+            "x": 1360.0,
+            "y": 1010,
+            "z": 4,
+            "depth": 0.5
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "gira": 0.0,
+                "cheiro": 1.0,
+                "onda": 0.0
+              },
+              "ease": "step"
             },
             {
-              "t": 0.42,
+              "t": 3.667,
               "pose": {
-                "pulo": 0.0
+                "onda": 7.33,
+                "gira": 0.0
               },
-              "ease": "out",
-              "in": 0.18
+              "ease": "linear"
+            }
+          ]
+        },
+        "nv": {
+          "start": {
+            "x": 1420.0,
+            "y": 560,
+            "z": 5,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tam": 0.4,
+                "onda": 0.0,
+                "cara": 1.0
+              },
+              "ease": "step"
             },
             {
-              "t": 0.63,
+              "t": 0.6,
               "pose": {
-                "pulo": 0.45
+                "tam": 1.0
               },
-              "ease": "out",
-              "in": 0.18
+              "ease": "back"
             },
             {
-              "t": 0.84,
+              "t": 3.667,
               "pose": {
-                "pulo": 0.0
+                "onda": 7.33
               },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.05,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.26,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.47,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.68,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.89,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.1,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.31,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.52,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.73,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.94,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 3.15,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 3.36,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
+              "ease": "linear"
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.1,
+          "t": 0.14,
           "text": "QUE CHULÉ!",
-          "dur": 1.68,
+          "dur": 1.3,
           "color": "verde",
           "y": 170
         },
         {
-          "t": 1.83,
-          "text": "CHULÉ DE SAPO, Ê!",
-          "dur": 1.8,
-          "color": "roxo",
+          "t": 3.46,
+          "text": "Ê!",
+          "dur": 1.3,
+          "color": "amarelo",
           "y": 170
         }
       ],
@@ -378,7 +277,8 @@
           "to": 3.657
         }
       ],
-      "flash_in": true
+      "flash_in": true,
+      "fx": []
     },
     {
       "id": "s02_refrao",
@@ -389,16 +289,162 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 1192.6,
-            "y": 543.9612784265519,
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 3.2666,
-            "x": 1192.6,
-            "y": 543.9612784265519,
-            "zoom": 1.808
+            "t": 3.267,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1185.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "tampar_nariz",
+              "t": 0.1,
+              "dur": 1.593
+            },
+            {
+              "do": "point",
+              "t": 1.793,
+              "dur": 1.424
+            }
+          ]
+        }
+      },
+      "props": {
+        "sapo": {
+          "start": {
+            "x": 1450.0,
+            "y": 1000,
+            "z": 3,
+            "depth": 0.6,
+            "lado": -1.0
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "croac": 0.0,
+                "pulo": 0.0,
+                "microfone": 0.0,
+                "lid": 0.0,
+                "coroa": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.193,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 2.413,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.643,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        },
+        "nv": {
+          "start": {
+            "x": 1450.0,
+            "y": 560,
+            "z": 5,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tam": 0.4,
+                "onda": 0.0,
+                "cara": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "tam": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 3.267,
+              "pose": {
+                "onda": 6.53
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 1.79,
+          "text": "VAI LAVAR O PÉ!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Que chulé! Que chulé!",
+      "duration": 2.8334,
+      "description": "Que chulé! Que chulé! / Chulé de sapo, ê!",
+      "background": "plano_salao",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.833,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -409,202 +455,107 @@
         }
       },
       "characters": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.6,
+          "text": "ATÉ O GAMBÁ!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [],
       "props": {
-        "sapo": {
+        "gamba": {
           "start": {
-            "x": 1192.6,
-            "y": 930,
-            "z": 4,
-            "depth": 2.755,
-            "lado": 1.0
+            "x": 1300.0,
+            "y": 1010,
+            "z": 3,
+            "depth": 0.55
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "lid": 0.0
+                "tapa": 0.0,
+                "rabo": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 0.2,
+              "t": 0.6,
               "pose": {
-                "croac": 1.0
+                "tapa": 1.0
               },
               "ease": "out"
             },
             {
-              "t": 0.55,
+              "t": 2.833,
               "pose": {
-                "croac": 0.0
+                "rabo": 3.0
               },
-              "ease": "out",
-              "in": 0.32
-            },
-            {
-              "t": 1.8,
-              "pose": {
-                "croac": 1.0
-              },
-              "ease": "out",
-              "in": 1.22
-            },
-            {
-              "t": 2.15,
-              "pose": {
-                "croac": 0.0
-              },
-              "ease": "out",
-              "in": 0.32
+              "ease": "linear"
             }
           ]
         },
-        "bota": {
+        "nv": {
           "start": {
-            "x": 1381.3092808850645,
-            "y": 930,
+            "x": 1150.0,
+            "y": 600,
             "z": 5,
-            "depth": 1.885
+            "depth": 0.35
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "cheiro": 1.0,
-                "onda": 0.0
+                "tam": 0.4,
+                "onda": 0.0,
+                "cara": 1.0
               },
               "ease": "step"
             },
             {
-              "t": 3.21,
+              "t": 0.6,
               "pose": {
-                "onda": 2.0
+                "tam": 1.0
               },
-              "ease": "linear",
-              "in": 3.18
-            }
-          ]
-        }
-      },
-      "callouts": [
-        {
-          "t": 1.47,
-          "text": "VAI LAVAR O PÉ!",
-          "dur": 1.797,
-          "color": "azul",
-          "y": 170
-        }
-      ]
-    },
-    {
-      "id": "s03_refrao",
-      "title": "Que chulé! Que chulé!",
-      "duration": 2.8334,
-      "description": "Que chulé! Que chulé! / Chulé de sapo, ê!",
-      "background": "danca_raios_azul",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
-          },
-          {
-            "t": 2.8334,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "mamae": {
-          "start": {
-            "x": 800.0,
-            "y": 1010,
-            "turn": 0.2,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.232
-          },
-          "exposure": 1,
-          "actions": [
+              "ease": "back"
+            },
             {
-              "t": 0.0,
-              "do": "dance",
-              "dur": 2.833,
-              "style": "pezinho"
-            }
-          ]
-        },
-        "laurinha": {
-          "start": {
-            "x": 1120.0,
-            "y": 1010,
-            "turn": 0.0,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.232
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.05,
-              "do": "dance",
-              "dur": 2.783,
-              "style": "festa"
+              "t": 2.833,
+              "pose": {
+                "onda": 5.67
+              },
+              "ease": "linear"
             }
           ]
         }
-      },
-      "fx": [
-        "confete"
-      ],
-      "callouts": [
-        {
-          "t": 0.1,
-          "text": "QUE CHULÉ!",
-          "dur": 1.8,
-          "color": "verde",
-          "y": 170
-        }
-      ],
-      "sing": [
-        {
-          "who": "laurinha",
-          "from": 0.247,
-          "to": 2.823
-        }
-      ]
+      }
     },
     {
       "id": "s04_refrao",
       "title": "Que chulé! Que chulé!",
       "duration": 4.4666,
       "description": "Que chulé! Que chulé! / Vai lavar o pé!",
-      "background": "plano_jardim",
+      "background": "plano_banheiro",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
-            "t": 4.4666,
+            "t": 4.467,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -617,34 +568,34 @@
       "characters": {
         "luisinho": {
           "start": {
-            "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
+            "x": 1185.0,
+            "y": 990,
+            "turn": 0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "tampar_nariz",
-              "dur": 2.01
+              "t": 0.1,
+              "dur": 2.973
             },
             {
-              "t": 2.23,
-              "do": "point",
-              "dur": 2.237
+              "do": "bacana",
+              "t": 3.273,
+              "dur": 1.144
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 1.79,
-          "text": "VAI LAVAR O PÉ!",
-          "dur": 1.8,
-          "color": "azul",
+          "t": 3.27,
+          "text": "CHEIROSO!",
+          "dur": 1.3,
+          "color": "verde",
           "y": 170
         }
       ],
@@ -654,7 +605,140 @@
           "from": 0.013,
           "to": 3.673
         }
-      ]
+      ],
+      "props": {
+        "sapo": {
+          "start": {
+            "x": 1450.0,
+            "y": 1000,
+            "z": 3,
+            "depth": 0.6,
+            "lado": -1.0
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "croac": 0.0,
+                "pulo": 0.0,
+                "microfone": 0.0,
+                "lid": 0.0,
+                "coroa": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.0,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 1.22,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.45,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.2,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 2.42,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.65,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        },
+        "sab": {
+          "start": {
+            "x": 1340.0,
+            "y": 1010,
+            "z": 4,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "bolhas": 1.0,
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.4,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 1.6,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.8,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        },
+        "bolha": {
+          "start": {
+            "x": 1450.0,
+            "y": 700,
+            "z": 5,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 800,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.467,
+              "pose": {
+                "y": 250,
+                "balanco": 3.0
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": []
     },
     {
       "id": "s05_final",
@@ -665,85 +749,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
+            "y": 600,
+            "zoom": 2.2
           },
           {
-            "t": 4.0334,
+            "t": 4.033,
             "x": 1300.0,
-            "y": 523.9189189189188,
-            "zoom": 1.85
-          }
-        ],
-        "beat": {
-          "pulse": 0.0,
-          "bar_zoom": 0.04,
-          "sway": 6,
-          "bounce": 0
-        }
-      },
-      "characters": {
-        "luisinho": {
-          "start": {
-            "x": 1300.0,
-            "y": 930,
-            "turn": 0.0,
-            "expr": "happy",
-            "z": 3,
-            "depth": 1.45
-          },
-          "exposure": 1,
-          "actions": [
-            {
-              "t": 0.1,
-              "do": "apontar_camera",
-              "dur": 3.933
-            }
-          ]
-        }
-      },
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "E O SEU PÉ? TÁ CHEIROSO?",
-          "dur": 1.8,
-          "color": "rosa",
-          "y": 170
-        }
-      ],
-      "sing": [
-        {
-          "who": "luisinho",
-          "from": 0.167,
-          "to": 3.567
-        }
-      ],
-      "transition_in": {
-        "type": "giro",
-        "dur": 0.4
-      }
-    },
-    {
-      "id": "s06_final",
-      "title": "Dá um joinha!",
-      "duration": 1.6333,
-      "description": "Dá um joinha!",
-      "background": "danca_raios_verde",
-      "camera": {
-        "keys": [
-          {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
-          },
-          {
-            "t": 1.6333,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "y": 600,
+            "zoom": 2.35,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -756,19 +772,101 @@
       "characters": {
         "laurinha": {
           "start": {
-            "x": 960.0,
-            "y": 1170,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.507
+            },
+            {
+              "do": "tampar_nariz",
+              "t": 2.707,
+              "dur": 0.8
+            },
+            {
+              "do": "laugh",
+              "t": 3.607,
+              "dur": 0.376
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 1.39,
+          "text": "E O SEU PÉ?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.167,
+          "to": 3.567
+        }
+      ],
+      "transition_in": {
+        "type": "giro",
+        "dur": 0.4
+      },
+      "props": {},
+      "fx": []
+    },
+    {
+      "id": "s06_final",
+      "title": "Dá um joinha!",
+      "duration": 1.6333,
+      "description": "Dá um joinha!",
+      "background": "plano_salao",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.633,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
               "do": "bacana",
-              "dur": 1.433
+              "t": 0.1,
+              "dur": 1.483
             }
           ]
         }
@@ -776,10 +874,10 @@
       "props": {
         "joinha": {
           "start": {
-            "x": 960.0,
-            "y": 300,
+            "x": 1300.0,
+            "y": 330,
             "z": 4,
-            "depth": 0.7
+            "depth": 0.6
           },
           "exposure": 1,
           "keys": [
@@ -790,12 +888,11 @@
               }
             },
             {
-              "t": 0.4,
+              "t": 0.3,
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             }
           ]
         }
@@ -803,15 +900,8 @@
       "fx": [
         "estrelas"
       ],
-      "callouts": [
-        {
-          "t": 0.2,
-          "text": "DÁ UM JOINHA!",
-          "dur": 1.433,
-          "color": "azul",
-          "y": 170
-        }
-      ]
+      "callouts": [],
+      "sing": []
     },
     {
       "id": "s07_final",
@@ -822,16 +912,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 536.0387215734481,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 2.0333,
+            "t": 2.033,
             "x": 1300.0,
-            "y": 536.0387215734481,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -842,79 +933,88 @@
         }
       },
       "characters": {
-        "luisinho": {
+        "laurinha": {
           "start": {
-            "x": 1140.0,
+            "x": 1180.0,
             "y": 930,
             "turn": 0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
               "do": "point",
-              "dur": 1.933
+              "t": 0.2,
+              "dur": 1.783
             }
           ]
         },
         "mamae": {
           "start": {
-            "x": 1460.0,
+            "x": 1680.0,
             "y": 930,
             "turn": -0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
-              "do": "wave",
-              "dur": 1.833
+              "do": "walk",
+              "t": 0.0,
+              "dur": 0.7,
+              "to_x": 1450.0
+            },
+            {
+              "do": "tampar_nariz",
+              "t": 0.75,
+              "dur": 1.233
             }
           ]
         }
       },
       "callouts": [
         {
-          "t": 0.3,
+          "t": 0.2,
           "text": "CHAMA O PAPAI E A MAMÃE!",
-          "dur": 1.733,
+          "dur": 1.3,
           "color": "verde",
           "y": 170
         }
       ],
       "sing": [
         {
-          "who": "luisinho",
+          "who": "laurinha",
           "from": 0.1,
           "to": 2.023
         }
-      ]
+      ],
+      "props": {},
+      "fx": []
     },
     {
       "id": "s08_final",
       "title": "Pra se inscrever no canal! Zum, zum!",
       "duration": 2.408,
       "description": "Pra se inscrever no canal! Zum, zum!",
-      "background": "danca_raios_vermelho",
+      "background": "plano_salao",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
             "t": 2.408,
-            "x": 960,
-            "y": 620,
-            "zoom": 1.579
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -925,21 +1025,21 @@
         }
       },
       "characters": {
-        "luisinho": {
+        "laurinha": {
           "start": {
-            "x": 960.0,
-            "y": 1010,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.2,
               "do": "point",
-              "dur": 5.033
+              "t": 0.2,
+              "dur": 2.158
             }
           ]
         }
@@ -947,10 +1047,10 @@
       "props": {
         "botao": {
           "start": {
-            "x": 960.0,
+            "x": 1300.0,
             "y": 300,
             "z": 4,
-            "depth": 0.9
+            "depth": 0.55
           },
           "exposure": 1,
           "keys": [
@@ -966,24 +1066,21 @@
               "pose": {
                 "escala": 1.0
               },
-              "ease": "back",
-              "in": 0.37
+              "ease": "back"
             },
             {
-              "t": 1.6,
+              "t": 1.547,
               "pose": {
                 "aperta": 1.0
               },
-              "ease": "out",
-              "in": 1.57
+              "ease": "out"
             },
             {
-              "t": 1.9,
+              "t": 1.847,
               "pose": {
                 "aperta": 0.0
               },
-              "ease": "in",
-              "in": 0.27
+              "ease": "in"
             }
           ]
         }
@@ -991,18 +1088,10 @@
       "fx": [
         "coracoes"
       ],
-      "callouts": [
-        {
-          "t": 0.5,
-          "text": "INSCREVA-SE!",
-          "dur": 1.8,
-          "color": "vermelho",
-          "y": 170
-        }
-      ],
+      "callouts": [],
       "sing": [
         {
-          "who": "luisinho",
+          "who": "laurinha",
           "from": 0.087,
           "to": 2.388
         }
@@ -1013,20 +1102,20 @@
       "title": "Pra se inscrever no canal! Zum, zum!",
       "duration": 2.8254,
       "description": "Pra se inscrever no canal! Zum, zum!",
-      "background": "danca_raios_vermelho",
+      "background": "plano_salao",
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 960.0,
-            "y": 760.0,
-            "zoom": 2.0
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
           },
           {
             "t": 2.825,
-            "x": 960.0,
-            "y": 760.0,
-            "zoom": 2.08,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
             "ease": "inout"
           }
         ],
@@ -1040,19 +1129,25 @@
       "characters": {
         "luisinho": {
           "start": {
-            "x": 960.0,
-            "y": 1010,
-            "turn": 0.2,
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.0,
-              "do": "point",
-              "dur": 2.825
+              "do": "zum",
+              "t": 0.219,
+              "dur": 1.5
+            },
+            {
+              "do": "dance",
+              "t": 1.8,
+              "dur": 0.975,
+              "style": "festa"
             }
           ]
         }
@@ -1060,10 +1155,10 @@
       "props": {
         "botao": {
           "start": {
-            "x": 960.0,
+            "x": 1300.0,
             "y": 300,
             "z": 4,
-            "depth": 0.9
+            "depth": 0.55
           },
           "exposure": 1,
           "keys": [
@@ -1071,9 +1166,35 @@
               "t": 0.0,
               "pose": {
                 "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.319,
+              "pose": {
+                "aperta": 1.0
               },
-              "ease": "in",
-              "in": 0.27
+              "ease": "out"
+            },
+            {
+              "t": 0.569,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 1.179,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.479,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
             }
           ]
         }
@@ -1099,16 +1220,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
-            "x": 1586.3,
-            "y": 540.0,
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
             "t": 3.4,
-            "x": 1586.3,
-            "y": 540.0,
-            "zoom": 1.808
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -1121,19 +1243,24 @@
       "characters": {
         "luisinho": {
           "start": {
-            "x": 1746.3,
-            "y": 930,
-            "turn": -0.3,
+            "x": 1185.0,
+            "y": 990,
+            "turn": 0.3,
             "expr": "happy",
             "z": 3,
-            "depth": 1.45
+            "depth": 1.0
           },
           "exposure": 1,
           "actions": [
             {
-              "t": 0.1,
-              "do": "wave",
-              "dur": 3.3
+              "do": "take",
+              "t": 0.5,
+              "dur": 0.8
+            },
+            {
+              "do": "tampar_nariz",
+              "t": 1.4,
+              "dur": 1.95
             }
           ]
         }
@@ -1141,75 +1268,30 @@
       "props": {
         "sapo": {
           "start": {
-            "x": 1426.3,
-            "y": 930,
-            "z": 4,
-            "depth": 2.03,
-            "lado": 1.0
+            "x": 1450.0,
+            "y": 1000,
+            "z": 3,
+            "depth": 0.6,
+            "lado": -1.0
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "lid": 0.0
+                "croac": 0.0,
+                "pulo": 0.0,
+                "microfone": 0.0,
+                "lid": 0.0,
+                "coroa": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 0.0,
+              "t": 1.2,
               "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out"
-            },
-            {
-              "t": 0.21,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 0.42,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 0.63,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 0.84,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.05,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.26,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
+                "croac": 0.0
+              }
             },
             {
               "t": 1.4,
@@ -1219,104 +1301,83 @@
               "ease": "out"
             },
             {
-              "t": 1.47,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.68,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 1.75,
+              "t": 1.7,
               "pose": {
                 "croac": 0.0
               },
-              "ease": "out",
-              "in": 0.32
+              "ease": "in"
+            }
+          ]
+        },
+        "meia": {
+          "start": {
+            "x": 1330.0,
+            "y": 1010,
+            "z": 4,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "suja": 1.0,
+                "onda": 0.0,
+                "cor": 2.0
+              },
+              "ease": "step"
             },
             {
-              "t": 1.89,
+              "t": 3.4,
               "pose": {
-                "pulo": 0.45
+                "onda": 6.8
               },
-              "ease": "out",
-              "in": 0.18
+              "ease": "linear"
+            }
+          ]
+        },
+        "nv": {
+          "start": {
+            "x": 1440.0,
+            "y": 560,
+            "z": 5,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "tam": 0.4,
+                "onda": 0.0,
+                "cara": 1.0
+              },
+              "ease": "step"
             },
             {
-              "t": 2.1,
+              "t": 0.6,
               "pose": {
-                "pulo": 0.0
+                "tam": 1.0
               },
-              "ease": "out",
-              "in": 0.18
+              "ease": "back"
             },
             {
-              "t": 2.31,
+              "t": 3.4,
               "pose": {
-                "pulo": 0.45
+                "onda": 6.8
               },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.52,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.73,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 2.94,
-              "pose": {
-                "pulo": 0.0
-              },
-              "ease": "out",
-              "in": 0.18
-            },
-            {
-              "t": 3.15,
-              "pose": {
-                "pulo": 0.45
-              },
-              "ease": "out",
-              "in": 0.18
+              "ease": "linear"
             }
           ]
         }
       },
-      "fx": [
-        "coracoes"
-      ],
+      "fx": [],
       "callouts": [
         {
-          "t": 0.2,
+          "t": 0.97,
           "text": "QUE CHULÉ!",
-          "dur": 1.25,
+          "dur": 1.3,
           "color": "verde",
-          "y": 170
-        },
-        {
-          "t": 1.5,
-          "text": "TCHAU!",
-          "dur": 1.8,
-          "color": "amarelo",
           "y": 170
         }
       ],
@@ -1341,16 +1402,17 @@
       "camera": {
         "keys": [
           {
-            "t": 0.0,
+            "t": 0,
             "x": 1300.0,
-            "y": 543.9612784265519,
+            "y": 544.0,
             "zoom": 1.808
           },
           {
-            "t": 7.3666,
+            "t": 7.367,
             "x": 1300.0,
-            "y": 543.9612784265519,
-            "zoom": 1.808
+            "y": 544.0,
+            "zoom": 1.95,
+            "ease": "inout"
           }
         ],
         "beat": {
@@ -1360,71 +1422,162 @@
           "bounce": 0
         }
       },
-      "characters": {},
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1185.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.05,
+              "dur": 1.633
+            },
+            {
+              "do": "laugh",
+              "t": 1.833,
+              "dur": 1.6
+            },
+            {
+              "do": "zum",
+              "t": 3.633,
+              "dur": 3.684
+            }
+          ]
+        }
+      },
       "props": {
         "sapo": {
           "start": {
-            "x": 1300.0,
-            "y": 930,
-            "z": 4,
-            "depth": 2.755,
-            "lado": 1.0
+            "x": 1450.0,
+            "y": 1000,
+            "z": 3,
+            "depth": 0.6,
+            "lado": -1.0
           },
           "exposure": 1,
           "keys": [
             {
               "t": 0.0,
               "pose": {
-                "lid": 0.0
+                "croac": 0.0,
+                "pulo": 0.0,
+                "microfone": 0.0,
+                "lid": 0.0,
+                "coroa": 0.0
               },
               "ease": "step"
             },
             {
-              "t": 0.2,
+              "t": 0.733,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 0.953,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.183,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.533,
+              "pose": {
+                "croac": 0.0
+              }
+            },
+            {
+              "t": 2.733,
               "pose": {
                 "croac": 1.0
               },
               "ease": "out"
             },
             {
-              "t": 0.55,
+              "t": 3.033,
               "pose": {
                 "croac": 0.0
               },
-              "ease": "out",
-              "in": 0.32
+              "ease": "in"
             },
             {
-              "t": 1.2,
+              "t": 4.033,
+              "pose": {
+                "croac": 0.0
+              }
+            },
+            {
+              "t": 4.233,
               "pose": {
                 "croac": 1.0
               },
-              "ease": "out",
-              "in": 0.62
+              "ease": "out"
             },
             {
-              "t": 1.55,
+              "t": 4.533,
               "pose": {
                 "croac": 0.0
               },
-              "ease": "out",
-              "in": 0.32
+              "ease": "in"
             },
             {
-              "t": 2.4,
+              "t": 0.733,
               "pose": {
-                "croac": 1.0
+                "x": 1450.0
               },
-              "ease": "out",
-              "in": 0.82
+              "ease": "inout"
             },
             {
-              "t": 2.75,
+              "t": 1.033,
               "pose": {
-                "croac": 0.0
+                "x": 1460.0
               },
-              "ease": "out",
-              "in": 0.32
+              "ease": "inout"
+            }
+          ]
+        },
+        "poca": {
+          "start": {
+            "x": 1460.0,
+            "y": 1030,
+            "z": 2,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "splash": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.033,
+              "pose": {
+                "splash": 0.0
+              }
+            },
+            {
+              "t": 1.633,
+              "pose": {
+                "splash": 1.0
+              },
+              "ease": "out"
             }
           ]
         }
@@ -1432,14 +1585,25 @@
       "flash_in": true,
       "callouts": [
         {
-          "t": 0.2,
+          "t": 0.1,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.03,
           "text": "PLOFT!",
-          "dur": 1.8,
-          "color": "rosa",
+          "dur": 1.3,
+          "color": "azul",
           "y": 170
         }
       ],
-      "transition_out": "fade"
+      "transition_out": "fade",
+      "fx": [
+        "estrelas"
+      ],
+      "sing": []
     }
   ]
 }

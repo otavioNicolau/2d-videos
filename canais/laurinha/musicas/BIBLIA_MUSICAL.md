@@ -325,3 +325,18 @@ O **2º verso é sempre NOVO**, continuando a história com uma virada engraçad
 **ponte tem duas metades diferentes** ("E mais!" + comandos novos), não "De novo!" + repetição. O refrão continua se
 repetindo (é ele que a criança decora). Feito em 29–49 em 21/11. O aviso de "variedade" do verificador (34 linhas
 diferentes × 20–25 da referência) fica aceito.
+
+## Músicas "DANÇA DO/DA ___" (27/11/2026 — usuário: "o Animadinhos faz muita música tipo dança do calango, dança do siri, dança do egito… quero criar nesse estilo também")
+Tipo de música FIXO do canal (os dois canais): **"Dança do/da ___"** — cada música ensina UMA dança com passos de bicho/coisa,
+para a criança dançar junto. Não copiar nome nem tema do Animadinhos (nada de calango, siri, egito); temas NOSSOS.
+- **Gancho = o nome da dança** ("Dança da Galinha!"), cantado no refrão e no título.
+- **Refrão-desafio = os passos**: 2–3 movimentos fáceis e repetidos ("bate a asa, cisca o chão, cocoricó!").
+- **Verso 1** = quem inventou a dança e onde (história curtinha); **ponte** = comandos dos passos, um a um, e no fim
+  "mais rápido!/estátua!"; **verso 2** = a VIRADA engraçada (alguém dança errado e vira passo novo, o bicho de verdade aparece…).
+- Animação: cada passo vira um estilo de dança/ação próprio (ensinado no refrão e repetido igual — a criança aprende).
+- Já existem: 08 Dança da Formiguinha, 18 Robô Dançarino, 43 Dança da Minhoca (planejada).
+- Ideias (Laurinha — bichinhos do jardim/fazenda): Dança da Galinha (bate asa, cisca, cocoricó), Dança do Sapo (agacha e
+  pula, língua pra fora), Dança da Tartaruga (devagar… e depressa!), Dança do Caranguejo (anda de lado, pinça), Dança do
+  Canguru (pula com o bebê na bolsa), Dança do Macaco (coça, pula, banana), Dança da Abelhinha (zum, bunda pra lá e pra cá
+  — combina com a assinatura "zum"), Dança do Espantalho (São João: braço duro, cabeça de palha), Dança do Pinguim-Gelado
+  (escorrega e treme de frio).

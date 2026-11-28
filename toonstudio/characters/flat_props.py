@@ -128,6 +128,16 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         for j in range(6):
             yy = -62 + j * 12
             ln(k, Q([(10, yy), (26, yy)]), PAL["pente"], w=LINE * 0.9)
+    elif name == "colher":                                    # 35 Banda da Turminha: colher de pau (baqueta da panela)
+        ln(k, Q([(0, 18), (0, -70)]), "#B9803F", w=LINE * 2.2)
+        shape(k, ellipse_pts(*q(0, -86), 16 * S, 24 * S, 0, 18), "#D39A55", line="#8E5E33")
+    elif name == "peneira":                                   # 35: peneira de cozinha (o chique-chique do vovô)
+        cx, cy = q(0, -60)
+        shape(k, ellipse_pts(cx, cy, 58 * S, 58 * S, 0, 30), "#E9EEF2", line="#8FA1B0")
+        for j in (-2, -1, 0, 1, 2):
+            ln(k, [(cx + j * 20 * S, cy - 50 * S), (cx + j * 20 * S, cy + 50 * S)], "#B8C6D2", w=LINE * 0.6)
+            ln(k, [(cx - 50 * S, cy + j * 20 * S), (cx + 50 * S, cy + j * 20 * S)], "#B8C6D2", w=LINE * 0.6)
+        ln(k, Q([(0, 18), (0, -4)]), "#8FA1B0", w=LINE * 1.8)
     elif name == "garrafinha":
         x0, y0 = q(-20 * f, -76)
         x1, y1 = q(20 * f, 22)
@@ -1496,12 +1506,14 @@ class Poca(_Prop):
     """Poça d'água (para eles, um lago). `splash` 0→1 respingos subindo e caindo (pulo na poça)."""
 
     def __init__(self):
-        super().__init__("poca", "Poça", (1100, 600), (550, 500), 200, {"splash": 0.0})
+        super().__init__("poca", "Poça", (1100, 600), (550, 500), 200, {"splash": 0.0, "lama": 0.0})
 
     def paint(self, k, P):
-        shape(k, ellipse_pts(0, -20, 430, 70, 0, 36), "#7FC8FA", line="#3E8FD6")
-        ln(k, [(-250, -30), (-150, -40)], "#FFFFFF", w=LINE * 1.2)
-        ln(k, [(120, -14), (230, -22)], "#FFFFFF", w=LINE * 1.2)
+        lama = P.get("lama", 0.0) > 0.5                       # Fofolucos 10: poça de LAMA no quintal
+        cor, lin, gota, glin = (("#8A5A34", "#5E3B1F", "#9C6A40", "#6E4526") if lama else ("#7FC8FA", "#3E8FD6", "#9CD8FF", "#4A9BE0"))
+        shape(k, ellipse_pts(0, -20, 430, 70, 0, 36), cor, line=lin)
+        ln(k, [(-250, -30), (-150, -40)], "#C9A27A" if lama else "#FFFFFF", w=LINE * 1.2)
+        ln(k, [(120, -14), (230, -22)], "#C9A27A" if lama else "#FFFFFF", w=LINE * 1.2)
         s = max(0.0, min(1.0, P["splash"]))
         if 0.02 < s < 0.98:
             for j in range(10):
@@ -1509,7 +1521,7 @@ class Poca(_Prop):
                 rr = 80 + 300 * s
                 x = math.cos(a) * rr
                 y = -40 - math.sin(a) * rr * 1.1 + 260 * s * s
-                shape(k, ellipse_pts(x, y, 16, 20, 0, 12), "#9CD8FF", line="#4A9BE0")
+                shape(k, ellipse_pts(x, y, 16, 20, 0, 12), gota, line=glin)
 
 
 class Plantinha(_Prop):
@@ -4591,3 +4603,58 @@ class Fogueira(_Prop):
 
 
 PROPS.update({"panelao": Panelao, "pipoca": Pipoca, "fogueira": Fogueira})
+
+
+
+# ───────────────────────── Fofolucos 10 "Banho de Monstrinho!" ─────────────────────────
+
+class Banheira(_Prop):
+    """BANHEIRA de pezinho (Banho de Monstrinho): louça branca com borda azul-clara e pezinhos dourados; quem toma banho
+    fica ATRÁS (z menor) e aparece da barriga para cima. Canais: `espuma` 0→1 montanha de espuma na borda (cresce);
+    `bolhas` fase contínua (bolhinhas subindo e estourando); `respingo` 0→1 respingos de água (sacudiu/pulou);
+    `patinho` 1 = patinho de borracha boiando na espuma. Origem = chão, no meio da banheira."""
+
+    def __init__(self):
+        super().__init__("banheira", "Banheira", (1400, 900), (700, 840), 330,
+                         {"espuma": 1.0, "bolhas": 0.0, "respingo": 0.0, "patinho": 1.0})
+
+    def paint(self, k, P):
+        for x in (-250, 250):                                                       # pezinhos dourados
+            shape(k, [(x - 34, -40), (x + 34, -40), (x + 22 * (1 if x > 0 else -1) + 10, 0), (x - 10, 0)], "#F2B632", line="#C98A1A")
+        corpo = [(-370, -300), (370, -300), (360, -200), (320, -90), (240, -40), (-240, -40), (-320, -90), (-360, -200)]
+        shape(k, corpo, "#FFFFFF", line="#B8D4E8")
+        shape(k, [(-300, -250), (-250, -110), (-200, -90)], "#EEF6FC", line=None)
+        box(k, -395, -330, 395, -290, "#BFE3FF", line="#8FC3E8", r=20)               # borda
+        e = max(0.0, min(1.0, P["espuma"]))
+        if e > 0.02:                                                                 # montanha de espuma na borda
+            for j, (x, r) in enumerate(((-330, 44), (-260, 58), (-180, 50), (-100, 64), (-20, 56), (60, 66), (140, 52),
+                                        (220, 60), (300, 48), (350, 36))):
+                rr = r * (0.45 + 0.55 * e)
+                y = -330 - rr * 0.55 - 26 * e * (0.5 + 0.5 * math.sin(j * 1.7))
+                shape(k, ellipse_pts(x, y, rr, rr * 0.9, 0, 18), "#FFFFFF", line="#D6E8F5")
+        if P.get("patinho", 0.0) > 0.5:                                              # patinho de borracha na espuma
+            px, py = 250, -360 - 30 * e
+            shape(k, ellipse_pts(px, py, 52, 34, 0, 18), "#FFD23F", line="#E0A800")
+            shape(k, ellipse_pts(px + 30, py - 40, 28, 26, 0, 16), "#FFD23F", line="#E0A800")
+            shape(k, [(px + 52, py - 44), (px + 82, py - 36), (px + 52, py - 30)], "#FF8A3D", line=None)
+            shape(k, ellipse_pts(px + 36, py - 46, 5, 6, 0, 8), "#2A1630", line=None)
+        ph = P["bolhas"]
+        for j in range(6):                                                            # bolhinhas subindo
+            u = (ph * 0.6 + j / 6) % 1.0
+            x = -300 + j * 120 + 30 * math.sin(ph * 3 + j)
+            y = -400 - 420 * u
+            r = 16 + 10 * (j % 3)
+            if u < 0.92:
+                shape(k, ellipse_pts(x, y, r, r, 0, 16), "#DFF3FF", line="#9CCDF0", alpha=0.75)
+                ln(k, [(x - r * 0.4, y - r * 0.3), (x - r * 0.1, y - r * 0.55)], "#FFFFFF", w=LINE * 0.7)
+        s = max(0.0, min(1.0, P["respingo"]))
+        if 0.02 < s < 0.98:                                                          # respingos de água
+            for j in range(10):
+                a = math.pi * (0.08 + 0.84 * j / 9)
+                rr = 120 + 320 * s
+                x = math.cos(a) * rr
+                y = -360 - math.sin(a) * rr * 0.9 + 300 * s * s
+                shape(k, ellipse_pts(x, y, 14, 18, 0, 12), "#9CD8FF", line="#4A9BE0")
+
+
+PROPS.update({"banheira": Banheira})

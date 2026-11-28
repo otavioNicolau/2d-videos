@@ -89,7 +89,27 @@ class FlatMonstro(FlatMuri):
             for dx, dy, r in ((-40, -60, 9), (44, -40, 11), (-46, -10, 7)):
                 q = T((dx * (1 - 0.4 * s), dy))
                 self._blob(ink, q[0], q[1], r, r, L.extra["manchas"])
+        est = P.get("estufa", 0.0)
+        if est > 0.01 and L.extra.get("pelagem"):          # Fofolucos 10: o pelo SECA e ESTUFA — vira uma nuvem fofa redondinha
+            cc = T((0, -122))
+            rb = 70 + 140 * est
+            n = 26
+            pts = []
+            for j in range(n * 2):
+                a_ = math.pi * 2 * j / (n * 2)
+                rr = rb * (1.08 if j % 2 == 0 else 0.94)
+                pts.append((cc[0] + math.cos(a_) * rr, cc[1] + math.sin(a_) * rr * 0.92))
+            self._shape(ink, pts, L.extra["pelagem"], smooth=False)
+            self._blob(ink, cc[0] - rb * 0.25, cc[1] - rb * 0.3, rb * 0.35, rb * 0.22, "#FFFFFF", alpha=0.25 * est)
         self._head(ink, P, C, hv, ht)
+        lam = P.get("lama", 0.0)
+        if lam > 0.01:                                      # Fofolucos 10: manchas de LAMA (somem com o banho)
+            for dx, dy, rx, ry in ((-30, -40, 22, 16), (36, -66, 16, 12), (14, -8, 18, 12), (-44, -78, 12, 9)):
+                q = T((dx, dy))
+                self._blob(ink, q[0], q[1], rx, ry, "#7A4E2D", alpha=0.9 * lam)
+            for ax, ay, rr in ((-0.5, -0.35, 20), (0.45, 0.25, 16), (0.1, -0.6, 13), (-0.25, 0.45, 11)):
+                q = rot((C[0] + ax * R_CAB, C[1] + ay * R_CAB), ht, C)
+                self._blob(ink, q[0], q[1], rr, rr * 0.8, "#7A4E2D", alpha=0.9 * lam)
         self._arm(ink, P, "n", T((lerp(-42 * f, -8 * f, s), -64)), f, behind=False)
 
     def _arm(self, k: Ink, P, which, S, f, behind):
