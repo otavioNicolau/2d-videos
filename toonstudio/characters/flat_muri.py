@@ -111,7 +111,7 @@ class FlatMuri(Character):
                 "foot_f_x": 16.0, "foot_f_y": 0.0, "foot_f_bend": 0.0, "foot_f_rot": 0.0,
                 "mouth": "X", "smile": 0.8, "brow_y": 0.2, "blush": 1.0, "stars": 0.0, "speed": 0.0,
                 "holding": "", "holding_f": "", "wing_phase": 0.0, "bank": 0.0, "dangle": 0.0, "hair_bounce": 0.0,
-                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
+                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
                 "despenteado": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
                 "boca_o": 0.0,
             })
@@ -192,6 +192,17 @@ class FlatMuri(Character):
         if P.get("mochila", 0) > 0.5:          # alças por cima dos ombros
             for side in (-1, 1):
                 self._line(ink, [T((side * 26 - f * s * 10, -76)), T((side * 30, -20))], "#3E7BD6" if not L.bow else "#F0509A", w=LINE * 1.6)
+        mf = P.get("mochila_frente", 0.0)
+        if mf > 0.02:                          # Laurinha 37: a MOCHILA NA FRENTE (igual à bolsa da dona Canguru)
+            cor = "#3E7BD6" if not L.bow else "#8F6BFF"  # roxinha na Laurinha (a rosa sumia no corpo rosa)
+            for side in (-1, 1):               # alças subindo pros ombros
+                self._line(ink, [T((side * 30, -78)), T((side * 30 + f * 10, -40))], dark(cor, 0.85), w=LINE * 1.6)
+            ox = f * 14 + f * 8 * math.sin(P.get("mochila_mexe", 0.0) * math.pi * 6)
+            pts = [T(p) for p in ((ox - 54, -70), (ox + 54, -70), (ox + 60, 8), (ox - 60, 8))]
+            self._shape(ink, pts, cor, smooth=False)
+            bol = [T(p) for p in ((ox - 36, -30), (ox + 36, -30), (ox + 38, 0), (ox - 38, 0))]
+            self._shape(ink, bol, dark(cor, 0.9), smooth=False)
+            self._line(ink, [T((ox - 44, -50)), T((ox + 44, -50))], "#FFFFFF", w=LINE * 1.2)
         if L.extra.get("colar"):               # colar de bolinhas (mamãe)
             for j in range(7):
                 a = math.pi * (0.15 + 0.7 * j / 6)
@@ -645,6 +656,18 @@ class FlatMuri(Character):
         """Boca de traço (fechada) ou forma escura com língua (aberta). 9 visemas + sorriso."""
         shapes = {"X": (1.0, 0), "A": (0.8, 0), "B": (1.0, 8), "C": (1.05, 18), "D": (1.15, 30), "E": (0.75, 22),
                   "F": (0.5, 10), "G": (0.95, 6), "H": (1.0, 20)}
+        lg = max(0.0, min(1.0, P.get("lingua", 0.0)))
+        if lg > 0.04:                                  # Laurinha 36: MOSTRA A LÍNGUA (boquinha aberta + língua rosa para fora)
+            cx, cy = M
+            w = 22 * (1 - 0.3 * s)
+            P_ = k.shape([(cx - w, cy - 5), (cx + w, cy - 5), (cx + w * 0.55, cy + 9), (cx - w * 0.55, cy + 9)],
+                         fill=_rgba("#5C1E2E"), line=0)
+            k.shape(P_, fill=None, brush=Brush(LINE, 0.0, _rgba(line), 0.0), dense=True, line=LINE)
+            ty = cy + 4 + 18 * lg
+            Tg = k.shape(ellipse_pts(cx, ty, 15, 10 + 14 * lg, 0, 16), fill=_rgba("#F27A8E"), line=0)
+            k.shape(Tg, fill=None, brush=Brush(LINE * 0.8, 0.0, _rgba(line), 0.0), dense=True, line=LINE * 0.8)
+            self._line(k, [(cx, ty - 4), (cx, ty + 8 * lg)], "#D4536B", w=LINE * 0.7)
+            return
         o = max(0.0, min(1.0, P.get("boca_o", 0.0)))
         if o > 0.04:                                   # boca redonda em "O" (espanto, "círculo!"): oval escuro com língua
             cx, cy = M

@@ -110,6 +110,31 @@ class FlatMonstro(FlatMuri):
             for ax, ay, rr in ((-0.5, -0.35, 20), (0.45, 0.25, 16), (0.1, -0.6, 13), (-0.25, 0.45, 11)):
                 q = rot((C[0] + ax * R_CAB, C[1] + ay * R_CAB), ht, C)
                 self._blob(ink, q[0], q[1], rr, rr * 0.8, "#7A4E2D", alpha=0.9 * lam)
+        mu = P.get("mumia", 0.0)
+        if mu > 0.01:                                       # Fofolucos 11: enrolado de PAPEL HIGIÊNICO (faixas brancas)
+            alpha = min(1.0, mu * 1.4)
+            for j, (dy, inc) in enumerate(((-72, 0.10), (-50, -0.08), (-28, 0.09), (-6, -0.07))):
+                a_ = T((-58, dy)); b_ = T((58, dy + 30 * inc))
+                self._line(ink, [a_, b_], "#F4F1E6", w=17)
+                self._line(ink, [a_, b_], "#D9D3C0", w=3, alpha=alpha) if False else None
+            # cabeça: testa e queixo inteiros; no meio só as PONTAS dos lados — o rosto (olhos e boca) fica sempre à mostra (28/11)
+            for j, (dy, inc, x_in) in enumerate(((-0.68, 0.10, 0.0), (-0.22, -0.08, 0.66), (0.22, 0.08, 0.66), (0.74, -0.05, 0.0))):
+                if mu < 0.25 * (j + 1) - 0.05:              # desenrola de baixo pra cima… enrola de cima pra baixo
+                    continue
+                y0 = C[1] + dy * R_CAB
+                w0 = R_CAB * (1 - abs(dy) * 0.42)
+                if x_in <= 0.0:
+                    pa = rot((C[0] - w0, y0), ht, C); pb = rot((C[0] + w0, y0 + inc * R_CAB), ht, C)
+                    self._line(ink, [pa, pb], "#F4F1E6", w=18)
+                    continue
+                xi = R_CAB * x_in
+                for sd in (-1, 1):
+                    pa = rot((C[0] + sd * w0, y0 + (inc * R_CAB if sd > 0 else 0.0)), ht, C)
+                    pb = rot((C[0] + sd * xi, y0 + inc * R_CAB * 0.5), ht, C)
+                    self._line(ink, [pa, pb], "#F4F1E6", w=18)
+            for side in (-1, 1):                            # pontinha solta do papel
+                q = T((side * 50, -30))
+                self._line(ink, [q, (q[0] + side * 22, q[1] + 26)], "#F4F1E6", w=12)
         self._arm(ink, P, "n", T((lerp(-42 * f, -8 * f, s), -64)), f, behind=False)
 
     def _arm(self, k: Ink, P, which, S, f, behind):
@@ -168,6 +193,15 @@ class FlatMonstro(FlatMuri):
                     else ((-22, 10), (8, -62), (28, -74), (24, 8))
                 pts = [(b[0] + side * x, b[1] + y) for x, y in forma]      # espelhado
                 self._shape(k, pts, L.chifres)
+                est = P.get("estrela", 0.0)
+                if est > 0.02 and side == 1:                 # Fofolucos 12: a ESTRELA de Natal na pontinha do chifrinho
+                    tx, ty = (b[0] + 44, b[1] - 104) if L.extra.get("chifre_grande") else (b[0] + 28, b[1] - 74)
+                    ty -= 30 * est
+                    self._blob(k, tx, ty, 62 * est, 62 * est, "#FFF3A0", alpha=0.45)
+                    re_, ri_ = 46 * est, 20 * est
+                    pts_e = [(tx + math.cos(-math.pi / 2 + j * math.pi / 5) * (re_ if j % 2 == 0 else ri_),
+                              ty + math.sin(-math.pi / 2 + j * math.pi / 5) * (re_ if j % 2 == 0 else ri_)) for j in range(10)]
+                    self._shape(k, pts_e, "#FFD21F", line="#C99A1A", smooth=False)
         if L.antenas:                                        # anteninhas com bolinha
             for side in (-1, 1):
                 b = rot((C[0] + side * 30 + f * s * 10, C[1] - r * 0.9), ht, C)
@@ -175,6 +209,11 @@ class FlatMonstro(FlatMuri):
                 tip = (b[0] + side * 26 + sway * 24, b[1] - 86)
                 self._line(k, [b, (b[0] + side * 4, b[1] - 46), tip], dark(L.body, 0.8), w=11)
                 if L.extra.get("olhos_haste") and not v.back:     # olhinho na ponta da haste
+                    pl = P.get("pisca", 0.0)
+                    if pl > 0.02:                            # Fofolucos 12: o olhão vira PISCA-PISCA (halo colorido que troca de cor)
+                        cor_ = ("#FF4A5E", "#FFD23F", "#46D677", "#3AA6FF", "#FF6AB2")[(int(pl * 4) + (side > 0)) % 5]
+                        self._blob(k, tip[0], tip[1], 58, 58, cor_, alpha=0.55)
+                        self._blob(k, tip[0], tip[1], 40, 40, cor_, alpha=0.8)
                     self._blob(k, tip[0], tip[1], 26, 26, "#FFFFFF")
                     if P["lid"] >= 0.85 or P.get("eyes_happy", 0) > 0.5:
                         self._line(k, [(tip[0] - 16, tip[1] + 2), (tip[0], tip[1] - 8), (tip[0] + 16, tip[1] + 2)], ESCURO, w=7)

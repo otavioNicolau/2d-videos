@@ -1,0 +1,138 @@
+# Revisão — Natal de Monstrinho!
+
+- Vídeo: `ep12-natal-de-monstrinho.mp4`
+- Prancha: `prancha.png`
+- Aprovação humana (storyboard → render definitivo): **SIM**
+
+## Falas (QA por transcrição cega)
+
+| cena | texto | ouvido | sim. | dur. |
+|---|---|---|---|---|
+
+## Cenas
+
+- **s01_intro** — 202 quadros; gogo: 202 desenhos, arv: 202 desenhos, bala_2300: 202 desenhos
+- **s02_intro** — 62 quadros; gogo: 62 desenhos, arva: 62 desenhos, bala_2300: 62 desenhos
+- **s03_intro** — 84 quadros; teco: 84 desenhos, mimi: 84 desenhos, arv0: 84 desenhos, bala_2300: 84 desenhos
+- **s04_intro** — 147 quadros; teco: 147 desenhos, gogo: 147 desenhos, bilu: 147 desenhos, mimi: 147 desenhos, bal0_1240: 147 desenhos, bal1_260: 147 desenhos
+- **s05_verso** — 66 quadros; teco: 66 desenhos, mimi: 66 desenhos, nv0: 66 desenhos, nv1: 66 desenhos
+- **s06_verso__p0** — 52 quadros; nhoque: 52 desenhos, arva: 52 desenhos, bala_2300: 52 desenhos
+- **s06_verso__p1** — 52 quadros; zuzu: 52 desenhos, bal0_2270: 52 desenhos, bal1_330: 52 desenhos
+- **s06_verso** — 52 quadros; 
+- **s07_verso** — 52 quadros; teco: 52 desenhos, arv1: 52 desenhos, bala_2300: 52 desenhos
+- **s08_verso** — 53 quadros; mimi: 53 desenhos, bal0_2270: 53 desenhos, bal1_330: 53 desenhos
+- **s09_verso** — 53 quadros; bilu: 53 desenhos, arv2: 53 desenhos, bala_2300: 53 desenhos
+- **s10_verso** — 53 quadros; bilu: 53 desenhos, arva: 53 desenhos, bala_2300: 53 desenhos
+- **s11_verso** — 52 quadros; gogo: 52 desenhos, arva: 52 desenhos, bala_300: 52 desenhos
+- **s12_verso__p0** — 66 quadros; gogo: 36 desenhos, arva: 66 desenhos, bala_2300: 66 desenhos
+- **s12_verso__p1** — 66 quadros; arv3: 66 desenhos, bala_2300: 66 desenhos
+- **s12_verso** — 66 quadros; 
+- **s13_refrao** — 119 quadros; gogo: 119 desenhos, mimi: 119 desenhos, arvr1: 119 desenhos, bala_2300: 119 desenhos
+- **s14_refrao__p0** — 104 quadros; bilu: 104 desenhos, arva: 104 desenhos, bala_2300: 104 desenhos
+- **s14_refrao__p1** — 104 quadros; arvd1: 104 desenhos, bala_2300: 104 desenhos
+- **s14_refrao** — 104 quadros; 
+- **s15_refrao** — 106 quadros; teco: 106 desenhos, gogo: 106 desenhos, nhoque: 106 desenhos, bal0_700: 106 desenhos, bal1_1240: 106 desenhos
+- **s16_refrao** — 118 quadros; bilu: 118 desenhos, nv0: 118 desenhos, nv1: 118 desenhos
+- **s17_intervalo** — 78 quadros; zuzu: 78 desenhos, gogo: 78 desenhos, arva: 78 desenhos, bala_300: 78 desenhos
+- **s18_intervalo** — 126 quadros; bilu: 126 desenhos, zuzu: 126 desenhos, bat: 126 desenhos, tec: 126 desenhos, arv4: 126 desenhos, bal0_2270: 126 desenhos, bal1_330: 126 desenhos
+- **s19_intervalo** — 132 quadros; nhoque: 100 desenhos, bal0_330: 132 desenhos, bal1_2270: 132 desenhos
+- **s20_intervalo** — 111 quadros; teco: 111 desenhos, mimi: 111 desenhos, com: 111 desenhos, lua: 111 desenhos, arvn: 111 desenhos
+- **s21_ponte** — 52 quadros; mimi: 52 desenhos, arvp0: 52 desenhos, bala_2300: 52 desenhos
+- **s22_ponte** — 40 quadros; teco: 40 desenhos, bal0_2270: 40 desenhos, bal1_330: 40 desenhos
+- **s23_ponte** — 52 quadros; gogo: 52 desenhos, bal0_700: 52 desenhos, bal1_1240: 52 desenhos
+- **s24_ponte__p0** — 53 quadros; bilu: 53 desenhos, arva: 53 desenhos, bala_2300: 53 desenhos
+- **s24_ponte__p1** — 53 quadros; nhoque: 53 desenhos, nv0: 53 desenhos, nv1: 53 desenhos
+- **s24_ponte** — 53 quadros; 
+- **s25_ponte** — 66 quadros; zuzu: 66 desenhos, nhoque: 66 desenhos, arvp4: 66 desenhos, bala_2300: 66 desenhos
+- **s26_ponte** — 40 quadros; mimi: 40 desenhos, nhoque: 40 desenhos, nv0: 40 desenhos, nv1: 40 desenhos
+- **s27_ponte** — 65 quadros; gogo: 65 desenhos, bilu: 65 desenhos, arva: 65 desenhos, bala_300: 65 desenhos
+- **s28_ponte** — 79 quadros; teco: 79 desenhos, zuzu: 79 desenhos, lant: 79 desenhos, lua: 79 desenhos, arvn: 79 desenhos
+- **s29_verso__p0** — 91 quadros; arvv0: 91 desenhos, bala_2300: 91 desenhos
+- **s29_verso__p1** — 91 quadros; teco: 91 desenhos, arva: 91 desenhos, bala_300: 91 desenhos
+- **s29_verso** — 91 quadros; 
+- **s30_verso** — 79 quadros; mimi: 79 desenhos, gogo: 79 desenhos, arvv2: 79 desenhos, bala_2300: 79 desenhos
+- **s31_verso** — 52 quadros; bilu: 52 desenhos, gogo: 52 desenhos, mimi: 52 desenhos, arva: 52 desenhos, bala_300: 52 desenhos
+- **s32_verso** — 53 quadros; pn0: 53 desenhos, bala_2300: 53 desenhos
+- **s33_verso** — 52 quadros; nhoque: 52 desenhos, pn1: 52 desenhos, bala_2300: 52 desenhos
+- **s34_verso** — 65 quadros; pn2: 65 desenhos, bala_2300: 65 desenhos
+- **s35_verso** — 39 quadros; gogo: 23 desenhos, bilu: 24 desenhos, pn3: 39 desenhos, bala_2300: 39 desenhos
+- **s36_refrao** — 105 quadros; bilu: 105 desenhos, zuzu: 105 desenhos, arvr2: 105 desenhos, pnr2: 105 desenhos, cxr: 105 desenhos, bal0_330: 105 desenhos, bal1_2270: 105 desenhos
+- **s37_refrao__p0** — 105 quadros; zuzu: 105 desenhos, arva: 105 desenhos, bala_2300: 105 desenhos
+- **s37_refrao__p1** — 105 quadros; arvd2: 105 desenhos, bala_2300: 105 desenhos
+- **s37_refrao** — 105 quadros; 
+- **s38_refrao** — 104 quadros; mimi: 104 desenhos, zuzu: 104 desenhos, nhoque: 104 desenhos, bal0_700: 104 desenhos, bal1_1240: 104 desenhos
+- **s39_refrao** — 105 quadros; zuzu: 105 desenhos, bal0_2270: 105 desenhos, bal1_330: 105 desenhos
+- **s40_intervalo** — 193 quadros; gogo: 193 desenhos, mimi: 193 desenhos, pn4: 193 desenhos, arv5: 193 desenhos
+- **s41_intervalo** — 171 quadros; bilu: 171 desenhos, zuzu: 114 desenhos, nhoque: 153 desenhos, bat: 169 desenhos, tec: 171 desenhos, arv6: 171 desenhos
+- **s42_intervalo** — 171 quadros; teco: 171 desenhos, zuzu: 171 desenhos, com: 171 desenhos, lua: 171 desenhos, arvn: 171 desenhos
+- **s43_refrao** — 92 quadros; nhoque: 92 desenhos, teco: 92 desenhos, arvr3: 92 desenhos, pnr3: 92 desenhos, cxr: 92 desenhos, lua: 92 desenhos
+- **s44_refrao__p0** — 117 quadros; gogo: 117 desenhos, arva: 117 desenhos, bala_2300: 117 desenhos
+- **s44_refrao__p1** — 117 quadros; arvd3: 117 desenhos, bala_2300: 117 desenhos
+- **s44_refrao** — 117 quadros; 
+- **s45_refrao** — 91 quadros; teco: 91 desenhos, bilu: 91 desenhos, mimi: 91 desenhos, bal0_700: 91 desenhos, bal1_1240: 91 desenhos
+- **s46_refrao** — 144 quadros; gogo: 144 desenhos, mesa: 130 desenhos, bdj: 144 desenhos, bal0_2270: 144 desenhos, bal1_330: 144 desenhos
+- **s47_final** — 130 quadros; gogo: 130 desenhos, arva: 130 desenhos, bala_300: 130 desenhos
+- **s48_final** — 39 quadros; nhoque: 39 desenhos, joinha: 39 desenhos, bal0_1660: 39 desenhos, bal1_700: 39 desenhos
+  - ⚠ joinha: 1 quadros vazios (ex.: [1])
+- **s49_final** — 78 quadros; teco: 78 desenhos, zuzu: 78 desenhos, nv0: 78 desenhos, nv1: 78 desenhos
+- **s50_final** — 88 quadros; gogo: 88 desenhos, botao: 88 desenhos, bal0_1240: 88 desenhos, bal1_260: 88 desenhos
+  - ⚠ botao: 1 quadros vazios (ex.: [1])
+- **s51_final** — 121 quadros; mimi: 121 desenhos, bilu: 121 desenhos, arvf: 121 desenhos, bala_2300: 121 desenhos
+- **s52_final** — 96 quadros; teco: 96 desenhos, mimi: 96 desenhos, nhoque: 96 desenhos, zuzu: 96 desenhos, bilu: 96 desenhos, gogo: 96 desenhos, nv0: 96 desenhos, nv1: 96 desenhos
+- **s53_final** — 190 quadros; bilu: 190 desenhos, gogo: 190 desenhos, arva: 190 desenhos, bala_2300: 190 desenhos
+
+## Avisos
+
+- storyboard s01_intro: pendente
+- storyboard s02_intro: pendente
+- storyboard s03_intro: pendente
+- storyboard s04_intro: pendente
+- storyboard s05_verso: pendente
+- storyboard s06_verso: pendente
+- storyboard s07_verso: pendente
+- storyboard s08_verso: pendente
+- storyboard s09_verso: pendente
+- storyboard s10_verso: pendente
+- storyboard s11_verso: pendente
+- storyboard s12_verso: pendente
+- storyboard s13_refrao: pendente
+- storyboard s14_refrao: pendente
+- storyboard s15_refrao: pendente
+- storyboard s16_refrao: pendente
+- storyboard s17_intervalo: pendente
+- storyboard s18_intervalo: pendente
+- storyboard s19_intervalo: pendente
+- storyboard s20_intervalo: pendente
+- storyboard s21_ponte: pendente
+- storyboard s22_ponte: pendente
+- storyboard s23_ponte: pendente
+- storyboard s24_ponte: pendente
+- storyboard s25_ponte: pendente
+- storyboard s26_ponte: pendente
+- storyboard s27_ponte: pendente
+- storyboard s28_ponte: pendente
+- storyboard s29_verso: pendente
+- storyboard s30_verso: pendente
+- storyboard s31_verso: pendente
+- storyboard s32_verso: pendente
+- storyboard s33_verso: pendente
+- storyboard s34_verso: pendente
+- storyboard s35_verso: pendente
+- storyboard s36_refrao: pendente
+- storyboard s37_refrao: pendente
+- storyboard s38_refrao: pendente
+- storyboard s39_refrao: pendente
+- storyboard s40_intervalo: pendente
+- storyboard s41_intervalo: pendente
+- storyboard s42_intervalo: pendente
+- storyboard s43_refrao: pendente
+- storyboard s44_refrao: pendente
+- storyboard s45_refrao: pendente
+- storyboard s46_refrao: pendente
+- storyboard s47_final: pendente
+- storyboard s48_final: pendente
+- storyboard s49_final: pendente
+- storyboard s50_final: pendente
+- storyboard s51_final: pendente
+- storyboard s52_final: pendente
+- storyboard s53_final: pendente

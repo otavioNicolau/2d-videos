@@ -36,7 +36,7 @@ Já publicadas: 01 Zum Zum, Cheguei!, 02 Bate Palminha, 03 Sorriso Brilhante, 04
 | 01/06/2027 | 34 | Pula Pipoca | Forró piseiro | D | Laurinha | **Festa junina** |
 | 08/06/2027 | 35 | Banda da Turminha | Marchinha de carnaval | C | Luisinho |  |
 | 15/06/2027 | 36 | Espelho, Espelhinho | Disco infantil | B | Luisinho |  |
-| 22/06/2027 | 37 | Quadrilha da Turminha | Forró pé de serra | R | Luisinho | **São João (24/06/2027)** |
+| 22/06/2027 | 37 | Dança do Canguru | Axé | R | Laurinha | série "Dança do/da" — trocada em 29/11/2026 (a Quadrilha da Turminha foi guardada para junho: `_guardadas/quadrilha_da_turminha`) |
 | 29/06/2027 | 38 | Olha a Pamonha! | Xote | A | Laurinha | **São Pedro (29/06/2027)** — festa junina |
 | 06/07/2027 | 39 | Blub, Blub, Peixinho! | Reggae infantil | E | Luisinho |  |
 | 13/07/2027 | 40 | Quente ou Frio? | Samba infantil | D | Laurinha |  |

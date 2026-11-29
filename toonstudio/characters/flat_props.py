@@ -138,6 +138,10 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
             ln(k, [(cx + j * 20 * S, cy - 50 * S), (cx + j * 20 * S, cy + 50 * S)], "#B8C6D2", w=LINE * 0.6)
             ln(k, [(cx - 50 * S, cy + j * 20 * S), (cx + 50 * S, cy + j * 20 * S)], "#B8C6D2", w=LINE * 0.6)
         ln(k, Q([(0, 18), (0, -4)]), "#8FA1B0", w=LINE * 1.8)
+    elif name == "rolo_papel":                                # Fofolucos 11: rolo de papel higiênico (a fantasia de múmia)
+        shape(k, ellipse_pts(*q(0, -30), 34 * S, 40 * S, 0, 20), "#F7F5EE", line="#CFC8B2")
+        shape(k, ellipse_pts(*q(0, -30), 11 * S, 14 * S, 0, 14), "#C9A27A", line="#9C7A55")
+        ln(k, Q([(30, -10), (44, 26), (34, 60)]), "#F7F5EE", w=LINE * 3)
     elif name == "garrafinha":
         x0, y0 = q(-20 * f, -76)
         x1, y1 = q(20 * f, 22)
@@ -246,6 +250,17 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         pts = [(cx + math.cos(-math.pi / 2 + j * math.pi / 5) * (44 if j % 2 == 0 else 19) * S,
                 cy + math.sin(-math.pi / 2 + j * math.pi / 5) * (44 if j % 2 == 0 else 19) * S) for j in range(10)]
         shape(k, pts, "#FFD21F", line="#C99A1A", smooth=False)
+    elif name == "presente":                                # Fofolucos 12: caixinha de presente com fita e laço
+        shape(k, Q([(-40, -78), (40, -78), (40, -4), (-40, -4)]), "#E9545D", line="#A82E36", smooth=False)
+        shape(k, Q([(-8, -78), (8, -78), (8, -4), (-8, -4)]), "#FFD23F", line="#C99A1A", smooth=False)
+        shape(k, Q([(-40, -48), (40, -48), (40, -34), (-40, -34)]), "#FFD23F", line="#C99A1A", smooth=False)
+        for sx in (-1, 1):
+            shape(k, ellipse_pts(*q(sx * 18, -88), 18 * S, 11 * S, 0, 14), "#FFD23F", line="#C99A1A")
+    elif name == "sininho":                                 # Fofolucos 12: sininho dourado de Natal (plim, plim!)
+        shape(k, Q([(-30, -14), (-24, -50), (-12, -72), (12, -72), (24, -50), (30, -14), (36, -4), (-36, -4)]), "#FFC83D",
+              line="#C99A1A")
+        shape(k, ellipse_pts(*q(0, 4), 10 * S, 10 * S, 0, 12), "#C99A1A", line="#8A6A10")
+        shape(k, ellipse_pts(*q(0, -80), 8 * S, 8 * S, 0, 12), "#E9545D", line="#A82E36")
     elif name == "sorvete":                                 # casquinha com bola de morango
         shape(k, Q([(-22, -40), (22, -40), (0, 30)]), "#E8B27A", line="#B5741F", smooth=False)
         shape(k, [q(x, y) for x, y in [(-30, -40), (-26, -70), (0, -86), (26, -70), (30, -40)]], "#FF9AC8", line="#E0609A")
@@ -4658,3 +4673,171 @@ class Banheira(_Prop):
 
 
 PROPS.update({"banheira": Banheira})
+
+
+
+class Moldura(_Prop):
+    """MOLDURA DE ESPELHO de pé (Laurinha 36 "Espelho, Espelhinho"): moldura dourada grande com pezinhos e o centro VAZADO —
+    quem fica ATRÁS dela (z menor) aparece como o "reflexo". `vidro` 0→1 põe o brilho de espelho (faixas claras
+    transparentes; 0 = sem vidro: era só uma moldurinha!); `brilho` 0→1 estrelinhas no canto. Origem = chão, no meio."""
+
+    def __init__(self):
+        super().__init__("moldura", "Moldura de espelho", (900, 1200), (450, 1150), 560, {"vidro": 1.0, "brilho": 0.0})
+
+    def paint(self, k, P):
+        W2, H0, H1 = 230, -70, -560                                      # vão interno (o "vidro")
+        for x in (-150, 150):                                             # pezinhos
+            box(k, x - 22, -70, x + 22, 0, "#C98A1A", r=10)
+        borda = 46
+        for (x0, y0, x1, y1) in ((-W2 - borda, H1 - borda, W2 + borda, H1), (-W2 - borda, H0, W2 + borda, H0 + borda),
+                                 (-W2 - borda, H1 - borda, -W2, H0 + borda), (W2, H1 - borda, W2 + borda, H0 + borda)):
+            box(k, x0, y0, x1, y1, "#F2B632", line="#C98A1A", r=14)
+        for (x, y) in ((-W2 - 23, H1 - 23), (W2 + 23, H1 - 23), (-W2 - 23, H0 + 23), (W2 + 23, H0 + 23)):
+            shape(k, ellipse_pts(x, y, 30, 30, 0, 18), "#FFD95A", line="#C98A1A")
+        shape(k, ellipse_pts(0, H1 - borda - 10, 60, 34, 0, 18), "#FFD95A", line="#C98A1A")   # enfeite no alto
+        v = max(0.0, min(1.0, P["vidro"]))
+        if v > 0.02:
+            shape(k, [(-W2, H1), (W2, H1), (W2, H0), (-W2, H0)], "#DFF1FF", line=None, alpha=0.18 * v, smooth=False)
+            for dx, w_, h_ in ((-150, 34, 170), (-95, 20, 110)):           # reflexos do vidro: só no canto de cima (o rosto fica limpo)
+                shape(k, [(dx, H1 + 24), (dx + w_, H1 + 24), (dx + w_ - 60, H1 + 24 + h_), (dx - 60, H1 + 24 + h_)], "#FFFFFF",
+                      line=None, alpha=0.4 * v, smooth=False)
+        b = max(0.0, min(1.0, P["brilho"]))
+        if b > 0.02:
+            for (x, y, r) in ((W2 - 30, H1 + 40, 22), (W2 - 70, H1 + 90, 12)):
+                shape(k, [(x, y - r), (x + r * 0.3, y - r * 0.3), (x + r, y), (x + r * 0.3, y + r * 0.3), (x, y + r),
+                          (x - r * 0.3, y + r * 0.3), (x - r, y), (x - r * 0.3, y - r * 0.3)], "#FFF5A0", line="#E0C000", alpha=b)
+
+
+PROPS.update({"moldura": Moldura})
+
+
+class Canguru(_Prop):
+    """DONA CANGURU (Laurinha 37 "Dança do Canguru") no estilo da turma (29/11, "melhore o canguru"): DE FRENTE, cabeçona
+    redonda, orelhas compridas, olhos grandes com brilho e cílios, bochecha rosada, laço rosa, patinhas gordinhas e a BOLSA
+    em "U" na barriga com o FILHOTE espiando. Canais: `filhote` 0→1 (o filhote espia da bolsa), `aceno` fase (acena),
+    `boxe` 0→1 (soquinho no ar), `pulo` 0→1 (agachadinha → esticada: o roteiro sobe e desce o `y`), `lado` ±1 (para onde
+    olha: rosto e rabo), `rabo` fase (o rabo balança como mola). Origem = chão, entre os pés."""
+    COR, BARRIGA, ROSA = "#E8A060", "#FBE0BE", "#F6B3C0"
+
+    def __init__(self):
+        super().__init__("canguru", "Dona Canguru", (900, 1100), (450, 1060), 520,
+                         {"filhote": 1.0, "aceno": 0.0, "boxe": 0.0, "pulo": 0.0, "lado": 1.0, "rabo": 0.0})
+
+    def paint(self, k, P):
+        cor, bar, esc = self.COR, self.BARRIGA, dark(self.COR, 0.72)
+        ld = 1.0 if P["lado"] >= 0 else -1.0
+        pl = max(0.0, min(1.0, P["pulo"]))
+        sq = 1.0 - 0.08 * (1 - pl) + 0.05 * pl
+        rb = 0.18 * math.sin(2 * math.pi * P["rabo"])
+        # rabo grosso atrás, do lado oposto ao olhar
+        s_ = -ld
+        rabo = [(s_ * 40, -150), (s_ * 170, -120 + 30 * rb), (s_ * 290, -60 + 60 * rb), (s_ * 330, -14 + 60 * rb),
+                (s_ * 300, -6 + 50 * rb), (s_ * 180, -50 + 20 * rb), (s_ * 30, -80)]
+        shape(k, rabo, dark(cor, 0.9), line=esc)
+        for sx in (-1, 1):                                                                  # coxas e pezões
+            shape(k, ellipse_pts(sx * 78, -118 * sq, 78, 88 * sq, 0, 24), dark(cor, 0.93), line=esc)
+            shape(k, ellipse_pts(sx * 100, -22, 92, 28, sx * 0.12, 20), dark(cor, 0.86), line=esc)
+        cy = -320 * sq
+        shape(k, ellipse_pts(0, cy, 138, 170 * sq, 0, 32), cor, line=esc)                    # corpo gordinho
+        shape(k, ellipse_pts(0, cy + 22, 100, 128 * sq, 0, 28), bar, line=dark(bar, 0.82))  # barriga
+        f = max(0.0, min(1.0, P["filhote"]))
+        rim = cy + 30                                                                       # borda da bolsa
+        bolsa = [(-84, rim), (-70, rim + 70), (-30, rim + 110), (30, rim + 110), (70, rim + 70), (84, rim)]
+        if f > 0.02:                                                                        # FILHOTE espiando (atrás da borda)
+            hy = rim - 8 - 52 * f
+            for ex, ang in ((-24, -0.25), (24, 0.25)):
+                shape(k, ellipse_pts(ex, hy - 50, 13, 32, ang, 14), cor, line=esc)
+                shape(k, ellipse_pts(ex, hy - 48, 6, 20, ang, 10), self.ROSA, line=None)
+            shape(k, ellipse_pts(0, hy, 46, 42, 0, 24), cor, line=esc)
+            shape(k, ellipse_pts(0, hy + 14, 24, 17, 0, 16), bar, line=dark(bar, 0.82))
+            shape(k, ellipse_pts(0, hy + 6, 7, 5, 0, 10), "#3A2A30", line=None)
+            for ex in (-17, 17):
+                shape(k, ellipse_pts(ex + ld * 2, hy - 8, 9, 11, 0, 12), "#FFFFFF", line="#3A2A30", w=LINE * 0.6)
+                shape(k, ellipse_pts(ex + ld * 3, hy - 6, 5, 6, 0, 10), "#3A2A30", line=None)
+            for px in (-34, 34):                                                            # patinhas na borda
+                shape(k, ellipse_pts(px, rim + 2, 14, 11, 0, 12), cor, line=esc)
+        shape(k, bolsa, dark(bar, 0.93), line=dark(bar, 0.7))                               # a bolsa em U
+        ln(k, [(-84, rim), (-40, rim + 10), (40, rim + 10), (84, rim)], dark(bar, 0.6), w=LINE * 1.1)
+        # bracinhos gordinhos
+        sy = cy - 120 * sq
+        bx = max(0.0, min(1.0, P["boxe"]))
+        a_ac = P["aceno"]
+        for sx in (-1, 1):
+            base = (sx * 108, sy)
+            if sx == ld and a_ac > 0.01:                                                    # acenando
+                w = 0.4 * math.sin(2 * math.pi * a_ac * 2)
+                m = (sx * (175 + 30 * w), sy - 150)
+            elif bx > 0.01:                                                                 # soquinho no ar
+                m = (sx * (70 - 30 * bx) + ld * 60 * bx, sy - 40 - 120 * bx)
+            else:                                                                           # patinhas na frente do peito
+                m = (sx * 74, sy + 34)
+            ln(k, [base, ((base[0] + m[0]) / 2 + sx * 14, (base[1] + m[1]) / 2), m], dark(cor, 0.9), w=LINE * 5.5)
+            shape(k, ellipse_pts(m[0], m[1], 24, 21, 0, 14), dark(cor, 0.9), line=esc)
+        # cabeçona redonda
+        hx, hy0 = ld * 10, cy - 300 * sq
+        for ex, ang in ((-62, -0.22), (62, 0.22)):                                          # orelhas compridas
+            shape(k, ellipse_pts(hx + ex, hy0 - 150, 38, 104, ang, 22), cor, line=esc)
+            shape(k, ellipse_pts(hx + ex, hy0 - 144, 20, 74, ang, 18), self.ROSA, line=None)
+        shape(k, ellipse_pts(hx, hy0, 148, 132, 0, 34), cor, line=esc)
+        fx = hx + ld * 14                                                                   # o rosto vira um pouquinho
+        shape(k, ellipse_pts(fx, hy0 + 52, 74, 54, 0, 26), bar, line=dark(bar, 0.82))      # focinho
+        shape(k, ellipse_pts(fx, hy0 + 26, 22, 15, 0, 14), "#3A2A30", line=None)            # narizinho
+        shape(k, ellipse_pts(fx - 6, hy0 + 21, 6, 4, 0, 8), "#FFFFFF", line=None, alpha=0.8)
+        ln(k, [(fx - 26, hy0 + 66), (fx, hy0 + 80), (fx + 26, hy0 + 66)], esc, w=LINE * 1.1)    # sorriso
+        for sx in (-1, 1):                                                                  # olhos grandes com brilho e cílios
+            ex, ey = fx + sx * 58, hy0 - 26
+            shape(k, ellipse_pts(ex, ey, 30, 37, 0, 20), "#FFFFFF", line="#3A2A30", w=LINE * 0.9)
+            shape(k, ellipse_pts(ex + ld * 6, ey + 6, 18, 22, 0, 16), "#3A2A30", line=None)
+            shape(k, ellipse_pts(ex + ld * 6 - 6, ey - 2, 6, 7, 0, 10), "#FFFFFF", line=None)
+            for j in range(3):
+                a0 = math.pi * (1.15 + 0.25 * j) if sx < 0 else -math.pi * (0.15 + 0.25 * j)
+                bx0, by0 = ex + math.cos(a0) * 28, ey + math.sin(a0) * 34
+                ln(k, [(bx0, by0), (bx0 + math.cos(a0) * 16, by0 + math.sin(a0) * 16)], "#3A2A30", w=LINE * 0.8)
+            shape(k, ellipse_pts(ex + sx * 30, ey + 60, 26, 16, 0, 14), "#FF9AB0", line=None, alpha=0.75)   # bochecha
+        lx, ly = hx + 70, hy0 - 112                                                         # laço rosa
+        shape(k, [(lx, ly), (lx + 46, ly - 26), (lx + 46, ly + 26)], "#FF6AB2", line=dark("#FF6AB2"), smooth=False)
+        shape(k, [(lx, ly), (lx - 46, ly - 26), (lx - 46, ly + 26)], "#FF6AB2", line=dark("#FF6AB2"), smooth=False)
+        shape(k, ellipse_pts(lx, ly, 12, 12, 0, 12), "#FFC2D6", line=dark("#FF6AB2"))
+
+
+class FilhoteCanguru(_Prop):
+    """O BEBÊ CANGURU sozinho (Laurinha 37, a virada: ele estava dentro da MOCHILA da Laurinha), no mesmo estilo da mãe:
+    de frente, cabeçona, olhos grandes com brilho. Desenhado da cintura pra cima, espiando de uma borda: `pulo` 0→1 sobe
+    da borda, `aceno` fase (acena), `lado` ±1. Origem = a borda (de onde ele sai)."""
+    COR, BARRIGA, ROSA = "#E8A060", "#FBE0BE", "#F6B3C0"
+
+    def __init__(self):
+        super().__init__("filhote_canguru", "Bebê canguru", (500, 520), (250, 480), 230, {"pulo": 1.0, "aceno": 0.0, "lado": 1.0})
+
+    def paint(self, k, P):
+        cor, bar, esc = self.COR, self.BARRIGA, dark(self.COR, 0.72)
+        ld = 1.0 if P["lado"] >= 0 else -1.0
+        up = 150 * max(0.0, min(1.0, P["pulo"]))
+        hy = 40 - up - 90
+        shape(k, ellipse_pts(0, hy + 120, 66, 84, 0, 24), cor, line=esc)                     # corpinho
+        shape(k, ellipse_pts(0, hy + 128, 44, 58, 0, 20), bar, line=dark(bar, 0.82))
+        for ex, ang in ((-34, -0.25), (34, 0.25)):
+            shape(k, ellipse_pts(ex, hy - 86, 22, 56, ang, 18), cor, line=esc)
+            shape(k, ellipse_pts(ex, hy - 82, 11, 38, ang, 14), self.ROSA, line=None)
+        shape(k, ellipse_pts(0, hy, 74, 66, 0, 28), cor, line=esc)
+        fx = ld * 8
+        shape(k, ellipse_pts(fx, hy + 28, 38, 28, 0, 20), bar, line=dark(bar, 0.82))
+        shape(k, ellipse_pts(fx, hy + 14, 11, 8, 0, 10), "#3A2A30", line=None)
+        ln(k, [(fx - 13, hy + 34), (fx, hy + 41), (fx + 13, hy + 34)], esc, w=LINE * 0.9)
+        for sx in (-1, 1):
+            ex, ey = fx + sx * 30, hy - 14
+            shape(k, ellipse_pts(ex, ey, 17, 21, 0, 16), "#FFFFFF", line="#3A2A30", w=LINE * 0.8)
+            shape(k, ellipse_pts(ex + ld * 3, ey + 4, 10, 13, 0, 12), "#3A2A30", line=None)
+            shape(k, ellipse_pts(ex + ld * 3 - 3, ey - 1, 4, 4, 0, 8), "#FFFFFF", line=None)
+            shape(k, ellipse_pts(ex + sx * 16, ey + 32, 13, 8, 0, 10), "#FF9AB0", line=None, alpha=0.75)
+        a_ac = P["aceno"]
+        for sx in (-1, 1):
+            if sx == ld and a_ac > 0.01:
+                w = 0.35 * math.sin(2 * math.pi * a_ac * 2)
+                m = (sx * (90 + 24 * w), hy - 40)
+            else:
+                m = (sx * 34, hy + 88)
+            shape(k, ellipse_pts(m[0], m[1], 17, 15, 0, 12), cor, line=esc)
+
+
+PROPS.update({"canguru": Canguru, "filhote_canguru": FilhoteCanguru})

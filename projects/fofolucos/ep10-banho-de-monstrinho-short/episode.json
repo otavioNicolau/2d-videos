@@ -1,0 +1,1791 @@
+{
+  "schema": "1.1",
+  "id": "ep10-banho-de-monstrinho-short",
+  "projeto": "fofolucos/ep10-banho-de-monstrinho",
+  "title": "Banho de Monstrinho! — Short",
+  "logline": "Clipe de \"Banho de Monstrinho!\" — a Mimi, a peludinha, brincou na lama e voltou toda pintadinha ('ué? eu tô normal!'); a turma tampa o nariz e o Gogo estica o olhão: hora do banho de sabão. Refrão-desafio: 'banho de monstrinho! esfrega, esfrega, esfregão! rawr! espuma pelo chão!' (a criança esfrega junto). Ponte = comandos de banho (orelhinha, atrás do chifrinho, barriguinha, entre os dedinhos, espuma na cabeça, fecha o olho, enxágua e sacode). Virada: depois do banho o pelo da Mimi seca e ESTUFA — ela vira uma nuvem rosa redondinha rolando pelo chão. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 37.9567,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "FOFOLUCOS",
+      ""
+    ],
+    "logo_png": "/home/otavio/2d/library/brand/fofolucos/logo.png"
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "mimi": {
+      "character": "mimi"
+    },
+    "bh": {
+      "character": "banheira"
+    },
+    "bo0": {
+      "character": "bolha"
+    },
+    "bo1": {
+      "character": "bolha"
+    },
+    "bo2": {
+      "character": "bolha"
+    },
+    "sbi": {
+      "character": "sabonete"
+    },
+    "teco": {
+      "character": "teco"
+    },
+    "gogo": {
+      "character": "gogo"
+    },
+    "bilu": {
+      "character": "bilu"
+    },
+    "bo": {
+      "character": "bolha"
+    },
+    "zuzu": {
+      "character": "zuzu"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "pc": {
+      "character": "poca"
+    },
+    "nv": {
+      "character": "nuvem"
+    },
+    "cm": {
+      "character": "cama"
+    },
+    "nhoque": {
+      "character": "nhoque"
+    },
+    "mesa": {
+      "character": "mesa"
+    },
+    "sb": {
+      "character": "sabonete"
+    },
+    "bo3": {
+      "character": "bolha"
+    },
+    "sb2": {
+      "character": "sabonete"
+    },
+    "bo4": {
+      "character": "bolha"
+    },
+    "gt0": {
+      "character": "gotinha"
+    },
+    "gt1": {
+      "character": "gotinha"
+    },
+    "gt2": {
+      "character": "gotinha"
+    },
+    "ag": {
+      "character": "bolha"
+    },
+    "sbz": {
+      "character": "sabonete"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": "Short 10 com roteiro próprio aprovado pelo usuário em 28/11"
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Banho de monstrinho!",
+      "duration": 3.0334,
+      "description": "Banho de monstrinho! / Esfrega, esfrega, esfregão!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.033,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 735,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "esfregar",
+              "t": 0.1,
+              "dur": 2.883,
+              "onde": "cabeca"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bh": {
+          "start": {
+            "x": 1300.0,
+            "y": 935,
+            "z": 4,
+            "depth": 0.62
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "espuma": 0.75,
+                "patinho": 1.0,
+                "respingo": 0.0,
+                "bolhas": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.033,
+              "pose": {
+                "bolhas": 3.64
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo0": {
+          "start": {
+            "x": 1080.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.033,
+              "pose": {
+                "y": 200,
+                "balanco": 3.0
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1500.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.033,
+              "pose": {
+                "y": 200,
+                "balanco": 3.0
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo2": {
+          "start": {
+            "x": 1260.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.033,
+              "pose": {
+                "y": 200,
+                "balanco": 3.0
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.17,
+          "text": "BANHO DE MONSTRINHO!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        },
+        {
+          "t": 1.97,
+          "text": "ESFREGA, ESFREGÃO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "flash_in": true,
+      "sing": []
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Banho de monstrinho!",
+      "duration": 4.4,
+      "description": "Banho de monstrinho! / Rawr! Espuma pelo chão!",
+      "background": "mon_banheiro",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 560,
+            "zoom": 2.0
+          },
+          {
+            "t": 4.4,
+            "x": 1300.0,
+            "y": 560,
+            "zoom": 2.15,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 735,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "esfregar",
+              "t": 0.1,
+              "dur": 2.347,
+              "onde": "orelha"
+            },
+            {
+              "do": "rawr",
+              "t": 2.497,
+              "dur": 1.853
+            }
+          ]
+        }
+      },
+      "props": {
+        "bh": {
+          "start": {
+            "x": 1300.0,
+            "y": 935,
+            "z": 4,
+            "depth": 0.62
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "espuma": 0.75,
+                "patinho": 1.0,
+                "respingo": 0.0,
+                "bolhas": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.4,
+              "pose": {
+                "bolhas": 5.28
+              },
+              "ease": "linear"
+            },
+            {
+              "t": 2.497,
+              "pose": {
+                "respingo": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "bo0": {
+          "start": {
+            "x": 1500.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.4,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1260.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.4,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo2": {
+          "start": {
+            "x": 1540.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.4,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 3.5,
+          "text": "ESPUMA PELO CHÃO!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Banho de monstrinho!",
+      "duration": 2.6,
+      "description": "Banho de monstrinho! / Esfrega, esfrega, esfregão!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.6,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1180.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "esfregar",
+              "t": 0.1,
+              "dur": 2.45,
+              "onde": "chifre"
+            }
+          ]
+        }
+      },
+      "props": {
+        "sb": {
+          "start": {
+            "x": 1460.0,
+            "y": 1010,
+            "z": 5,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "bolhas": 1.0,
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 0.8,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.0,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 1.6,
+              "pose": {
+                "pulo": 0.0
+              }
+            },
+            {
+              "t": 1.8,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.0,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        },
+        "bo0": {
+          "start": {
+            "x": 1260.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "y": 200,
+                "balanco": 2.6
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1540.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "y": 200,
+                "balanco": 2.6
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo2": {
+          "start": {
+            "x": 1080.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "y": 200,
+                "balanco": 2.6
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 1.52,
+          "text": "ESFREGA!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Banho de monstrinho!",
+      "duration": 4.3666,
+      "description": "Banho de monstrinho! / Rawr! Espuma pelo chão!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.367,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1240.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "slip",
+              "t": 0.3,
+              "dur": 1.6
+            },
+            {
+              "do": "rawr",
+              "t": 2.477,
+              "dur": 1.84
+            }
+          ]
+        }
+      },
+      "props": {
+        "sbz": {
+          "start": {
+            "x": 1420.0,
+            "y": 1010,
+            "z": 5,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "bolhas": 1.0,
+                "pulo": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "bo0": {
+          "start": {
+            "x": 1080.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.367,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1500.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.367,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo2": {
+          "start": {
+            "x": 1260.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.367,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.4,
+          "text": "OPA!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 2.48,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s05_final",
+      "title": "E você? Gosta de banho?",
+      "duration": 3.9334,
+      "description": "E você? Gosta de banho?",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 600,
+            "zoom": 2.2
+          },
+          {
+            "t": 3.933,
+            "x": 1300.0,
+            "y": 600,
+            "zoom": 2.35,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.3
+            },
+            {
+              "do": "fofinho",
+              "t": 2.5,
+              "dur": 1.383
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "E VOCÊ?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_cima",
+        "dur": 0.4
+      },
+      "props": {
+        "bo0": {
+          "start": {
+            "x": 1080.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.933,
+              "pose": {
+                "y": 200,
+                "balanco": 3.9
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1500.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.933,
+              "pose": {
+                "y": 200,
+                "balanco": 3.9
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s06_final",
+      "title": "Dá um joinha!",
+      "duration": 1.3,
+      "description": "Dá um joinha!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.3,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.15
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s07_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.6333,
+      "description": "Chama o papai e a mamãe",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.633,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1170.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.383
+            }
+          ]
+        },
+        "mimi": {
+          "start": {
+            "x": 1440.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.3,
+              "dur": 2.283
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "props": {},
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s08_final",
+      "title": "Pra se inscrever no canal! Rawr!",
+      "duration": 2.7667,
+      "description": "Pra se inscrever no canal! Rawr!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.163
+            },
+            {
+              "do": "rawr",
+              "t": 2.463,
+              "dur": 0.3
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 1.703,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.003,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "a turma cheirosa",
+      "duration": 2.904,
+      "description": "",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.904,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sacudir",
+              "t": 0.2,
+              "dur": 1.4
+            },
+            {
+              "do": "take",
+              "t": 1.8,
+              "dur": 1.054
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "estufa": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.6,
+              "pose": {
+                "estufa": 0.0
+              }
+            },
+            {
+              "t": 2.904,
+              "pose": {
+                "estufa": 0.8
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "SACODE!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s10_final",
+      "title": "a turma cheirosa",
+      "duration": 2.6293,
+      "description": "",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.629,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1260.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "estufa": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bounce",
+              "t": 0.2,
+              "dur": 2.379
+            }
+          ]
+        },
+        "gogo": {
+          "start": {
+            "x": 1500.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "laugh",
+              "t": 0.4,
+              "dur": 2.179
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "FOFA, FOFA!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "Fofolucos! Tchau! Rawr!",
+      "duration": 3.0,
+      "description": "Fofolucos! Tchau! Rawr!",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1150.0,
+            "y": 960,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.78
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.383,
+              "dur": 1.567
+            }
+          ]
+        },
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "estufa": 0.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.633,
+              "style": "festa"
+            },
+            {
+              "do": "wave",
+              "t": 1.683,
+              "dur": 1.267
+            }
+          ]
+        },
+        "nhoque": {
+          "start": {
+            "x": 1450.0,
+            "y": 960,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.78
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.483,
+              "dur": 1.467
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.09,
+          "text": "FOFOLUCOS!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        },
+        {
+          "t": 1.68,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "zoom",
+        "dur": 0.4
+      },
+      "sing": []
+    },
+    {
+      "id": "s12_final",
+      "title": "o RAWR cheiroso da Mimi",
+      "duration": 4.39,
+      "description": "",
+      "background": "mon_banheiro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.39,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 2.0,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 735,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.5,
+              "dur": 1.4
+            },
+            {
+              "do": "esfregar",
+              "t": 2.0,
+              "dur": 2.34,
+              "onde": "cabeca"
+            }
+          ]
+        }
+      },
+      "props": {
+        "bh": {
+          "start": {
+            "x": 1300.0,
+            "y": 935,
+            "z": 4,
+            "depth": 0.62
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "espuma": 0.75,
+                "patinho": 1.0,
+                "respingo": 0.0,
+                "bolhas": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.39,
+              "pose": {
+                "bolhas": 5.27
+              },
+              "ease": "linear"
+            },
+            {
+              "t": 0.5,
+              "pose": {
+                "respingo": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "bo0": {
+          "start": {
+            "x": 1080.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.39,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo1": {
+          "start": {
+            "x": 1500.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.39,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo2": {
+          "start": {
+            "x": 1260.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.39,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "bo3": {
+          "start": {
+            "x": 1540.0,
+            "y": 1000,
+            "z": 1,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "y": 1000,
+                "tam": 1.0,
+                "balanco": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 4.39,
+              "pose": {
+                "y": 200,
+                "balanco": 4.4
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.5,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    }
+  ]
+}

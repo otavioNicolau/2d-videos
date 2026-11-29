@@ -467,6 +467,20 @@ def sorriso(char, st, a):
     return ActionResult(keys=keys, dur=d, ex=1)
 
 
+@action("lingua", "acting", "MOSTRA A LÍNGUA (Laurinha 36, brincadeira de espelho): língua rosa para fora, olhinho apertado de "
+        "arteiro e a cabeça balança de um lado para o outro.", {"dur": "s"})
+def lingua(char, st, a):
+    d = _d(a, 1.4)
+    keys = [(0.0, {"lingua": 0.0}, "step"),
+            (0.2, {"lingua": 1.0, "eyes_happy": 0.7, "head_tilt": 0.1, "brow_y": 0.4, "hand_n_x": -60, "hand_f_x": 60}, "back")]
+    t = 0.2
+    while t < d - 0.5:
+        t += 0.3
+        keys.append((t, {"head_tilt": -0.1 if int(t / 0.3) % 2 else 0.1}, "inout"))
+    keys.append((d, {"lingua": 0.0, "eyes_happy": 0.0, "head_tilt": 0.0, "brow_y": 0.0, **REST}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
 @action("bafo", "acting", "Acordou com bafinho: boceja e sai uma nuvenzinha verde da boca.", {"dur": "s"})
 def bafo(char, st, a):
     d = _d(a, 1.4)

@@ -334,7 +334,7 @@ para a criança dançar junto. Não copiar nome nem tema do Animadinhos (nada de
 - **Verso 1** = quem inventou a dança e onde (história curtinha); **ponte** = comandos dos passos, um a um, e no fim
   "mais rápido!/estátua!"; **verso 2** = a VIRADA engraçada (alguém dança errado e vira passo novo, o bicho de verdade aparece…).
 - Animação: cada passo vira um estilo de dança/ação próprio (ensinado no refrão e repetido igual — a criança aprende).
-- Já existem: 08 Dança da Formiguinha, 18 Robô Dançarino, 43 Dança da Minhoca (planejada).
+- Já existem: 08 Dança da Formiguinha, 18 Robô Dançarino, 37 Dança do Canguru (29/11), 43 Dança da Minhoca (planejada).
 - Ideias (Laurinha — bichinhos do jardim/fazenda): Dança da Galinha (bate asa, cisca, cocoricó), Dança do Sapo (agacha e
   pula, língua pra fora), Dança da Tartaruga (devagar… e depressa!), Dança do Caranguejo (anda de lado, pinça), Dança do
   Canguru (pula com o bebê na bolsa), Dança do Macaco (coça, pula, banana), Dança da Abelhinha (zum, bunda pra lá e pra cá

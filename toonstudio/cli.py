@@ -86,6 +86,17 @@ def main(argv=None) -> int:
             print("ok" if r.ok else f"{len(r.errors)} erro(s)")
             return 0 if r.ok else 1
         if args.cmd == "build":
+            # 29/11 (usuário: "PROIBA DE RENDERIZAR MAIS DE UM VÍDEO POR VEZ"): trava exclusiva — um render por vez,
+            # vídeo longo ou Short; um 2º `build` recusa na hora (não espera na fila).
+            import fcntl
+            trava = open(PROJECTS.parent / ".render.lock", "a+")
+            try:
+                fcntl.flock(trava, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                trava.seek(0)
+                quem = trava.read().strip() or "outro vídeo"
+                raise StudioError(f"já existe um render em andamento ({quem}); é proibido renderizar mais de um vídeo por vez")
+            trava.seek(0); trava.truncate(); trava.write(args.episode); trava.flush()
             from .render.pipeline import Episode
             Episode(args.episode).run(only=args.scene, force=args.force)
             return 0

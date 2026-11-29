@@ -504,6 +504,18 @@ def _aproximar(p: dict, bg: str) -> dict:
     return p
 
 
+# 29/11 (usuário: "NÃO É PRA COLOCAR NOS PRÓXIMOS"): a turma chibi do 1º protótipo (crianças humanas de 15/11) NÃO faz
+# parte de nenhum canal — o universo da Laurinha é de bichinhos e o dos Fofolucos é de monstrinhos.
+FORA_DOS_CANAIS = {"bia", "davi", "nina", "mateo"}
+
+
+def _confere_elenco(atores: dict, sid: str) -> None:
+    for w, a in atores.items():
+        cid = a.get("personagem", w)
+        if cid in FORA_DOS_CANAIS:
+            raise ValueError(f"{sid}: '{cid}' é da turma chibi do protótipo (fora dos canais) — use a turma de bichinhos/monstrinhos")
+
+
 def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_bloco: list, cast: dict, sid: str) -> dict:
     bg = p.get("cenario", PARQUE)
     if isinstance(bg, list):
@@ -523,8 +535,9 @@ def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_
                 sub_bg = sub_bg[(occ - 1) % len(sub_bg)]
             g2 = sub_bg.startswith(GRAPHIC)
             atores = sub.get("atores", {})
+            _confere_elenco(atores, sid)
             for w in atores:
-                cast.setdefault(w, {"character": w})
+                cast.setdefault(w, {"character": atores[w].get("personagem", w)})
             panel = {"background": sub_bg, "camera": _camera(sub.get("camera"), sub_bg, atores, dur),
                      "characters": {w: _performance(a, dur, g2) for w, a in atores.items()}}
             if sub.get("fx"):
@@ -538,8 +551,9 @@ def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_
             sc["panels"].append(panel)
         return sc
     atores = p.get("atores", {})
-    for w in atores:
-        cast.setdefault(w, {"character": w})
+    _confere_elenco(atores, sid)
+    for w in atores:                                          # 28/11: `personagem` = o mesmo personagem 2x (o "reflexo" da 36)
+        cast.setdefault(w, {"character": atores[w].get("personagem", w)})
     sc["background"] = bg
     sc["camera"] = _camera(p.get("camera"), bg, atores, dur)
     if p.get("tremor"):                                       # 19/11: a tela treme (pisada do Dino) — shake nativo do render

@@ -255,6 +255,28 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
                 "foot_f_y": -12, "turn+": 0.0, "hand_n_x": -112, "hand_n_y": 18, "hand_n_bend": 0.35, "paw_n": 3,
                 "hand_f_x": 112, "hand_f_y": 18, "hand_f_bend": -0.35, "paw_f": 3, "head_tilt": 0.0}),
     ]),
+    # MÚMIA (Fofolucos 11 "Dança da Múmia!"): os dois braços ESTICADOS pra frente, perna dura (pé arrasta sem dobrar o
+    # joelho), o corpo balança durinho de um lado pro outro e a cabeça vai junto
+    "mumia": (2, [
+        (0.0, {"hand_n_x": 150, "hand_n_y": -35, "hand_n_bend": 0.0, "paw_n": 3, "hand_f_x": 150, "hand_f_y": -25,
+               "hand_f_bend": 0.0, "paw_f": 3, "foot_n_x": 22, "foot_n_y": -10, "foot_n_bend": 0.0, "foot_f_bend": 0.0,
+               "lean": -0.07, "body_x": -8, "body_y": 2, "head_tilt": 0.09}),
+        (0.5, {"foot_n_x": 0, "foot_n_y": 0, "lean": 0.0, "body_x": 0, "body_y": -2, "head_tilt": 0.0}),
+        (1.0, {"foot_f_x": 22, "foot_f_y": -10, "foot_f_bend": 0.0, "lean": 0.07, "body_x": 8, "body_y": 2, "head_tilt": -0.09}),
+        (1.5, {"foot_f_x": 0, "foot_f_y": 0, "lean": 0.0, "body_x": 0, "body_y": -2, "head_tilt": 0.0}),
+    ]),
+    # Laurinha 37 "Dança do Canguru": PATINHAS NA FRENTE DO PEITO (pulso dobrado pra baixo) e pulinho baixo, pés juntos —
+    # movimento B (26/11): pulo curto, volta logo pro chão
+    "canguru": (2, [
+        (0.0, {"hand_n_x": 62, "hand_n_y": -38, "hand_n_bend": 1.0, "paw_n": 0, "hand_f_x": 74, "hand_f_y": -30,
+               "hand_f_bend": -1.0, "paw_f": 0, "body_y": 22, "squash": 0.9, "foot_n_x": 8, "foot_f_x": -8, "foot_n_y": 0,
+               "foot_f_y": 0, "foot_n_bend": 0.5, "foot_f_bend": 0.5, "head_dy": 6, "head_tilt": 0.05}),
+        (0.4, {"body_y": -46, "squash": 1.1, "foot_n_y": -30, "foot_f_y": -28, "foot_n_bend": 0.6, "foot_f_bend": 0.6,
+               "head_dy": -4, "head_tilt": 0.0}),
+        (0.85, {"body_y": 22, "squash": 0.9, "foot_n_y": 0, "foot_f_y": 0, "foot_n_bend": 0.5, "foot_f_bend": 0.5,
+                "head_dy": 6, "head_tilt": -0.05}),
+        (1.25, {"body_y": -8, "squash": 1.02, "foot_n_bend": 0.2, "foot_f_bend": 0.2, "head_dy": 0, "head_tilt": 0.0}),
+    ]),
     # marcha: joelho alto alternado, braços em oposição
     "marcha": (2, [
         (0.0, {"foot_n_y": -55, "foot_n_x": 25, "foot_n_bend": 0.9, "foot_f_y": 0, "foot_f_bend": 0.05, "body_y": -3,

@@ -23,7 +23,7 @@ from .plano import Flat, _surf
 
 W_INT, H = 2600, 1080
 CHAO_Y = 760
-CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro")
+CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal")
 GRAF_KINDS = ("raios", "xadrez", "brilho")
 CORES = {"roxo": ("#4A158F", "#9B4FF0"), "azul": ("#0A4FC0", "#3AA6FF"), "verde": ("#0B8740", "#46D677"),
          "laranja": ("#E85A08", "#FFA63A"), "rosa": ("#C2166C", "#FF6AB2"), "vermelho": ("#B00D28", "#FF4A5E")}
@@ -595,8 +595,80 @@ def banheiro(rng):
     return s, W_INT
 
 
+def natal(rng):
+    """SALA DE NATAL da Vila Monstrinha (Fofolucos 12, "Natal de Monstrinho!"): parede creme com listrinhas, FESTÃO verde
+    com bolinhas coloridas no alto, janela à esquerda com a noite estrelada e lua (pisca-pisca na moldura), LAREIRA de
+    tijolinho à direita com a CHAMINÉ subindo até o teto, foguinho, três MEIAS penduradas e um quadrinho da Vila; piso de
+    tábua e tapete redondo vermelho e verde. A ÁRVORE e o PAPAI NOEL são objetos (`arvore_natal`, `papai_noel`)."""
+    s, c = _surf(W_INT, H, ESC_CENA)
+    p = P(c)
+    p.rect(0, 0, W_INT, CHAO_Y, "#FFF1DC")
+    for x in range(0, W_INT, 110):                                                # listrinhas da parede
+        p.rect(x, 0, x + 40, CHAO_Y, "#FBE6C9")
+    p.rect(0, CHAO_Y - 150, W_INT, CHAO_Y, "#BFE3D0")                              # rodapé verde-claro
+    p.rect(0, CHAO_Y - 160, W_INT, CHAO_Y - 145, "#FFFFFF")
+    p.rect(260, 150, 780, 540, "#FFFFFF", r=26)                                   # janela: noite estrelada
+    p.rect(282, 172, 758, 518, "#26267A", r=16)
+    p.circ(640, 270, 58, "#FFE88A")
+    p.circ(664, 255, 50, "#26267A")
+    for x, y, r in ((340, 230, 11), (430, 330, 8), (520, 220, 10), (380, 450, 9), (600, 420, 12), (700, 470, 8), (480, 480, 7)):
+        p.estrela(x, y, r, "#FFF6C9")
+    p.rect(516, 172, 524, 518, "#FFFFFF")
+    p.rect(282, 341, 758, 349, "#FFFFFF")
+    luzes = ("#FF4A5E", "#FFD23F", "#46D677", "#3AA6FF", "#FF6AB2")
+    for k, (x, y) in enumerate([(260 + 52 * i, 150) for i in range(11)] + [(780, 150 + 49 * i) for i in range(1, 8)]
+                               + [(260, 150 + 49 * i) for i in range(1, 8)]):       # pisca-pisca na moldura da janela
+        p.circ(x, y + 8, 18, luzes[k % 5], alpha=0.35)
+        p.oval(x, y + 8, 9, 12, luzes[k % 5])
+    pts = []                                                                      # FESTÃO no alto da parede
+    for x in range(-40, W_INT + 80, 40):
+        pts.append((x, 70 + 34 * math.sin(x / 130.0)))
+    for i in range(len(pts) - 1):
+        (x0, y0), (x1, y1) = pts[i], pts[i + 1]
+        p.circ(x0, y0, 30, "#2E9E4F" if i % 2 else "#3DBA5E")
+    for k, x in enumerate(range(60, W_INT, 190)):
+        y = 70 + 34 * math.sin(x / 130.0)
+        p.rect(x - 2, y + 18, x + 2, y + 58, "#C9A227")
+        p.circ(x, y + 74, 22, luzes[k % 5])
+        p.circ(x - 7, y + 66, 6, "#FFFFFF", alpha=0.7)
+    p.rect(1980, 0, 2330, 430, "#D9785A")                                         # CHAMINÉ até o teto
+    for row, y in enumerate(range(0, 430, 54)):
+        for x in range(1980 + (row % 2) * 45 - 45, 2330, 90):
+            p.rect(max(1984, x + 4), y + 4, min(2326, x + 82), y + 48, "#E58C6E", r=6)
+    p.rect(1880, 430, 2430, 470, "#8A4B23", r=10)                                 # prateleira da lareira
+    p.rect(1900, 470, 2410, CHAO_Y, "#D9785A")                                    # lareira de tijolinho
+    for row, y in enumerate(range(470, CHAO_Y, 54)):
+        for x in range(1900 + (row % 2) * 45 - 45, 2410, 90):
+            p.rect(max(1904, x + 4), y + 4, min(2406, x + 82), y + 48, "#E58C6E", r=6)
+    p.rect(2020, 560, 2290, CHAO_Y, "#3A2030", r=30)                              # boca da lareira com foguinho
+    for x, h, cor in ((2110, 120, "#FF8A3D"), (2160, 160, "#FFB23F"), (2210, 110, "#FF8A3D")):
+        p.poly([(x - 40, CHAO_Y), (x, CHAO_Y - h), (x + 40, CHAO_Y)], cor)
+    p.poly([(2135, CHAO_Y), (2160, CHAO_Y - 80), (2185, CHAO_Y)], "#FFE88A")
+    p.rect(2060, CHAO_Y - 20, 2250, CHAO_Y, "#7A4A26", r=8)
+    for x, cor, punho in ((1940, "#E9545D", "#FFFFFF"), (2140, "#46D677", "#FFFFFF"), (2330, "#3AA6FF", "#FFFFFF")):   # três meias
+        p.rect(x, 470, x + 60, 600, cor, r=12)
+        p.oval(x + 50, 600, 50, 30, cor)
+        p.rect(x - 6, 462, x + 66, 500, punho, r=10)
+    p.rect(1290, 230, 1530, 430, "#FFD23F", r=14)                                 # quadrinho: casinha da Vila
+    p.rect(1306, 246, 1514, 414, "#9FE0FF", r=8)
+    p.rect(1360, 320, 1460, 414, "#B98CFF", r=6)
+    p.poly([(1350, 322), (1410, 270), (1470, 322)], "#7C5CFF", smooth=False)
+    p.poly([(1372, 290), (1380, 262), (1392, 282)], "#FFFFFF", smooth=False)
+    p.poly([(1428, 282), (1440, 262), (1448, 290)], "#FFFFFF", smooth=False)
+    p.circ(1395, 355, 14, "#FFFFFF")
+    p.circ(1425, 355, 14, "#FFFFFF")
+    p.rect(0, CHAO_Y, W_INT, H, "#C98A4A")                                        # piso de tábua
+    p.rect(0, CHAO_Y, W_INT, CHAO_Y + 18, "#A86C35")
+    for x in range(0, W_INT, 220):
+        p.rect(x, CHAO_Y + 18, x + 6, H, "#B57A3E")
+    p.oval(1300, 975, 560, 80, "#E9545D")                                          # tapete redondo vermelho e verde
+    p.oval(1300, 975, 460, 62, "#3DBA5E")
+    p.oval(1300, 975, 360, 46, "#FFF1DC")
+    return s, W_INT
+
+
 SCENES = {"mon_parque": parque, "mon_vila": vila, "mon_quarto": quarto, "mon_palco": palco, "mon_noite": noite,
-          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro}
+          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal}
 
 
 # ───────────────────────── fundos gráficos ─────────────────────────
