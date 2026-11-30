@@ -91,9 +91,11 @@ PESO_ALVO = {"vocals": 41.5, "drums": 37.8, "bass": 11.1, "other": 8.9}
 LIMITE_PARTE_DB = 4.5
 
 
-def rebalancear(entrada: Path, saida: Path) -> dict:
+def rebalancear(entrada: Path, saida: Path, ganhos_fixos: dict | None = None) -> dict:
     """Separa voz/bateria/baixo/outros (Demucs) e soma de novo com ganhos que aproximam o peso da referência
-    (correção parcial, limitada a ±4,5 dB por parte). A masterização vem depois e acerta volume e timbre."""
+    (correção parcial, limitada a ±4,5 dB por parte). A masterização vem depois e acerta volume e timbre.
+    `ganhos_fixos` (dB por parte, do canal.json → "mistura"): em vez de puxar para a referência, aplica esses ganhos
+    — 30/11, teste A×B da 37 aprovado pelo usuário: na Laurinha bateria +2, baixo +3, voz −1 ("B ficou melhor")."""
     import tempfile
     from ..core.config import ROOT
     with tempfile.TemporaryDirectory() as td:
@@ -114,6 +116,8 @@ def rebalancear(entrada: Path, saida: Path) -> dict:
     antes = {k: round(100 * v / tot, 1) for k, v in en.items()}
     ganhos = {k: max(-LIMITE_PARTE_DB, min(LIMITE_PARTE_DB, FORCA * 10 * math.log10(PESO_ALVO[k] / max(antes[k], 0.1))))
               for k in PESO_ALVO}
+    if ganhos_fixos:
+        ganhos = {k: float(ganhos_fixos.get(k, 0.0)) for k in PESO_ALVO}
     mix = sum(x[k] * 10 ** (ganhos[k] / 20) for k in PESO_ALVO)
     pico = float(np.abs(mix).max()) or 1.0
     sf.write(str(saida), (mix / pico * 0.9).astype(np.float32), sr)

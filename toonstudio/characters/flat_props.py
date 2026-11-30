@@ -261,6 +261,30 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
               line="#C99A1A")
         shape(k, ellipse_pts(*q(0, 4), 10 * S, 10 * S, 0, 12), "#C99A1A", line="#8A6A10")
         shape(k, ellipse_pts(*q(0, -80), 8 * S, 8 * S, 0, 12), "#E9545D", line="#A82E36")
+    elif name in ("pamonha", "pamonha_aberta", "pamonha_chocolate"):   # Laurinha 38: a pamonha na palha do milho
+        palha, esc_ = "#8CCB5E", "#5E9A3A"
+        shape(k, Q([(-34, -60), (34, -60), (40, -10), (0, 6), (-40, -10)]), palha, line=esc_)
+        for dx in (-14, 14):
+            ln(k, Q([(dx, -58), (dx * 1.2, -6)]), esc_, w=LINE * 0.7)
+        if name == "pamonha":
+            ln(k, Q([(-36, -34), (36, -34)]), "#E8D9A8", w=LINE * 1.4)                       # amarradinha de palha
+        else:
+            recheio = "#FFE07A" if name == "pamonha_aberta" else "#8A5A3C"
+            shape(k, Q([(-22, -84), (22, -84), (28, -46), (-28, -46)]), recheio, line=dark(recheio, 0.8))
+            for dx in (-30, 30):                                                               # a palha aberta pros lados
+                shape(k, Q([(dx * 0.6, -50), (dx * 1.5, -92), (dx * 1.1, -40)]), palha, line=esc_, smooth=False)
+            if name == "pamonha_chocolate":
+                for dx, dy in ((-8, -74), (10, -64)):
+                    shape(k, ellipse_pts(*q(dx, dy), 5 * S, 4 * S, 0, 8), "#5C3A24", line=None)
+    elif name == "jilo":                                    # Laurinha 38: jiló (verde, amargo… "dessa eu não quero!")
+        shape(k, ellipse_pts(*q(0, -34), 24 * S, 30 * S, 0, 16), "#7DBA4A", line="#4E8A2A")
+        shape(k, Q([(-8, -64), (8, -64), (0, -74)]), "#4E8A2A", line=None, smooth=False)
+    elif name == "milho":                                   # Laurinha 38: espiga de milho com folhas
+        shape(k, ellipse_pts(*q(0, -60), 20 * S, 52 * S, 0, 18), "#FFD84A", line="#D9A520")
+        for j in range(4):
+            ln(k, Q([(-14, -96 + j * 22), (14, -96 + j * 22)]), "#E6B532", w=LINE * 0.6)
+        for sx in (-1, 1):
+            shape(k, Q([(sx * 4, -10), (sx * 30, -70), (sx * 20, -110), (sx * 10, -60)]), "#6DBE4A", line="#4E8A2A")
     elif name == "sorvete":                                 # casquinha com bola de morango
         shape(k, Q([(-22, -40), (22, -40), (0, 30)]), "#E8B27A", line="#B5741F", smooth=False)
         shape(k, [q(x, y) for x, y in [(-30, -40), (-26, -70), (0, -86), (26, -70), (30, -40)]], "#FF9AC8", line="#E0609A")
@@ -4841,3 +4865,54 @@ class FilhoteCanguru(_Prop):
 
 
 PROPS.update({"canguru": Canguru, "filhote_canguru": FilhoteCanguru})
+
+
+class CarroPamonha(_Prop):
+    """CARRO DA PAMONHA (Laurinha 38 "Olha a Pamonha!"), de lado, virado para a DIREITA: furgãozinho amarelo-milho com faixa
+    verde, ESPIGA DE MILHO pintada na lateral, ALTO-FALANTE no teto e a caçamba de trás cheia de pamonhas na palha.
+    Canais: `roda` fase das rodas, `buzina` 0→1 (ondinhas de som saindo do alto-falante: "bi-bi! olha a pamonha!")."""
+
+    def __init__(self):
+        super().__init__("carro_pamonha", "Carro da pamonha", (1500, 900), (750, 860), 460, {"roda": 0.0, "buzina": 0.0})
+
+    def paint(self, k, P):
+        k.c.save()
+        k.c.scale(0.8, 0.8)
+        try:
+            self._paint(k, P)
+        finally:
+            k.c.restore()
+
+    def _paint(self, k, P):
+        am, vd = "#FFD84A", "#4FB54A"
+        box(k, -600, -470, 120, -110, am, line=dark(am), r=40)                               # baú
+        box(k, 100, -400, 560, -110, am, line=dark(am), r=60)                                # cabine
+        shape(k, [(330, -380), (500, -380), (545, -260), (330, -260)], "#9BD3FF", line=dark("#9BD3FF"), smooth=False)   # para-brisa
+        box(k, 160, -380, 300, -260, "#9BD3FF", line=dark("#9BD3FF"), r=14)                 # janelinha
+        ln(k, [(-600, -200), (560, -200)], vd, w=LINE * 4)                                   # faixa verde
+        for sx in (-1, 1):                                                                   # folhas ATRÁS da espiga
+            shape(k, [(-215 + sx * 8, -225), (-215 + sx * 95, -300), (-215 + sx * 70, -360), (-215 + sx * 25, -290)], vd, line=dark(vd))
+        shape(k, ellipse_pts(-250, -340, 58, 110, 0.35, 22), am, line="#D9A520")             # espiga pintada
+        shape(k, ellipse_pts(-250, -340, 46, 96, 0.35, 22), "#FFE98A", line=None)
+        for j in range(5):
+            cx = -250 + math.sin(0.35) * (-70 + 35 * j)
+            cy = -340 - math.cos(0.35) * (-70 + 35 * j)
+            ln(k, [(cx - 30, cy - 10), (cx + 30, cy + 10)], "#E6B532", w=LINE * 0.8)
+        for j in range(5):                                                                   # pamonhas na caçamba de trás
+            x = -560 + j * 70
+            shape(k, [(x - 26, -470), (x + 26, -470), (x + 30, -530), (x, -560), (x - 30, -530)], "#8CCB5E", line="#5E9A3A")
+            ln(k, [(x - 26, -505), (x + 26, -505)], "#E8D9A8", w=LINE)
+        box(k, 120, -520, 180, -470, "#9AA4B2", line=dark("#9AA4B2"), r=8)                  # alto-falante no teto
+        shape(k, [(170, -540), (280, -580), (280, -420), (170, -460)], "#C9D1DC", line=dark("#C9D1DC"), smooth=False)
+        bz = max(0.0, min(1.0, P["buzina"]))
+        if bz > 0.02:
+            for j in range(3):
+                r_ = 60 + 45 * j + 30 * bz
+                pts = [(280 + r_ * math.cos(a), -500 + r_ * math.sin(a)) for a in [(-0.5 + 0.1 * q) for q in range(11)]]
+                ln(k, pts, "#FF6A3D", w=LINE * 1.4, alpha=bz * (1 - 0.25 * j))
+        shape(k, ellipse_pts(552, -170, 20, 18, 0, 14), "#FFF3B0", line=dark("#FFD43B"))     # farol
+        _roda(k, -380, -90, 95, P["roda"])
+        _roda(k, 360, -90, 95, P["roda"])
+
+
+PROPS.update({"carro_pamonha": CarroPamonha})

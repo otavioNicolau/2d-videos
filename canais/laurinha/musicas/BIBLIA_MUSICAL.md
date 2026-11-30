@@ -210,6 +210,10 @@ uma graça**, sem explicação. Regras para toda música nova (a checagem avisa 
 4. Gancho = título = 2–3 palavras, 8–12 vezes ✓, entrando até ~30 s contando a vinheta.
 5. Rodízio de estrutura (R, D, C, B, F, E): nunca a mesma em 3 músicas seguidas ✓.
 6. A abertura promete a música (o gancho ou o som principal), não um "(X! Zum, zum!)" genérico ✓.
+   **30/11/2026 (usuário): o GANCHO DA ABERTURA tem que ser CHAMATIVO** — molde fixo
+   `<chamativo>! Zum, zum!` / `<chamativo>!` / `Laurinha e Luisinho!`, onde <chamativo> é uma frase curta que
+   prende a atenção: som (blub, splash, crec, slurp, ronc, fiu, bi-bi), ação (estica, encolhe), surpresa ou piada
+   ("Aaa… aaa… ATCHIM!", "Fiu! Passou a vovó!") — NÃO o título seco repetido. O título continua no refrão.
 7. Um momento de surpresa por música: o Luisinho erra e o coro corrige, estátua, tempo dobrado, refrão que muda o final,
    cochicho que vira grito.
 8. Pontes em rodízio: comandos, estátua, rápido/devagar, baixinho/alto, imitação de bicho, contagem, pergunta e resposta.
@@ -340,3 +344,11 @@ para a criança dançar junto. Não copiar nome nem tema do Animadinhos (nada de
   Canguru (pula com o bebê na bolsa), Dança do Macaco (coça, pula, banana), Dança da Abelhinha (zum, bunda pra lá e pra cá
   — combina com a assinatura "zum"), Dança do Espantalho (São João: braço duro, cabeça de palha), Dança do Pinguim-Gelado
   (escorrega e treme de frio).
+
+## Mistura final do vídeo (30/11/2026 — usuário: "as músicas da Laurinha estão deixando bateria e baixo mais fracos")
+O acabamento do vídeo separa voz/bateria/baixo/outros e soma de novo. Até 29/11 ele puxava tudo para o peso da referência
+(voz 41,5 · bateria 37,8 · baixo 11,1 %) — e por isso ABAIXAVA a batida quando o Suno mandava forte (32: 54,6 → 42,1 %).
+Teste A×B na 37 (Dança do Canguru) → "B ficou melhor": na Laurinha a mistura é FIXA — **bateria +2 dB, baixo +3 dB,
+voz −1 dB, resto −2 dB** (`canais/laurinha/canal.json → mistura.ganhos_db`); volume final igual (−14 LUFS). Fofolucos segue
+o rebalanceamento antigo.
+

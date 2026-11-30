@@ -192,7 +192,13 @@ def final(project: str) -> Path:
                     str(bruto)], check=True)
     inicio = _duracao(vin) if vin in parts else 0.0
     fim = inicio + _duracao(clip) if cha in parts else 1e9    # sem chamada: o clipe vai até o fim (sobra de amostras incluída)
-    rb = _rebalancear_so_clipe(bruto, rebal, inicio, fim, rebalancear)
+    from ..core.canal import CANAIS, id_do_projeto       # 30/11: mistura própria do canal (canal.json → "mistura")
+    try:
+        mix_canal = json.loads((CANAIS / id_do_projeto(pdir) / "canal.json").read_text(encoding="utf-8")).get("mistura") or {}
+    except (OSError, ValueError, KeyError):
+        mix_canal = {}
+    ganhos_fixos = mix_canal.get("ganhos_db")
+    rb = _rebalancear_so_clipe(bruto, rebal, inicio, fim, lambda e, s: rebalancear(e, s, ganhos_fixos=ganhos_fixos))
     sons = _efeitos_sonoros(pdir, rebal, inicio)  # efeitos do roteiro ("sons"): antes da masterização, no mesmo nível
     rel = {"rebalanceamento": rb, "efeitos_sonoros": sons, **masterizar(rebal, mestre)}
     subprocess.run([tool("ffmpeg"), "-y", "-loglevel", "error", "-i", str(cru.with_suffix(".mov")), "-i", str(mestre),

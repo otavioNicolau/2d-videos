@@ -1,0 +1,6987 @@
+{
+ "schema": "roteiro-1.0",
+ "escala_personagens": 1.7,
+ "nota": "Roteiro de 38 'Olha a Pamonha!' (take inteiro, 2:49, E18, nota 4,7): o carro da pamonha (prop novo `carro_pamonha`, com alto-falante) e o pamonheiro vovô Ciço; itens novos pamonha / pamonha_aberta / pamonha_chocolate / jilo / milho; refrão com a fila e o 'quem quer? eu quero!'; ponte do jogo do 'quero!' (o jiló: careta do Luisinho); 2º verso: a pamonha de chocolate. Coadjuvantes só da turma de bichinhos. Gerado por scripts/roteiros/ep38_olha_a_pamonha.py.",
+ "partes": {
+  "intro#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "titulo": "olha a pamonha!",
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "BI-BI!",
+      "color": "amarelo"
+     },
+     {
+      "t": 2.12,
+      "text": "OLHA A PAMONHA!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "car": {
+      "id": "carro_pamonha",
+      "x": -150,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": -150.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.75,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 2.12,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 1.34
+       },
+       {
+        "t": 2.57,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 4.64,
+        "pose": {
+         "roda": 11.75
+        },
+        "ease": "linear",
+        "in": 4.61
+       },
+       {
+        "t": 4.64,
+        "pose": {
+         "x": 600.0
+        },
+        "ease": "linear",
+        "in": 4.61
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.64,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 4.61
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.64,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 4.61
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.35,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 2.32
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 2250,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.25,
+     "zoom_fim": 1.36
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "BI-BI! OLHA A PAMONHA!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "car2": {
+      "id": "carro_pamonha",
+      "x": 1300,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.15,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.12
+       },
+       {
+        "t": 0.6,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.1,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       },
+       {
+        "t": 1.55,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 2.1,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.52
+       },
+       {
+        "t": 2.55,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 860.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 150,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.36,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "out",
+        "in": 1.33
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "danca_raios_amarelo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "LAURINHA E LUISINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 640,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.05,
+      "segura": "pamonha"
+     },
+     "luisinho": {
+      "x": 1280,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.05,
+      "segura": "milho"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "seg": 6.5,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 6.46,
+        "pose": {
+         "tecla": 13.0
+        },
+        "ease": "linear",
+        "in": 6.43
+       }
+      ]
+     },
+     "gtb": {
+      "id": "gato",
+      "x": 2300,
+      "y": 940,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 6.44,
+        "pose": {
+         "rabo": 9.75
+        },
+        "ease": "linear",
+        "in": 6.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda na sala"
+   },
+   {
+    "seg": 7.37,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1350,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "titulo": "o pamonheiro: vovô Ciço",
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "O PAMONHEIRO!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "car3": {
+      "id": "carro_pamonha",
+      "x": 1950,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.2,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 1.17
+       },
+       {
+        "t": 1.65,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 7.31,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 7.28
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 7.31,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 7.28
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.69,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "out",
+        "in": 3.66
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo_cico": {
+      "x": 500,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       },
+       {
+        "t": 4.05,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "verso#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "LÁ VEM O CARRO DA PAMONHA!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "car4": {
+      "id": "carro_pamonha",
+      "x": 150,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": 150.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 0.85,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "roda": 5.58
+        },
+        "ease": "linear",
+        "in": 2.14
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 1000.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.11,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 1.08
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 2000,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "expr": "surprised"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "BUZINANDO NA RUA INTEIRA!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "car5": {
+      "id": "carro_pamonha",
+      "x": 300,
+      "y": 970,
+      "z": 4,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.2,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.17
+       },
+       {
+        "t": 0.65,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.0,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "roda": 3.33
+        },
+        "ease": "linear",
+        "in": 1.24
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 1700.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "gt1": {
+      "id": "gato",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "rabo": 2.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 860.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "TEM DE QUEIJO, TEM DE DOCE!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "vovo_cico": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "entregar",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_aberta",
+      "segura_f": "pamonha",
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "out",
+        "in": 0.87
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1500
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "PRA TURMINHA BRINCALHEIRA!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "car6": {
+      "id": "carro_pamonha",
+      "x": 2150,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.77,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.74
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.77,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 1.74
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 150,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.92,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 0.89
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 600,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "run",
+        "to_x": 1300.0,
+        "dur": 1.73
+       }
+      ],
+      "expr": "joy"
+     },
+     "formiguinha": {
+      "x": 250,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "run",
+        "to_x": 900.0,
+        "dur": 1.53
+       }
+      ],
+      "depth": 0.75
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_campo",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "O MILHO VEIO DA ROÇA!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "pl": {
+      "id": "plantinha",
+      "x": 1800,
+      "y": 950,
+      "z": 3,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cresce": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "boca": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "boca": 0.0
+        },
+        "ease": "out",
+        "in": 0.47
+       },
+       {
+        "t": 1.4,
+        "pose": {
+         "boca": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "mt0": {
+      "id": "moita",
+      "x": 350,
+      "y": 960,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "onda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "onda": 1.8
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "mt1": {
+      "id": "moita",
+      "x": 2250,
+      "y": 960,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "onda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "onda": 1.8
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovozinho": {
+      "x": 1100,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "segura": "milho",
+      "expr": "joy"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "plano_cozinha",
+       "camera": {
+        "x": 1300,
+        "y": 560,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "vovo": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "ajeitar_laco",
+           "dur": "resto"
+          }
+         ],
+         "segura": "pamonha",
+         "expr": "joy"
+        }
+       },
+       "objetos": {
+        "gtf": {
+         "id": "gato",
+         "x": 2250,
+         "y": 940,
+         "z": 1,
+         "depth": 0.42,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": -1.0,
+            "rabo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "rabo": 2.7
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_quarto_rosa",
+       "camera": {
+        "x": 1300,
+        "y": 650,
+        "zoom": 1.25,
+        "zoom_fim": 1.32
+       },
+       "objetos": {
+        "cama": {
+         "id": "cama",
+         "x": 1300,
+         "y": 950,
+         "z": 1,
+         "depth": 0.75,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {},
+           "ease": "step"
+          }
+         ]
+        },
+        "len": {
+         "id": "lencol",
+         "x": 1300,
+         "y": 810,
+         "z": 4,
+         "depth": 0.7,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        },
+        "gtf": {
+         "id": "gato",
+         "x": 2250,
+         "y": 940,
+         "z": 1,
+         "depth": 0.42,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": -1.0,
+            "rabo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "rabo": 2.7
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        }
+       },
+       "atores": {
+        "laurinha": {
+         "x": 1300,
+         "turn": 0.2,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "espreguicar",
+           "dur": "resto"
+          }
+         ],
+         "y": 810,
+         "z": 2
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "A PALHA É O COBERTOR!",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "tremor": [
+     1.5
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DEI UMA MORDIDA…",
+      "color": "roxo"
+     },
+     {
+      "t": 1.5,
+      "text": "NHAC!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "eat",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.11,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 1.08
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1000,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "HUM! QUE SABOR!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "refrao#1": [
+   {
+    "linhas": 2,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 3.31,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "carr1": {
+      "id": "carro_pamonha",
+      "x": 1950,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 2.25,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 1.67
+       },
+       {
+        "t": 2.7,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.44,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 4.41
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.44,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 4.41
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.25,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 2.22
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 400,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "segura": "pamonha"
+     },
+     "luisinho": {
+      "x": 1400,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     },
+     "vovo_cico": {
+      "x": 2350,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.75
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "danca_xadrez_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "flash": true,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 1.87,
+      "text": "QUEM QUER? EU QUERO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     },
+     "formiguinha": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "milho"
+     },
+     "luisinho": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "plano_rua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.25,
+        "zoom_fim": 1.34
+       },
+       "objetos": {
+        "card1": {
+         "id": "carro_pamonha",
+         "x": 1300,
+         "y": 970,
+         "z": 1,
+         "depth": 0.62,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "buzina": 0.0,
+            "roda": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.55,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.0,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.45,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.9,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.35,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.8,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 3.25,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "sem": {
+         "id": "semaforo",
+         "x": 2450,
+         "y": 950,
+         "z": 1,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "luz": 2.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.78,
+           "pose": {
+            "luz": 0.0
+           },
+           "ease": "out",
+           "in": 1.75
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_casa_frente",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "festa"
+          },
+          {
+           "t": 2.21,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 2,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 2.31,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 1.91,
+      "text": "QUEM QUER? EU QUERO UMA INTEIRINHA!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       },
+       {
+        "t": 1.81,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.97,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 3.94
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.97,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 3.94
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "refrao#2": [
+   {
+    "linhas": 2,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 2.51,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "carr2": {
+      "id": "carro_pamonha",
+      "x": 1950,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.8,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 1.22
+       },
+       {
+        "t": 2.25,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 400,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "segura": "pamonha"
+     },
+     "luisinho": {
+      "x": 1400,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     },
+     "vovo_cico": {
+      "x": 2350,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.75
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "danca_bolinhas_amarelo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "flash": false,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 1.94,
+      "text": "QUEM QUER? EU QUERO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     },
+     "joaninha": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "milho"
+     },
+     "laurinha": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "plano_rua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.25,
+        "zoom_fim": 1.34
+       },
+       "objetos": {
+        "card2": {
+         "id": "carro_pamonha",
+         "x": 1300,
+         "y": 970,
+         "z": 1,
+         "depth": 0.62,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "buzina": 0.0,
+            "roda": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.55,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.0,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.45,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.9,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.35,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.8,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 3.25,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "sem": {
+         "id": "semaforo",
+         "x": 2450,
+         "y": 950,
+         "z": 1,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "luz": 2.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.78,
+           "pose": {
+            "luz": 0.0
+           },
+           "ease": "out",
+           "in": 1.75
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "laurinha": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "festa"
+          },
+          {
+           "t": 2.34,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 2,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 2.44,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 1.95,
+      "text": "QUEM QUER? EU QUERO UMA INTEIRINHA!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       },
+       {
+        "t": 1.85,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.51,
+        "pose": {
+         "rabo": 5.35
+        },
+        "ease": "linear",
+        "in": 3.48
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "refrao#3": [
+   {
+    "linhas": 2,
+    "cenario": "plano_parque",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 2.01,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "carr3": {
+      "id": "carro_pamonha",
+      "x": 1950,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.56,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.98
+       },
+       {
+        "t": 2.01,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.07,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.04
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.07,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 3.04
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 400,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "segura": "pamonha"
+     },
+     "luisinho": {
+      "x": 1400,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     },
+     "vovo_cico": {
+      "x": 2350,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.75
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "danca_raios_laranja",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "flash": false,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 1.97,
+      "text": "QUEM QUER? EU QUERO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     },
+     "vovo": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "milho",
+      "expr": "joy"
+     },
+     "luisinho": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "gingado"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "segura": "pamonha"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "plano_rua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.25,
+        "zoom_fim": 1.34
+       },
+       "objetos": {
+        "card3": {
+         "id": "carro_pamonha",
+         "x": 1300,
+         "y": 970,
+         "z": 1,
+         "depth": 0.62,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "buzina": 0.0,
+            "roda": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.55,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.0,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.45,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 1.9,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.35,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 2.8,
+           "pose": {
+            "buzina": 1.0
+           },
+           "ease": "out",
+           "in": 0.42
+          },
+          {
+           "t": 3.25,
+           "pose": {
+            "buzina": 0.0
+           },
+           "ease": "out",
+           "in": 0.42
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "sem": {
+         "id": "semaforo",
+         "x": 2450,
+         "y": 950,
+         "z": 1,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "luz": 2.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.78,
+           "pose": {
+            "luz": 0.0
+           },
+           "ease": "out",
+           "in": 1.75
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_parque",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "festa"
+          },
+          {
+           "t": 2.59,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.51,
+           "pose": {
+            "x": 2260.0
+           },
+           "ease": "linear",
+           "in": 3.48
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 2,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OLHA A PAMONHA, PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 2.69,
+      "text": "BI-BI! QUENTINHA, QUENTINHA!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 1.94,
+      "text": "QUEM QUER? EU QUERO UMA INTEIRINHA!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "passinho"
+       },
+       {
+        "t": 1.84,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.41,
+        "pose": {
+         "rabo": 6.71
+        },
+        "ease": "linear",
+        "in": 4.38
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "intervalo#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "BORA, TURMINHA!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 880,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "danca_bolinhas_rosa",
+       "camera": {
+        "x": 960,
+        "y": 560,
+        "zoom": 1.0,
+        "zoom_fim": 1.06
+       },
+       "atores": {
+        "laurinha": {
+         "x": 960,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ],
+         "y": 1010,
+         "depth": 1.3
+        }
+       }
+      },
+      {
+       "cenario": "danca_raios_azul",
+       "camera": {
+        "x": 960,
+        "y": 560,
+        "zoom": 1.0,
+        "zoom_fim": 1.06
+       },
+       "atores": {
+        "luisinho": {
+         "x": 960,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ],
+         "y": 1010,
+         "depth": 1.3
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "LAURINHA E LUISINHO!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "seg": 4.6,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.56,
+        "pose": {
+         "tecla": 9.2
+        },
+        "ease": "linear",
+        "in": 4.53
+       }
+      ]
+     },
+     "gtb2": {
+      "id": "gato",
+      "x": 2300,
+      "y": 940,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.54,
+        "pose": {
+         "rabo": 6.9
+        },
+        "ease": "linear",
+        "in": 4.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda na sala"
+   },
+   {
+    "seg": 4.6,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "titulo": "a vovó e a mamãe fazem pamonha",
+    "objetos": {
+     "pan": {
+      "id": "panelao",
+      "x": 1300,
+      "y": 950,
+      "z": 3,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tampa": 0.0,
+         "cheio": 1.0,
+         "fogo": 1.0,
+         "treme": 0.0,
+         "chama": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.54,
+        "pose": {
+         "treme": 6.9
+        },
+        "ease": "linear",
+        "in": 4.51
+       },
+       {
+        "t": 4.54,
+        "pose": {
+         "chama": 13.8
+        },
+        "ease": "linear",
+        "in": 4.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo": {
+      "x": 800,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ],
+      "segura": "milho",
+      "expr": "joy"
+     },
+     "mamae": {
+      "x": 1800,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "seg": 4.13,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1400,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "a fila do carro da pamonha",
+    "objetos": {
+     "car7": {
+      "id": "carro_pamonha",
+      "x": 2000,
+      "y": 970,
+      "z": 1,
+      "depth": 0.58,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.6,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.57
+       },
+       {
+        "t": 1.05,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 2.4,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 1.32
+       },
+       {
+        "t": 2.85,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.07,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 4.04
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.07,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 4.04
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.06,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "out",
+        "in": 2.03
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo_cico": {
+      "x": 1500,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "entregar",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     },
+     "formiga_mae": {
+      "x": 800,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.8,
+        "do": "receber",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.78
+     },
+     "formiguinha": {
+      "x": 150,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pezinho"
+       }
+      ],
+      "depth": 0.72
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "ponte#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DE QUEIJO? QUERO!",
+      "color": "amarelo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "segura_f": "pamonha_aberta"
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 450,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "rabo": 3.41
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DE DOCE? QUERO!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "pan2": {
+      "id": "panelao",
+      "x": 1750,
+      "y": 950,
+      "z": 3,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tampa": 0.0,
+         "cheio": 1.0,
+         "fogo": 1.0,
+         "treme": 0.0,
+         "chama": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "treme": 2.66
+        },
+        "ease": "linear",
+        "in": 1.68
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "chama": 5.3
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo": {
+      "x": 900,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "entregar",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha",
+      "expr": "joy"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DE CHOCOLATE?",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "pensar",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 450,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "rabo": 2.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.45,
+        "zoom_fim": 1.52
+       },
+       "atores": {
+        "formiguinha": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "shock_reaction",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 2100,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 2360.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 1100,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 1360.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_sala",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "laurinha": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "cheguei",
+           "dur": "resto"
+          }
+         ],
+         "expr": "joy"
+        }
+       },
+       "objetos": {
+        "gtf": {
+         "id": "gato",
+         "x": 2250,
+         "y": 940,
+         "z": 1,
+         "depth": 0.42,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": -1.0,
+            "rabo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "rabo": 2.66
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "NINGUÉM NUNCA VIU…",
+      "color": "azul"
+     },
+     {
+      "t": 0.89,
+      "text": "MAS EU QUERO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "E MAIS!",
+      "color": "verde"
+     },
+     {
+      "t": 0.68,
+      "text": "DE GOIABA? QUERO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "joaninha": {
+      "x": 850,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "cheguei",
+        "dur": "resto"
+       },
+       {
+        "t": 0.79,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy"
+     },
+     "formiga_mae": {
+      "x": 1750,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.91,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DE BANANA? QUERO!",
+      "color": "amarelo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "eat",
+        "dur": "resto"
+       }
+      ],
+      "segura": "banana"
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "rabo": 2.66
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DE JILÓ?",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "segura": "jilo",
+      "expr": "surprised"
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 450,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "rabo": 2.59
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "tremor": [
+     0.69
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "HÃ?!",
+      "color": "vermelho"
+     },
+     {
+      "t": 0.69,
+      "text": "DESSA EU NÃO QUERO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 800,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "careta",
+        "dur": "resto"
+       }
+      ],
+      "segura": "jilo"
+     },
+     "laurinha": {
+      "x": 1800,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.69,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "gtf": {
+      "id": "gato",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "rabo": 2.7
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "verso#2": [
+   {
+    "linhas": 1,
+    "cenario": "plano_quarto_rosa",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "NO OUTRO DIA, ADIVINHA…",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cama": {
+      "id": "cama",
+      "x": 1300,
+      "y": 950,
+      "z": 1,
+      "depth": 0.75,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       }
+      ]
+     },
+     "len": {
+      "id": "lencol",
+      "x": 1300,
+      "y": 810,
+      "z": 4,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gtf": {
+      "id": "gato",
+      "x": 450,
+      "y": 940,
+      "z": 1,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "rabo": 3.41
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "acordar",
+        "dur": "resto"
+       }
+      ],
+      "y": 810,
+      "z": 2
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "BUZINOU O CARRO DE NOVO!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "car8": {
+      "id": "carro_pamonha",
+      "x": 150,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": 150.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.75,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.2,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.65,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "roda": 4.5
+        },
+        "ease": "linear",
+        "in": 1.71
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1050.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 860.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 150,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "out",
+        "in": 0.87
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 2300,
+      "turn": -0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "run",
+        "to_x": 1800.0,
+        "dur": 1.7
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "OLHA A NOVIDADE, GENTE!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "vovo_cico": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "out",
+        "in": 0.87
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "PAMONHA PRA TODO O POVO!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "car9": {
+      "id": "carro_pamonha",
+      "x": 2150,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       },
+       {
+        "t": 0.95,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 150,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 0.87
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovozinho": {
+      "x": 1250,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ],
+      "expr": "joy",
+      "depth": 0.72
+     },
+     "joaninha": {
+      "x": 550,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pezinho"
+       }
+      ],
+      "depth": 0.7
+     },
+     "formiga_mae": {
+      "x": 0,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.7
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 520,
+     "zoom": 1.6,
+     "zoom_fim": 1.7
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "TINHA UMA DIFERENTE…",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "vovo_cico": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "entregar",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_chocolate",
+      "expr": "sly"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.67,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "out",
+        "in": 0.64
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "plano_rua",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "laurinha": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "pensar",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "x": 1960.0
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "x": 860.0
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        },
+        "sem": {
+         "id": "semaforo",
+         "x": 150,
+         "y": 950,
+         "z": 1,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "luz": 2.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.1,
+           "pose": {
+            "luz": 0.0
+           },
+           "ease": "out",
+           "in": 1.07
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_casa_frente",
+       "camera": {
+        "x": 1300,
+        "y": 540,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "look_around",
+           "dur": "resto"
+          }
+         ],
+         "expr": "sly"
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "x": 1960.0
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 290,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "x": 860.0
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "MARRONZINHA, QUE MISTÉRIO…",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.79
+    ],
+    "callout": [
+     {
+      "t": 0.79,
+      "text": "PAMONHA DE CHOCOLATE!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.59,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_chocolate"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.31,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 1.28
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.31,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 1.28
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.69,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 0.66
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "NINGUÉM ACREDITOU, É SÉRIO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 850,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "shock_reaction",
+        "dur": "resto"
+       }
+      ]
+     },
+     "vovozinho": {
+      "x": 1750,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "intervalo#2": [
+   {
+    "seg": 5.95,
+    "cenario": "plano_parque",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "coracoes"
+    ],
+    "titulo": "o piquenique da pamonha de chocolate",
+    "objetos": {
+     "mesa": {
+      "id": "mesa",
+      "x": 1300,
+      "y": 930,
+      "z": 1,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tom": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gt2": {
+      "id": "gato",
+      "x": 2150,
+      "y": 940,
+      "z": 2,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "rabo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.5,
+        "pose": {
+         "miau": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "miau": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 4.0,
+        "pose": {
+         "miau": 1.0
+        },
+        "ease": "out",
+        "in": 2.07
+       },
+       {
+        "t": 4.4,
+        "pose": {
+         "miau": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 5.89,
+        "pose": {
+         "rabo": 8.93
+        },
+        "ease": "linear",
+        "in": 5.86
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.91,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 5.88
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.91,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 5.88
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 750,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "eat",
+        "dur": "resto"
+       },
+       {
+        "t": 2.5,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_chocolate"
+     },
+     "luisinho": {
+      "x": 1850,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.6,
+        "do": "eat",
+        "dur": "resto"
+       },
+       {
+        "t": 3.0,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_chocolate"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "seg": 4.96,
+    "cenario": "plano_sala",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.893,
+        "pose": {
+         "tecla": 9.9
+        },
+        "ease": "linear",
+        "in": 4.863
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     },
+     "vovo_cico": {
+      "x": 2350,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda com o pamonheiro"
+   },
+   {
+    "seg": 5.62,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1500
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "o carro da pamonha vai embora",
+    "objetos": {
+     "car10": {
+      "id": "carro_pamonha",
+      "x": 1100,
+      "y": 970,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 0.85,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.72
+       },
+       {
+        "t": 2.05,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 3.0,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.92
+       },
+       {
+        "t": 3.45,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 5.56,
+        "pose": {
+         "roda": 14.05
+        },
+        "ease": "linear",
+        "in": 5.53
+       },
+       {
+        "t": 5.56,
+        "pose": {
+         "x": 2700.0
+        },
+        "ease": "linear",
+        "in": 5.53
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.57,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 5.54
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.57,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 5.54
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 2.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.81,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "out",
+        "in": 2.78
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 650,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.8
+     },
+     "formiguinha": {
+      "x": 120,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "depth": 0.7
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "final#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E VOCÊ? PAMONHA DE QUÊ?",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.04,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.01
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.04,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 3.01
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "danca_raios_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DÁ UM JOINHA!",
+      "color": "azul"
+     }
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "objetos": {
+     "joinha": {
+      "x": 1380,
+      "y": 900,
+      "z": 3,
+      "depth": 1.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       }
+      ]
+     }
+    },
+    "atores": {
+     "joaninha": {
+      "x": 640,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CHAMA O PAPAI E A MAMÃE!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 880,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "point",
+        "dur": "resto"
+       }
+      ]
+     },
+     "mamae": {
+      "x": 1720,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 2260.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "danca_raios_vermelho",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "INSCREVA-SE!",
+      "color": "vermelho"
+     }
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "objetos": {
+     "botao": {
+      "id": "botao_inscrever",
+      "x": 1260,
+      "y": 760,
+      "z": 3,
+      "depth": 1.2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0,
+         "aperta": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "aperta": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "aperta": 0.0
+        },
+        "ease": "in",
+        "in": 0.27
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 3.07,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ],
+  "final#2": [
+   {
+    "linhas": 1,
+    "seg": 3.2,
+    "cenario": "plano_rua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "OLHA A PAMONHA!",
+      "color": "verde"
+     },
+     {
+      "t": 1.5,
+      "text": "TCHAU!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "car11": {
+      "id": "carro_pamonha",
+      "x": 1500,
+      "y": 970,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "buzina": 0.0,
+         "roda": 0.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.75,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 1.5,
+        "pose": {
+         "buzina": 1.0
+        },
+        "ease": "out",
+        "in": 0.72
+       },
+       {
+        "t": 1.95,
+        "pose": {
+         "buzina": 0.0
+        },
+        "ease": "out",
+        "in": 0.42
+       },
+       {
+        "t": 3.14,
+        "pose": {
+         "roda": 8.0
+        },
+        "ease": "linear",
+        "in": 3.11
+       },
+       {
+        "t": 3.14,
+        "pose": {
+         "x": 2300.0
+        },
+        "ease": "linear",
+        "in": 3.11
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.14,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.11
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.14,
+        "pose": {
+         "x": 1760.0
+        },
+        "ease": "linear",
+        "in": 3.11
+       }
+      ]
+     },
+     "sem": {
+      "id": "semaforo",
+      "x": 2450,
+      "y": 950,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "luz": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "luz": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 600,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1050,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   },
+   {
+    "seg": 5.73,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "flash": true,
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "HUM!",
+      "color": "rosa"
+     }
+    ],
+    "titulo": "o último nhac",
+    "atores": {
+     "laurinha": {
+      "x": 900,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "eat",
+        "dur": "resto"
+       },
+       {
+        "t": 1.6,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "segura": "pamonha_chocolate"
+     },
+     "luisinho": {
+      "x": 1700,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "eat",
+        "dur": "resto"
+       },
+       {
+        "t": 1.8,
+        "do": "tocar",
+        "dur": "resto",
+        "parte": "barriga"
+       }
+      ],
+      "segura": "pamonha_aberta"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.67,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 5.64
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 290,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.67,
+        "pose": {
+         "x": 860.0
+        },
+        "ease": "linear",
+        "in": 5.64
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ]
+   }
+  ]
+ }
+}

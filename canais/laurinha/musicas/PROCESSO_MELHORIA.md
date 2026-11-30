@@ -161,3 +161,6 @@ na 26 = 4,7). A 28 tem o contratempo mais alto desde a 21 (0,74) e o baixo no co
 O vídeo usa SEMPRE o take do Suno inteiro, sem aparar nem emendar (nem a sobra do fim). Take longo, com aviso cantado ou
 sobra → a correção é na letra / suno.txt e gerar de novo no Suno. `song import` recusa arquivos editados/cortados.
 (Algumas já publicadas — 25 a 28, entre outras — usaram take cortado; ficam como estão.)
+
+## Objetos animados por plano: alvo fixo (30/11/2026)
+No placar de cena, "objetos animados por plano" deixou de ser comparado com a média das 3 anteriores: alvo FIXO 1,8–3,0. Com a regra antiga o número só subia (1,25 → 2,67) e o render da Laurinha 38 chegou a ~4 h. Usuário: "sim, pode fazer os 3" / "mas não deixe a qualidade da animação cair" — personagens, ações, cenários, câmera e tipos de objeto continuam sem poder piorar.

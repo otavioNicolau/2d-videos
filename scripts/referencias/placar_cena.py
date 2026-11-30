@@ -2,7 +2,8 @@
 
 Regra do canal (19/11/2026, pedido do usuário: "temos que sempre evoluir"): um roteiro novo só vai para o storyboard se
   1) passa nos mínimos de cada medida (alvos tirados das melhores, 12 e 13), e
-  2) não fica abaixo da média das 3 músicas anteriores em nenhuma medida (nunca simplificar).
+  2) não fica abaixo da média das 3 músicas anteriores em nenhuma medida (nunca simplificar) — exceto as de FAIXA_FIXA
+     (objetos animados por plano: alvo fixo 1,8–3,0, 30/11).
 
 Uso:
   PYTHONPATH=. .venv/bin/python scripts/referencias/placar_cena.py 19            # mede, compara e registra
@@ -34,13 +35,17 @@ ITENS = [
     ("tipos_acao", "tipos de ação diferentes", 24, 999, "atuação que conta a letra: pensar, tropeçar, cochichar, esconder…"),
     ("pct_camera", "% de planos com câmera viva (close/zoom/movimento)", 60, 100, "close na reação, zoom na piada, plano geral na dança"),
     ("tipos_objeto", "tipos de objeto/bicho em cena", 6, 999, "um objeto novo por verso; coadjuvantes (bichos, mamãe, vovó)"),
-    ("objetos_animados_pl", "objetos animados por plano", 1.2, 99, "o objeto reage: pula, acende, cai, gira"),
+    ("objetos_animados_pl", "objetos animados por plano", 1.8, 3.0, "o objeto reage: pula, acende, cai, gira (alvo fixo 1,8–3,0)"),
     ("coadjuvantes", "coadjuvantes (fora Laurinha e Luisinho)", 1, 99, "mamãe, vovó, vovô, joaninha, formiguinha, bichos"),
     ("pct_arranjo_repetido", "% de planos com a mesma arrumação do anterior", 0, 15, "trocar lado, altura, profundidade, quem está em cena"),
     ("telas_divididas", "telas divididas (dois lugares ao mesmo tempo)", 2, 99, "dois personagens em lugares diferentes fazendo a mesma coisa; antes × depois"),
     ("sons_pl", "efeitos sonoros por plano (a partir da 19)", 0.8, 99, "cada ação com dono tem som: musicas/EFEITOS_SONOROS.md"),
 ]
 SO_DA_19 = {"sons_pl"}
+# 30/11/2026 (usuário: "sim, pode fazer os 3"): ALVO FIXO, sem comparar com a média das 3 anteriores — cada objeto animado
+# é mais um nível desenhado em todos os quadros; com a regra "nunca abaixo da média" o número só subia (1,25 → 2,67) e o
+# render da 38 chegou a ~4 h. Os vídeos continuam evoluindo nos outros itens (cenários, ações, tipos de objeto, história).
+FAIXA_FIXA = {"objetos_animados_pl"}
 
 
 def _efeitos_ligados() -> bool:
@@ -114,7 +119,7 @@ def main():
         ok = lo <= v <= hi
         media = round(st.mean(h["medidas"][k] for h in ant), 2) if ant else None
         menor_melhor = hi < 99
-        pior = media is not None and ((v > media) if menor_melhor else (v < media))
+        pior = media is not None and k not in FAIXA_FIXA and ((v > media) if menor_melhor else (v < media))
         linhas.append((rot, v, media, "ok" if ok else ("ABAIXO" if v < lo else "ACIMA")))
         if not ok:
             falhas.append((rot, dica))
