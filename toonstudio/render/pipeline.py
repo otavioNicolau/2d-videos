@@ -233,7 +233,7 @@ class Episode:
             for sp_ in sing_cues.get(who, []):
                 spans.append(tuple(sp_))
             tl = compile_character(ch, spec, self.fps, s["duration"], spans, beats=beats_local)
-            cells, drawings, stage = expose(tl)
+            cells, drawings, stage = expose(tl, _campos_do_objeto(ch, spec))
             ldir = sdir / "levels" / who
             if ldir.exists():
                 shutil.rmtree(ldir)
@@ -476,7 +476,10 @@ class Episode:
                 f"window/size/window_width_override={self.W // 4}\nwindow/size/window_height_override={self.H // 4}\n",
                 encoding="utf-8")
         try:
-            p = subprocess.run([tool("godot"), "--path", str(GODOT_PROJECT), "--write-movie", str(tmp / "f.png"),
+            # 30/11 (usuário: "você consegue ocultar essa tela do render?" → opção 1 autorizada): a janela do compositor
+            # abre FORA da área visível do monitor; os quadros gravados são os mesmos (conferido pixel a pixel)
+            p = subprocess.run([tool("godot"), "--path", str(GODOT_PROJECT), "--position", "-10000,-10000",
+                                "--write-movie", str(tmp / "f.png"),
                                 "--fixed-fps", str(self.fps), "--", f"--job={job}"], capture_output=True, timeout=1800)
         finally:
             if override.exists():
@@ -664,3 +667,15 @@ class Episode:
         review.write(self, mp4)
         log(f"pronto em {time.time() - t0:.0f}s: {mp4}")
         return mp4
+
+
+def _campos_do_objeto(ch, spec: dict) -> set[str] | None:
+    """30/11 (render lento): canais que mudam o desenho de um OBJETO (prop) — os dele (defaults) e os que o roteiro anima.
+    Personagem, ou objeto com ações (ex.: a bateria que "dança" kit_a4), continua com a chave completa (None)."""
+    from ..characters.flat_props import _Prop
+    if not isinstance(ch, _Prop) or spec.get("actions") or spec.get("acoes"):
+        return None
+    campos = set(ch.defaults) | {"sem_contorno"} | set(spec.get("start", {}))
+    for k in spec.get("keys", []):
+        campos |= set(k.get("pose", {}))
+    return campos

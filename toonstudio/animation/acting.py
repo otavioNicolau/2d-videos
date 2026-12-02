@@ -537,6 +537,53 @@ def esfregar(char, st, a):
     return ActionResult(keys=keys, dur=d, ex=1)
 
 
+@action("derreter", "acting", "DERRETE igual gosma (Fofolucos 13): `parte` = bracinho (os braços amolecem e caem, "
+        "balançando), cabeca (a cabeça tomba e amassa de um lado pro outro) ou tudo (o corpo vai descendo até agachar).",
+        {"parte": "bracinho|cabeca|tudo", "dur": "s"})
+def derreter(char, st, a):
+    d = _d(a, 1.6)
+    parte = a.get("parte", "bracinho")
+    keys = [(0.0, {}, "step")]
+    if parte == "bracinho":
+        keys.append((0.4, {"hand_n_x": -100, "hand_n_y": 125, "hand_n_bend": 0.9, "paw_n": 0, "hand_f_x": 100, "hand_f_y": 125,
+                           "hand_f_bend": -0.9, "paw_f": 0, "lid": 0.4, "mouth": "D", "smile": 0.8}, "out"))
+        t = 0.4
+        while t < d - 0.35:
+            t += 0.3
+            s = 1 if int(t / 0.3) % 2 else -1
+            keys.append((round(t, 3), {"hand_n_x": -100 + 14 * s, "hand_f_x": 100 + 14 * s, "head_tilt": 0.05 * s}, "inout"))
+    elif parte == "cabeca":
+        keys.append((0.35, {"head_tilt": 0.22, "head_dy": 18, "squash": 0.92, "lid": 0.5, "mouth": "D", "smile": 0.8}, "out"))
+        t = 0.35
+        while t < d - 0.4:
+            t += 0.45
+            s = 1 if int(t / 0.45) % 2 else -1
+            keys.append((round(t, 3), {"head_tilt": 0.22 * s, "head_dy": 18}, "inout"))
+    else:
+        keys.append((min(d * 0.7, 1.4), {"body_y": 95, "squash": 0.75, "hand_n_x": -120, "hand_n_y": 135, "hand_n_bend": 0.9,
+                                         "hand_f_x": 120, "hand_f_y": 135, "hand_f_bend": -0.9, "foot_n_bend": 0.9,
+                                         "foot_f_bend": 0.9, "head_tilt": 0.15, "lid": 0.5, "mouth": "D"}, "inout"))
+    keys.append((d, {**REST, "body_y": 0, "squash": 1.0, "head_tilt": 0.0, "head_dy": 0, "lid": 0.0}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
+@action("grudado", "acting", "O PÉ GRUDADO no chão (Fofolucos 13): o pé não sai — o corpo inclina e PUXA, puxa, depressa, "
+        "braços abertos pra se equilibrar, carinha de esforço.", {"dur": "s"})
+def grudado(char, st, a):
+    d = _d(a, 2.0)
+    keys = [(0.0, {}, "step"), (0.25, {"hand_n_x": -120, "hand_n_y": -20, "hand_f_x": 120, "hand_f_y": -20, "paw_n": 3, "paw_f": 3,
+                                      "mouth": "E", "brow_y": 0.6}, "out")]
+    t, k = 0.25, 0
+    while t < d - 0.3:
+        t += 0.22
+        k += 1
+        s = 1 if k % 2 else -1
+        keys.append((round(t, 3), {"lean": 0.12 * s, "body_x": 14 * s, "foot_n_y": -18 if s > 0 else 0, "foot_n_bend": 0.4 if s > 0 else 0.1,
+                                   "head_tilt": 0.06 * s}, "inout"))
+    keys.append((d, {**REST, "lean": 0.0, "body_x": 0, "foot_n_y": 0, "head_tilt": 0.0, "mouth": "X", "brow_y": 0.0}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
 @action("sacudir", "acting", "SACODE o corpo inteiro igual cachorrinho saindo da água (banho, Fofolucos 10): olhos fechados, "
         "corpo e cabeça chacoalham rapidinho de um lado para o outro e para.", {"dur": "s"})
 def sacudir(char, st, a):

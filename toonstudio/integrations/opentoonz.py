@@ -112,20 +112,34 @@ def read_cells(tnz: Path) -> dict[str, list[int]]:
     return out
 
 
-def render(tnz: Path, out_dir: Path, frames: int, timeout: int = 900) -> list[Path]:
+def render(tnz: Path, out_dir: Path, frames: int, timeout: int | None = None, tentativas: int = 3) -> list[Path]:
+    """30/11 (render lento): o tcomposer às vezes TRAVA num nível. Antes esperava 900 s e derrubava o build inteiro; agora
+    o limite acompanha o tamanho do nível (3 s por quadro, mínimo 4 min) e, se travar, refaz SÓ esse nível (até 3 vezes).
+    02/12: o mesmo vale quando o nível sai INCOMPLETO (falha passageira da ponte WSL↔Windows, "UtilAcceptVsock: accept4
+    failed" — 0 de 80 quadros derrubou o Short 38): refaz só esse nível, até 3 vezes."""
+    timeout = timeout or max(240, int(frames * 3))
     out_dir.mkdir(parents=True, exist_ok=True)
-    for f in out_dir.glob("*.png"):
-        f.unlink()
-    try:
-        proc = subprocess.run([tool("tcomposer"), to_win(tnz), "-o", to_win(out_dir / "f.png"), "-range", "1", str(frames)],
-                              capture_output=True, timeout=timeout)
-    except subprocess.TimeoutExpired:
-        raise StudioError(f"tcomposer passou de {timeout}s em {tnz.name}")
-    got = sorted(out_dir.glob("f.*.png"))
-    if len(got) != frames:
+    for tentativa in range(1, tentativas + 1):
+        for f in out_dir.glob("*.png"):
+            f.unlink()
+        try:
+            proc = subprocess.run([tool("tcomposer"), to_win(tnz), "-o", to_win(out_dir / "f.png"), "-range", "1", str(frames)],
+                                  capture_output=True, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            if tentativa == tentativas:
+                raise StudioError(f"tcomposer passou de {timeout}s em {tnz.name} ({tentativas} tentativas)")
+            print(f"  aviso: tcomposer travou em {tnz.name} (>{timeout}s) — refazendo só este nível ({tentativa + 1}/{tentativas})",
+                  flush=True)
+            continue
+        got = sorted(out_dir.glob("f.*.png"))
+        if len(got) == frames:
+            return got
         log = (proc.stdout + proc.stderr).decode("utf-8", "replace")
-        raise StudioError(f"tcomposer gerou {len(got)} de {frames} quadros para {tnz.name}:\n{log[-1200:]}")
-    return got
+        if tentativa == tentativas:
+            raise StudioError(f"tcomposer gerou {len(got)} de {frames} quadros para {tnz.name}:\n{log[-1200:]}")
+        print(f"  aviso: tcomposer gerou {len(got)} de {frames} quadros em {tnz.name} — refazendo só este nível "
+              f"({tentativa + 1}/{tentativas})", flush=True)
+    raise StudioError(f"tcomposer falhou em {tnz.name}")
 
 
 def scene_hash(tnz: Path) -> str:

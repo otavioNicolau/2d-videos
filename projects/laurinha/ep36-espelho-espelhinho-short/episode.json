@@ -1,0 +1,1330 @@
+{
+  "schema": "1.1",
+  "id": "ep36-espelho-espelhinho-short",
+  "projeto": "laurinha/ep36-espelho-espelhinho",
+  "title": "Espelho, Espelhinho — Short",
+  "logline": "Clipe de \"Espelho, Espelhinho\" — brincadeira de ESPELHO: o Luisinho olha no espelho e o 'menino do espelho' faz tudo igual (levanta a mão, mostra a língua)… mas quando ele faz careta o espelho RI ('hi, hi!'). Refrão-desafio: 'espelho, espelhinho! faz igual a mim! faz assim, assim!' (a criança imita). Ponte = comandos (mão na cabeça, na cintura, pula de lado e congela; mão no joelho, no nariz e um sorriso bem grande). Virada: ele chega pertinho, o espelho dá risada e dá a mão — não era espelho, era uma MOLDURINHA vazia, e do outro lado estava a LAURINHA imitando tudo. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 33.8333,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "LAURINHA",
+      "e Luisinho"
+    ]
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "reflexo": {
+      "character": "luisinho"
+    },
+    "mol": {
+      "character": "moldura"
+    },
+    "gtf": {
+      "character": "gato"
+    },
+    "gt": {
+      "character": "gato"
+    },
+    "cx": {
+      "character": "caixa_brinquedos"
+    },
+    "gt3": {
+      "character": "gato"
+    },
+    "gt1": {
+      "character": "gato"
+    },
+    "gt2": {
+      "character": "gato"
+    },
+    "bal": {
+      "character": "balao"
+    },
+    "nv": {
+      "character": "nuvem"
+    },
+    "vovozinho": {
+      "character": "vovozinho"
+    },
+    "vovo": {
+      "character": "vovo"
+    },
+    "pipa": {
+      "character": "pipa"
+    },
+    "gt0": {
+      "character": "gato"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "mamae": {
+      "character": "mamae"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "gt5": {
+      "character": "gato"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": "Short roteiro próprio aprovado (02/12)"
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Espelho, espelhinho!",
+      "duration": 3.5333,
+      "description": "Espelho, espelhinho! / Faz igual a mim!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.533,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1120.0,
+            "y": 990,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.993,
+              "dur": 1.49
+            }
+          ]
+        },
+        "reflexo": {
+          "start": {
+            "x": 1422.0,
+            "y": 990,
+            "turn": -0.35,
+            "expr": "happy",
+            "z": 1,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.993,
+              "dur": 1.49
+            }
+          ]
+        }
+      },
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1422.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.602
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 1.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.8,
+              "pose": {
+                "brilho": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.07,
+          "text": "ESPELHO, ESPELHINHO!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        },
+        {
+          "t": 1.99,
+          "text": "FAZ IGUAL A MIM!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "flash_in": true,
+      "sing": []
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Espelho, espelhinho!",
+      "duration": 3.1,
+      "description": "Espelho, espelhinho! / Faz assim, assim!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.1,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "reflexo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": -0.15,
+            "expr": "happy",
+            "z": 1,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "lingua",
+              "t": 1.94,
+              "dur": 1.11
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 1.94,
+          "text": "FAZ ASSIM, ASSIM!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.86
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 1.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.9,
+              "pose": {
+                "brilho": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Espelho, espelhinho!",
+      "duration": 3.5,
+      "description": "Espelho, espelhinho! / Faz igual a mim!",
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1120.0,
+            "y": 990,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "careta",
+              "t": 2.04,
+              "dur": 1.0
+            },
+            {
+              "do": "take",
+              "t": 3.14,
+              "dur": 0.31
+            }
+          ]
+        },
+        "reflexo": {
+          "start": {
+            "x": 1422.0,
+            "y": 990,
+            "turn": -0.35,
+            "expr": "happy",
+            "z": 1,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "careta",
+              "t": 2.04,
+              "dur": 0.6
+            },
+            {
+              "do": "laugh",
+              "t": 2.69,
+              "dur": 0.76
+            }
+          ]
+        }
+      },
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.5,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.12,
+          "to": 3.49
+        }
+      ],
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1422.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.602
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 1.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.12,
+          "text": "ESPELHO, ESPELHINHO!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        },
+        {
+          "t": 2.74,
+          "text": "HI, HI!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Espelho, espelhinho!",
+      "duration": 3.5,
+      "description": "Espelho, espelhinho! / Faz assim, assim!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.5,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": -0.15,
+            "expr": "happy",
+            "z": 1,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sorriso",
+              "t": 0.1,
+              "dur": 1.93
+            },
+            {
+              "do": "careta",
+              "t": 2.08,
+              "dur": 1.37
+            }
+          ]
+        }
+      },
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.86
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 0.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "PSIU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 2.08,
+          "text": "FAZ ASSIM, ASSIM!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.18,
+          "to": 3.49
+        }
+      ]
+    },
+    {
+      "id": "s05_final",
+      "title": "E você? Imita quem?",
+      "duration": 4.0,
+      "description": "E você? Imita quem?",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 4.0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.57
+            },
+            {
+              "do": "lingua",
+              "t": 2.72,
+              "dur": 1.23
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E VOCÊ?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        },
+        {
+          "t": 2.72,
+          "text": "IMITA QUEM?",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.22,
+          "to": 3.76
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_cima",
+        "dur": 0.4
+      },
+      "fx": []
+    },
+    {
+      "id": "s06_final",
+      "title": "Dá um joinha!",
+      "duration": 1.3,
+      "description": "Dá um joinha!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.3,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.15
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s07_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.2,
+      "description": "Chama o papai e a mamãe",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1180.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.3,
+              "dur": 1.85
+            }
+          ]
+        },
+        "mamae": {
+          "start": {
+            "x": 1680.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "walk",
+              "t": 0.0,
+              "dur": 0.8,
+              "to_x": 1450.0
+            },
+            {
+              "do": "wave",
+              "t": 0.85,
+              "dur": 1.3
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s08_final",
+      "title": "Pra se inscrever no canal! Zum, zum!",
+      "duration": 3.8333,
+      "description": "Pra se inscrever no canal! Zum, zum!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.833,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.09
+            },
+            {
+              "do": "zum",
+              "t": 2.34,
+              "dur": 1.443
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 1.68,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.98,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.44,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.74,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.0,
+          "to": 3.82
+        }
+      ]
+    },
+    {
+      "id": "s09_final",
+      "title": "o abraço na frente da moldura",
+      "duration": 3.2,
+      "description": "",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.2,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1120.0,
+            "y": 990,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "take",
+              "t": 0.2,
+              "dur": 1.0
+            },
+            {
+              "do": "laugh",
+              "t": 1.3,
+              "dur": 1.85
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1422.0,
+            "y": 990,
+            "turn": -0.35,
+            "expr": "happy",
+            "z": 1,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "laugh",
+              "t": 0.3,
+              "dur": 2.85
+            }
+          ]
+        }
+      },
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1422.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.602
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 0.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.25,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.75,
+              "pose": {
+                "brilho": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "gt": {
+          "start": {
+            "x": 1275.0,
+            "y": 1010,
+            "z": 4,
+            "depth": 0.38
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "y": 1010,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.4,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.8,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.2,
+              "pose": {
+                "rabo": 4.8
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "ERA A LAURINHA!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s10_final",
+      "title": "Espelho, espelhinho! Tchau! Pisca!",
+      "duration": 2.6,
+      "description": "Espelho, espelhinho! Tchau! Pisca!",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.6,
+            "x": 1300.0,
+            "y": 544,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1120.0,
+            "y": 990,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.7
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.636,
+              "style": "festa"
+            },
+            {
+              "do": "wave",
+              "t": 1.686,
+              "dur": 0.864
+            }
+          ]
+        }
+      },
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1422.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.602
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 0.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "gt2": {
+          "start": {
+            "x": 1442.0,
+            "y": 1010,
+            "z": 4,
+            "depth": 0.38
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "y": 1010,
+                "rabo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.686,
+              "pose": {
+                "miau": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.086,
+              "pose": {
+                "miau": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "rabo": 3.9
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 1.69,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.087,
+          "to": 2.59
+        }
+      ],
+      "transition_in": {
+        "type": "zoom",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s11_final",
+      "title": "a Laurinha no retrato",
+      "duration": 3.0667,
+      "description": "",
+      "background": "plano_quarto_azul",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.067,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": -0.15,
+            "expr": "happy",
+            "z": 1,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sorriso",
+              "t": 0.226,
+              "dur": 2.791
+            }
+          ]
+        }
+      },
+      "props": {
+        "mol": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 2,
+            "depth": 0.86
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vidro": 0.0,
+                "brilho": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.226,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.726,
+              "pose": {
+                "brilho": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.926,
+              "pose": {
+                "brilho": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.426,
+              "pose": {
+                "brilho": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.23,
+          "text": "PISCA!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    }
+  ]
+}

@@ -327,13 +327,17 @@ def compile_character(char: Character, spec: dict, fps: int, duration: float,
 
 
 # ------------------------------------------------------------------ folha de exposição
-def drawing_key(p: dict[str, Any]) -> str:
-    """Identidade visual de uma pose (o que muda o desenho). Posição no palco não entra."""
-    vis = {k: (round(v, 2) if isinstance(v, float) else v) for k, v in p.items() if k not in ROOT}
+def drawing_key(p: dict[str, Any], campos: set[str] | None = None) -> str:
+    """Identidade visual de uma pose (o que muda o desenho). Posição no palco não entra.
+    `campos` (30/11): só esses canais contam — para OBJETOS, que só desenham os próprios canais; os balanços de
+    personagem (body_y, squash, head_dy…) que o timeline calcula pra todo mundo faziam cada quadro virar um desenho novo
+    (uma nuvem parada = 220 desenhos num plano de 220 quadros). O desenho exposto continua sendo a pose completa."""
+    vis = {k: (round(v, 2) if isinstance(v, float) else v) for k, v in p.items()
+           if k not in ROOT and (campos is None or k in campos)}
     return hashlib.sha1(json.dumps(vis, sort_keys=True, default=str).encode()).hexdigest()[:16]
 
 
-def expose(tl: CharTimeline) -> tuple[list[int], list[dict[str, Any]], list[dict[str, float]]]:
+def expose(tl: CharTimeline, campos: set[str] | None = None) -> tuple[list[int], list[dict[str, Any]], list[dict[str, float]]]:
     """Retorna (células por quadro → nº do desenho, poses dos desenhos únicos, posição no palco por quadro).
 
     A posição no palco acompanha o desenho exposto (segura junto com ele), para o pé não patinar em 2s."""
@@ -348,7 +352,7 @@ def expose(tl: CharTimeline) -> tuple[list[int], list[dict[str, Any]], list[dict
     for i, p in enumerate(poses):
         if hold_left <= 0:
             ex = tl.exposure_at(i / tl.fps)
-            key = drawing_key(p)
+            key = drawing_key(p, campos)
             if key not in index:
                 drawings.append(p)
                 index[key] = len(drawings)

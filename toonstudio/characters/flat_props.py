@@ -4916,3 +4916,56 @@ class CarroPamonha(_Prop):
 
 
 PROPS.update({"carro_pamonha": CarroPamonha})
+
+
+class Gosma(_Prop):
+    """A GOSMA (Fofolucos 13 "Dança da Gosma!"): bolha verde-água MOLENGA e risonha (a invenção do Teco), no estilo da
+    turma — chapada, sem contorno, olhos grandes com brilho, bochecha. Canais: `derrete` 0→1 (vai derretendo até virar
+    uma poça no chão, olhinhos por cima), `estica` 0→1 (fica alta e fininha), `pulo` 0→1 (esticada no ar, com gotinhas),
+    `sorri` 0→1 (boca aberta), `lado` ±1 (para onde olha). Origem = chão, no meio."""
+    COR, CLARA, ESC = "#3DDBC6", "#9BF2E4", "#20A895"
+
+    def __init__(self):
+        super().__init__("gosma", "Gosma", (900, 900), (450, 860), 360,
+                         {"derrete": 0.0, "estica": 0.0, "pulo": 0.0, "sorri": 1.0, "lado": 1.0})
+
+    def paint(self, k, P):
+        de = max(0.0, min(1.0, P["derrete"])); es = max(0.0, min(1.0, P["estica"])); pu = max(0.0, min(1.0, P["pulo"]))
+        ld = 1.0 if P["lado"] >= 0 else -1.0
+        w = 210 * (1 + 0.9 * de - 0.35 * es - 0.2 * pu)                     # largura
+        h = 300 * (1 - 0.72 * de + 0.75 * es + 0.35 * pu)                   # altura
+        cor, clara, esc = self.COR, self.CLARA, self.ESC
+        pts = []                                                            # corpo: gota molenga com a base esparramada
+        for i in range(48):
+            a = 2 * math.pi * i / 48
+            x, y = math.cos(a) * w, math.sin(a) * h
+            if y > 0:                                                       # metade de baixo achatada no chão
+                y *= 0.25
+                x *= 1.0 + 0.18 * (1 - abs(math.cos(a)))
+            pts.append((x, y - h * 0.25 - 4))
+        shape(k, pts, cor, line=None)
+        for dx in (-0.62, 0.0, 0.55):                                      # pinguinhos escorrendo na base
+            shape(k, ellipse_pts(dx * w, -6, 26 + 18 * de, 14, 0, 14), cor, line=None)
+        shape(k, ellipse_pts(-w * 0.35, -h * 0.85, w * 0.22, h * 0.14, -0.4, 16), clara, line=None, alpha=0.8)   # brilho
+        shape(k, ellipse_pts(-w * 0.5, -h * 0.55, w * 0.07, h * 0.06, 0, 10), "#FFFFFF", line=None, alpha=0.8)
+        fy = -h * 0.62 if de < 0.75 else -h * 0.95 - 30 * de                # rosto (na poça, os olhos ficam por cima)
+        fx = ld * 18
+        for sx in (-1, 1):
+            ex, ey = fx + sx * 64, fy
+            shape(k, ellipse_pts(ex, ey, 44, 52, 0, 22), "#FFFFFF", line=None)
+            shape(k, ellipse_pts(ex + ld * 8, ey + 8, 25, 30, 0, 18), "#24343A", line=None)
+            shape(k, ellipse_pts(ex + ld * 8 - 8, ey - 2, 9, 10, 0, 12), "#FFFFFF", line=None)
+            shape(k, ellipse_pts(ex + sx * 30, ey + 52, 22, 13, 0, 12), "#FF9CB8", line=None, alpha=0.8)
+        so = max(0.0, min(1.0, P["sorri"]))
+        my = fy + 62
+        if so > 0.5:                                                         # bocão aberto, sorrindo
+            shape(k, [(fx - 38, my), (fx + 38, my), (fx + 24, my + 26), (fx - 24, my + 26)], "#2A4A4E", line=None, smooth=True)
+            shape(k, ellipse_pts(fx, my + 18, 16, 8, 0, 10), "#FF8FA8", line=None)
+        else:
+            ln(k, [(fx - 30, my), (fx, my + 14), (fx + 30, my)], "#2A4A4E", w=LINE * 1.3)
+        if pu > 0.05:                                                        # gotinhas voando no pulo
+            for sx, gy in ((-1, 30), (1, 10), (-0.3, 60)):
+                shape(k, ellipse_pts(sx * (w + 40), gy, 14, 18, 0, 12), cor, line=None, alpha=pu)
+
+
+PROPS.update({"gosma": Gosma})

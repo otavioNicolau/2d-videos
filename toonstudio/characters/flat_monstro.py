@@ -110,6 +110,16 @@ class FlatMonstro(FlatMuri):
             for ax, ay, rr in ((-0.5, -0.35, 20), (0.45, 0.25, 16), (0.1, -0.6, 13), (-0.25, 0.45, 11)):
                 q = rot((C[0] + ax * R_CAB, C[1] + ay * R_CAB), ht, C)
                 self._blob(ink, q[0], q[1], rr, rr * 0.8, "#7A4E2D", alpha=0.9 * lam)
+        gm = P.get("gosma", 0.0)
+        if gm > 0.01:                                       # Fofolucos 13: a GOSMA grudada (verde-água escorrendo)
+            for dx, dy, rx, ry in ((-34, -50, 26, 18), (30, -70, 20, 14), (10, -14, 24, 14), (-46, -86, 14, 10), (44, -30, 16, 12)):
+                q = T((dx, dy))
+                self._blob(ink, q[0], q[1], rx, ry, "#3DDBC6", alpha=0.92 * gm)
+                self._blob(ink, q[0], q[1] + ry * 0.9, rx * 0.35, ry * 0.8, "#3DDBC6", alpha=0.92 * gm)   # pingo escorrendo
+            for ax, ay, rr in ((-0.55, -0.45, 26), (0.5, -0.1, 20), (0.05, -0.75, 18), (-0.2, 0.35, 14)):
+                q = rot((C[0] + ax * R_CAB, C[1] + ay * R_CAB), ht, C)
+                self._blob(ink, q[0], q[1], rr, rr * 0.8, "#3DDBC6", alpha=0.92 * gm)
+                self._blob(ink, q[0] - rr * 0.3, q[1] - rr * 0.3, rr * 0.3, rr * 0.22, "#FFFFFF", alpha=0.5 * gm)
         mu = P.get("mumia", 0.0)
         if mu > 0.01:                                       # Fofolucos 11: enrolado de PAPEL HIGIÊNICO (faixas brancas)
             alpha = min(1.0, mu * 1.4)

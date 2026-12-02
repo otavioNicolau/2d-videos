@@ -277,6 +277,20 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
                 "head_dy": 6, "head_tilt": -0.05}),
         (1.25, {"body_y": -8, "squash": 1.02, "foot_n_bend": 0.2, "foot_f_bend": 0.2, "head_dy": 0, "head_tilt": 0.0}),
     ]),
+    # Fofolucos 13 "Dança da Gosma!": DERRETE devagar (joelho dobra, braços moles caindo, cabeça tomba) e LEVANTA NUM
+    # PULÃO (braços pra cima) — 4 batidas (o passo do refrão: "derrete, derrete no chão! rawr! levanta num pulão!")
+    "gosma": (4, [
+        (0.0, {"body_y": 0, "squash": 1.0, "hand_n_x": -70, "hand_n_y": 40, "hand_n_bend": 0.3, "paw_n": 0, "hand_f_x": 70,
+               "hand_f_y": 40, "hand_f_bend": -0.3, "paw_f": 0, "foot_n_bend": 0.1, "foot_f_bend": 0.1, "head_tilt": 0.0, "head_dy": 0}),
+        (1.2, {"body_y": 40, "squash": 0.9, "hand_n_x": -95, "hand_n_y": 95, "hand_n_bend": 0.8, "hand_f_x": 95, "hand_f_y": 95,
+               "hand_f_bend": -0.8, "foot_n_bend": 0.5, "foot_f_bend": 0.5, "head_tilt": 0.12, "head_dy": 10}),
+        (2.4, {"body_y": 85, "squash": 0.78, "hand_n_x": -120, "hand_n_y": 130, "hand_f_x": 120, "hand_f_y": 130,
+               "foot_n_bend": 0.9, "foot_f_bend": 0.9, "head_tilt": -0.12, "head_dy": 18}),
+        (3.0, {"body_y": -90, "squash": 1.18, "hand_n_x": -60, "hand_n_y": -150, "hand_n_bend": 0.2, "paw_n": 3, "hand_f_x": 60,
+               "hand_f_y": -150, "hand_f_bend": -0.2, "paw_f": 3, "foot_n_y": -50, "foot_f_y": -45, "foot_n_bend": 0.6,
+               "foot_f_bend": 0.6, "head_tilt": 0.0, "head_dy": -8}),
+        (3.5, {"body_y": 10, "squash": 0.95, "foot_n_y": 0, "foot_f_y": 0, "foot_n_bend": 0.2, "foot_f_bend": 0.2, "head_dy": 3}),
+    ]),
     # marcha: joelho alto alternado, braços em oposição
     "marcha": (2, [
         (0.0, {"foot_n_y": -55, "foot_n_x": 25, "foot_n_bend": 0.9, "foot_f_y": 0, "foot_f_bend": 0.05, "body_y": -3,
