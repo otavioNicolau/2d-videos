@@ -1,0 +1,1393 @@
+{
+  "schema": "1.1",
+  "id": "ep14-danca-do-esqueletinho-short",
+  "projeto": "fofolucos/ep14-danca-do-esqueletinho",
+  "title": "Dança do Esqueletinho! — Short",
+  "logline": "Clipe de \"Dança do Esqueletinho!\" — série 'DANÇA DO/DA ___': FESTA DO PIJAMA na Vila Monstrinha — o GOGO veste um PIJAMA DE OSSINHOS que brilha no escuro; a luz apaga e só aparecem os ossinhos dançando! Refrão-desafio (os passos): 'dança do esqueletinho! balança, balança o ossinho! rawr! treme todo, tremidinho!' (a criança balança os braços soltinhos e treme o corpo todo). Ponte = comandos (balança o bracinho, chacoalha o joelhinho, bate o queixo, treme o pezinho; mexe a cabecinha, sacode o bumbunzinho, desmonta… e monta de novo). Virada (medo bobo): o ZUZU, medrosinho, se esconde atrás do sofá achando que é um esqueleto de verdade; a MIMI acende a luz — era o Gogo de pijama! — e o Zuzu cai na dança. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 47.7333,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "FOFOLUCOS",
+      ""
+    ],
+    "logo_png": "/home/otavio/2d/library/brand/fofolucos/logo.png"
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "gogo": {
+      "character": "gogo"
+    },
+    "mimi": {
+      "character": "mimi"
+    },
+    "bal0_330": {
+      "character": "balao"
+    },
+    "bal1_2270": {
+      "character": "balao"
+    },
+    "bal0_2270": {
+      "character": "balao"
+    },
+    "bal1_330": {
+      "character": "balao"
+    },
+    "teco": {
+      "character": "teco"
+    },
+    "bilu": {
+      "character": "bilu"
+    },
+    "bal0_700": {
+      "character": "balao"
+    },
+    "bal1_1240": {
+      "character": "balao"
+    },
+    "zuzu": {
+      "character": "zuzu"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "nhoque": {
+      "character": "nhoque"
+    },
+    "lua": {
+      "character": "lua"
+    },
+    "nv0": {
+      "character": "nuvem"
+    },
+    "nv1": {
+      "character": "nuvem"
+    },
+    "bo0": {
+      "character": "bolha"
+    },
+    "bo1": {
+      "character": "bolha"
+    },
+    "cama": {
+      "character": "cama"
+    },
+    "lt": {
+      "character": "lanterna"
+    },
+    "bal0_1660": {
+      "character": "balao"
+    },
+    "bal1_700": {
+      "character": "balao"
+    },
+    "pp0": {
+      "character": "pipoca"
+    },
+    "pp1": {
+      "character": "pipoca"
+    },
+    "sofa": {
+      "character": "sofa"
+    },
+    "mesa": {
+      "character": "mesa"
+    },
+    "bolo": {
+      "character": "bolo_aniversario"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "bal0_1240": {
+      "character": "balao"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": "aprovado pelo usuário (02/12)"
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Dança do esqueletinho!",
+      "duration": 3.4333,
+      "description": "Dança do esqueletinho!",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.433,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 3.383,
+              "style": "esqueleto"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.13,
+          "text": "DANÇA DO ESQUELETINHO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "flash_in": true,
+      "sing": []
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Balança, balança o ossinho!",
+      "duration": 3.0,
+      "description": "Balança, balança o ossinho!",
+      "background": "mon_pijama",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 2.95,
+              "style": "pendulo"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BALANÇA O OSSINHO!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Dança do esqueletinho!",
+      "duration": 3.8333,
+      "description": "Dança do esqueletinho!",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.833,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 3.783,
+              "style": "esqueleto"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "DANÇA DO ESQUELETINHO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Rawr! Treme todo, tremidinho!",
+      "duration": 4.3,
+      "description": "Rawr! Treme todo, tremidinho!",
+      "background": "mon_pijama",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 4.3,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.066,
+              "dur": 1.0
+            },
+            {
+              "do": "dance",
+              "t": 1.116,
+              "dur": 3.134,
+              "style": "treme"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.07,
+          "text": "RAWR! TREME TODO!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s05_refrao",
+      "title": "Dança do esqueletinho!",
+      "duration": 2.6,
+      "description": "Dança do esqueletinho!",
+      "background": "mon_sombras",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.6,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1240.0,
+            "y": 990,
+            "turn": 0.2,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 2.55,
+              "style": "esqueleto"
+            }
+          ]
+        }
+      },
+      "props": {
+        "lt": {
+          "start": {
+            "x": 1520.0,
+            "y": 1000,
+            "z": 4,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "liga": 1.0,
+                "dir": 0.45
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.56,
+              "pose": {
+                "dir": 0.52
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "DANÇA DO ESQUELETINHO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s06_refrao",
+      "title": "Balança, balança o ossinho!",
+      "duration": 4.3,
+      "description": "Balança, balança o ossinho!",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 4.3,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 4.25,
+              "style": "pendulo"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "BALANÇA, BALANÇA O OSSINHO!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s07_refrao",
+      "title": "Dança do esqueletinho!",
+      "duration": 2.5667,
+      "description": "Dança do esqueletinho!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.567,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 2.517,
+              "style": "esqueleto"
+            }
+          ]
+        }
+      },
+      "props": {
+        "pp0": {
+          "start": {
+            "x": 1080.0,
+            "y": 520,
+            "z": 5,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "tam": 1.0,
+                "gira": 0.0,
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.7,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.527,
+              "pose": {
+                "gira": 1.0
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "pp1": {
+          "start": {
+            "x": 1520.0,
+            "y": 520,
+            "z": 5,
+            "depth": 0.35
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "tam": 1.0,
+                "gira": 0.0,
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.9,
+              "pose": {
+                "pulo": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.3,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.527,
+              "pose": {
+                "gira": 1.0
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "DANÇA DO ESQUELETINHO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s08_refrao",
+      "title": "Rawr! Treme todo, tremidinho!",
+      "duration": 4.2667,
+      "description": "Rawr! Treme todo, tremidinho!",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.267,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.1,
+              "dur": 1.0
+            },
+            {
+              "do": "dance",
+              "t": 1.15,
+              "dur": 3.067,
+              "style": "treme"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "RAWR! TREME TODO, TREMIDINHO!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "E você? Balança o ossinho?",
+      "duration": 3.0,
+      "description": "E você? Balança o ossinho?",
+      "background": "mon_pijama",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 3.0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 1.603
+            },
+            {
+              "do": "dance",
+              "t": 1.753,
+              "dur": 1.197,
+              "style": "pendulo"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E VOCÊ?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_cima",
+        "dur": 0.4
+      },
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s10_final",
+      "title": "Dá um joinha!",
+      "duration": 2.1333,
+      "description": "Dá um joinha!",
+      "background": "mon_pijama",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.133,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.983
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.1333,
+      "description": "Chama o papai e a mamãe",
+      "background": "mon_vila",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.133,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1170.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 1.883
+            }
+          ]
+        },
+        "mimi": {
+          "start": {
+            "x": 1440.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.3,
+              "dur": 1.783
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s12_final",
+      "title": "Pra se inscrever no canal! Rawr!",
+      "duration": 4.0334,
+      "description": "Pra se inscrever no canal! Rawr!",
+      "background": "mon_pijama",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.033,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.633
+            },
+            {
+              "do": "rawr",
+              "t": 2.933,
+              "dur": 1.05
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 2.033,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.333,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s13_final",
+      "title": "hora de dormir… ainda não!",
+      "duration": 3.6666,
+      "description": "",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.667,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 1000,
+            "turn": 0.15,
+            "expr": "scared",
+            "z": 2,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "look_around",
+              "t": 0.1,
+              "dur": 1.6
+            },
+            {
+              "do": "laugh",
+              "t": 1.8,
+              "dur": 1.817
+            }
+          ]
+        }
+      },
+      "props": {
+        "sofa": {
+          "start": {
+            "x": 1300.0,
+            "y": 1000,
+            "z": 4,
+            "depth": 0.42
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {},
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "QUEM ESTÁ AÍ?",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s14_final",
+      "title": "Fofolucos! Tchau! Rawr!",
+      "duration": 2.2,
+      "description": "Fofolucos! Tchau! Rawr!",
+      "background": "mon_pijama",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1115.0,
+            "y": 960,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.1,
+              "dur": 2.05
+            }
+          ]
+        },
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.88,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.326,
+              "dur": 1.824
+            }
+          ]
+        },
+        "mimi": {
+          "start": {
+            "x": 1485.0,
+            "y": 960,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72,
+            "ossinhos": 1.0,
+            "brilho_osso": 0.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.2,
+              "dur": 1.95
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "FOFOLUCOS! TCHAU!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "zoom",
+        "dur": 0.4
+      },
+      "sing": []
+    },
+    {
+      "id": "s15_final",
+      "title": "o rawr final no escuro",
+      "duration": 2.2667,
+      "description": "",
+      "background": "mon_pijama_escuro",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.267,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "ossinhos": 1.0,
+            "brilho_osso": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.126,
+              "dur": 2.091
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.13,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    }
+  ]
+}

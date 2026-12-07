@@ -1,0 +1,7182 @@
+{
+ "schema": "roteiro-1.0",
+ "escala_personagens": 1.45,
+ "nota": "Roteiro do canal Fofolucos — 14 'Dança do Esqueletinho!' (take inteiro, 3:23, F5, nota 4,8; série Dança do/da): festa do pijama na Vila (cenários novos `mon_pijama` e `mon_pijama_escuro`), o Gogo de PIJAMA DE OSSINHOS (canais novos `ossinhos`/`brilho_osso`) que brilha no escuro; refrão = a dança (estilo novo `esqueleto`: balança o ossinho e treme todo); ponte de comandos; a virada: o Zuzu atrás do sofá e a Mimi acende a luz. Gerado por scripts/roteiros/fo14_danca_do_esqueletinho.py.",
+ "partes": {
+  "intro#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "titulo": "apagou a luz",
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "APAGOU A LUZ!",
+      "color": "azul"
+     },
+     {
+      "t": 3.1,
+      "text": "RAWR!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1050,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.84,
+        "do": "shock_reaction",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "mimi": {
+      "x": 1700,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.11,
+        "pose": {
+         "balanco": 5.2
+        },
+        "ease": "linear",
+        "in": 5.08
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.11,
+        "pose": {
+         "balanco": 5.2
+        },
+        "ease": "linear",
+        "in": 5.08
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "OLHA O ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.01,
+        "pose": {
+         "balanco": 3.1
+        },
+        "ease": "linear",
+        "in": 2.98
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.01,
+        "pose": {
+         "balanco": 3.1
+        },
+        "ease": "linear",
+        "in": 2.98
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_xadrez_azul",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 210,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "gogo": {
+      "x": 710,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.38,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "bilu": {
+      "x": 1210,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.46,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "mimi": {
+      "x": 1710,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.54,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    },
+    "objetos": {
+     "bal0_700": {
+      "id": "balao",
+      "x": 700,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "balanco": 2.2
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "bal1_1240": {
+      "id": "balao",
+      "x": 1240,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 2.14
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "balanco": 2.2
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 3.17,
+    "cenario": "mon_palco",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.127,
+        "pose": {
+         "tecla": 6.3
+        },
+        "ease": "linear",
+        "in": 3.097
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "a banda da festa do pijama"
+   },
+   {
+    "seg": 3.33,
+    "cenario": "mon_noite",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "titulo": "a turma vai pra festa do pijama",
+    "cantam": [
+     "gogo"
+    ],
+    "atores": {
+     "teco": {
+      "x": 700,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "walk",
+        "to_x": 1200.0,
+        "dur": 3.23
+       }
+      ],
+      "expr": "joy"
+     },
+     "nhoque": {
+      "x": 1300,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "walk",
+        "to_x": 1850.0,
+        "dur": 3.03
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "lua": {
+      "id": "lua",
+      "x": 600,
+      "y": 300,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       },
+       {
+        "t": 2.0,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "out"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "verso#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_vila",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "FESTA DO PIJAMA NA VILA!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 600,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "walk",
+        "to_x": 1050.0,
+        "dur": 2.5
+       }
+      ],
+      "expr": "joy"
+     },
+     "nhoque": {
+      "x": 1800,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_banheiro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "bo0": {
+         "id": "bolha",
+         "x": 420,
+         "y": 1000,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "tam": 1.0,
+            "y": 1000.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "y": 260.0
+           },
+           "ease": "linear",
+           "in": 4.28
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "balanco": 4.4
+           },
+           "ease": "linear",
+           "in": 4.28
+          }
+         ]
+        },
+        "bo1": {
+         "id": "bolha",
+         "x": 2180,
+         "y": 1000,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "tam": 1.0,
+            "y": 1000.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "y": 260.0
+           },
+           "ease": "linear",
+           "in": 4.28
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "balanco": 4.4
+           },
+           "ease": "linear",
+           "in": 4.28
+          }
+         ]
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "escovar_dentes",
+           "dur": "resto"
+          }
+         ],
+         "segura": "escova"
+        }
+       }
+      },
+      {
+       "cenario": "mon_quarto",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": -0.2,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "pentear",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "balanco": 4.4
+           },
+           "ease": "linear",
+           "in": 4.28
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 4.31,
+           "pose": {
+            "balanco": 4.4
+           },
+           "ease": "linear",
+           "in": 4.28
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "TODO MUNDO SE ARRUMOU!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "flash": true,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "O GOGO VESTIU UM PIJAMA…",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "cama": {
+      "id": "cama",
+      "x": 1750,
+      "y": 935,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       }
+      ]
+     },
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 1150,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "take",
+        "dur": "resto"
+       },
+       {
+        "t": 1.3,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 0.0,
+       "brilho_osso": 0.0
+      },
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "ossinhos": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.17,
+        "pose": {
+         "ossinhos": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "flash": true,
+    "tremor": [
+     1.91
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DE OSSINHOS…",
+      "color": "roxo"
+     },
+     {
+      "t": 1.91,
+      "text": "E A LUZ APAGOU!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1100,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 1.74,
+        "do": "shock_reaction",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1450,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "NO ESCURO, SÓ OS OSSINHOS…",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1550,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_sombras",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "BRILHAVAM DE MONTÃO!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "lt": {
+      "id": "lanterna",
+      "x": 2050,
+      "y": 945,
+      "z": 4,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 1.0,
+         "dir": 0.5
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "dir": 0.56
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 1150,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "BALANÇARAM, BALANÇARAM…",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pendulo"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     },
+     "nhoque": {
+      "x": 2300,
+      "turn": -0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1850.0,
+        "dur": 3.8
+       }
+      ],
+      "expr": "surprised"
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "VEM DANÇAR NO SALÃO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 650,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     },
+     "bilu": {
+      "x": 1550,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "bilu"
+       ],
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.87,
+           "pose": {
+            "balanco": 3.9
+           },
+           "ease": "linear",
+           "in": 3.84
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.87,
+           "pose": {
+            "balanco": 3.9
+           },
+           "ease": "linear",
+           "in": 3.84
+          }
+         ]
+        }
+       },
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "pendulo"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "treme"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.87,
+           "pose": {
+            "balanco": 3.9
+           },
+           "ease": "linear",
+           "in": 3.84
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.87,
+           "pose": {
+            "balanco": 3.9
+           },
+           "ease": "linear",
+           "in": 3.84
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_xadrez_roxo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "teco": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "nhoque": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_700": {
+      "id": "balao",
+      "x": 700,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     },
+     "bal1_1240": {
+      "id": "balao",
+      "x": 1240,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.05,
+     0.45
+    ],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 0.95,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 2000,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "lua": {
+      "id": "lua",
+      "x": 600,
+      "y": 300,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       },
+       {
+        "t": 2.08,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "out"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_sombras",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "lt": {
+      "id": "lanterna",
+      "x": 2050,
+      "y": 945,
+      "z": 4,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 1.0,
+         "dir": 0.5
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "dir": 0.56
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pendulo"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "nhoque": {
+      "x": 700,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     },
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     },
+     "mimi": {
+      "x": 1900,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "lua": {
+      "id": "lua",
+      "x": 600,
+      "y": 300,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       },
+       {
+        "t": 1.82,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "out"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.01,
+     0.41
+    ],
+    "callout": [
+     {
+      "t": 0.01,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.01,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 0.91,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.87,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.84
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.87,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.84
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "gogo": {
+      "x": 2000,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "balanco": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_banheiro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "bo0": {
+         "id": "bolha",
+         "x": 420,
+         "y": 1000,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "tam": 1.0,
+            "y": 1000.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "y": 260.0
+           },
+           "ease": "linear",
+           "in": 3.34
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bo1": {
+         "id": "bolha",
+         "x": 2180,
+         "y": 1000,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "tam": 1.0,
+            "y": 1000.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "y": 260.0
+           },
+           "ease": "linear",
+           "in": 3.34
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "pendulo"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 0.0
+         }
+        }
+       }
+      },
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "treme"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "nhoque": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_700": {
+      "id": "balao",
+      "x": 700,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_1240": {
+      "id": "balao",
+      "x": 1240,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.07,
+     0.47
+    ],
+    "callout": [
+     {
+      "t": 0.07,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.07,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 0.97,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "pp0": {
+      "id": "pipoca",
+      "x": 1100,
+      "y": 555,
+      "z": 5,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "tam": 1.0,
+         "gira": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "gira": 1.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "pp1": {
+      "id": "pipoca",
+      "x": 1500,
+      "y": 555,
+      "z": 5,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "tam": 1.0,
+         "gira": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 1.3,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "gira": 1.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 1700,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_festa",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pendulo"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_parque",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "nhoque": {
+      "x": 700,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "teco": {
+      "x": 1900,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 2240.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.07,
+     0.47
+    ],
+    "callout": [
+     {
+      "t": 0.07,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.07,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 0.97,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#3": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     },
+     "nhoque": {
+      "x": 1700,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_jantar",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "bilu"
+       ],
+       "objetos": {
+        "mesa": {
+         "id": "mesa",
+         "x": 1650,
+         "y": 935,
+         "z": 1,
+         "depth": 0.7,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "tom": 2.0
+           },
+           "ease": "step"
+          }
+         ]
+        },
+        "bolo": {
+         "id": "bolo_aniversario",
+         "x": 1650,
+         "y": 695.4,
+         "z": 2,
+         "depth": 0.4,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "vela": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        },
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.94,
+           "pose": {
+            "balanco": 3.0
+           },
+           "ease": "linear",
+           "in": 2.91
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.94,
+           "pose": {
+            "balanco": 3.0
+           },
+           "ease": "linear",
+           "in": 2.91
+          }
+         ]
+        }
+       },
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "pendulo"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 0.0
+         }
+        }
+       }
+      },
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "treme"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.94,
+           "pose": {
+            "balanco": 3.0
+           },
+           "ease": "linear",
+           "in": 2.91
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.94,
+           "pose": {
+            "balanco": 3.0
+           },
+           "ease": "linear",
+           "in": 2.91
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_laranja",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 380,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "bilu": {
+      "x": 960,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 1540,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_700": {
+      "id": "balao",
+      "x": 700,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.77,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 3.74
+       },
+       {
+        "t": 3.77,
+        "pose": {
+         "balanco": 3.8
+        },
+        "ease": "linear",
+        "in": 3.74
+       }
+      ]
+     },
+     "bal1_1240": {
+      "id": "balao",
+      "x": 1240,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.77,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 3.74
+       },
+       {
+        "t": 3.77,
+        "pose": {
+         "balanco": 3.8
+        },
+        "ease": "linear",
+        "in": 3.74
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.07,
+     0.47
+    ],
+    "callout": [
+     {
+      "t": 0.07,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.07,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 0.97,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.24,
+        "pose": {
+         "balanco": 4.3
+        },
+        "ease": "linear",
+        "in": 4.21
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.24,
+        "pose": {
+         "balanco": 4.3
+        },
+        "ease": "linear",
+        "in": 4.21
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_escola",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "nhoque"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "nhoque": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "mimi": {
+      "x": 1800,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_campinho",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "nhoque"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA, BALANÇA O OSSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "nhoque": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pendulo"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.24,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 4.21
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.24,
+        "pose": {
+         "x": 840.0
+        },
+        "ease": "linear",
+        "in": 4.21
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_vila",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO ESQUELETINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 700,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "gogo": {
+      "x": 1900,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.51,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 2.48
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.51,
+        "pose": {
+         "x": 2240.0
+        },
+        "ease": "linear",
+        "in": 2.48
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.1,
+     0.5
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "RAWR! TREME TODO, TREMIDINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 1.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "treme"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.21,
+        "pose": {
+         "balanco": 4.3
+        },
+        "ease": "linear",
+        "in": 4.18
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.21,
+        "pose": {
+         "balanco": 4.3
+        },
+        "ease": "linear",
+        "in": 4.18
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1050,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1750,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "balanco": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_brilho_azul",
+       "camera": {
+        "x": 960,
+        "y": 560,
+        "zoom": 1.0,
+        "zoom_fim": 1.06
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 960,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "rawr",
+           "dur": "resto"
+          }
+         ],
+         "y": 1010,
+         "depth": 1.3
+        }
+       },
+       "objetos": {
+        "bal0_1660": {
+         "id": "balao",
+         "x": 1660,
+         "y": 1150,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "y": 1150.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "y": 380.0
+           },
+           "ease": "linear",
+           "in": 2.18
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "balanco": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        },
+        "bal1_700": {
+         "id": "balao",
+         "x": 700,
+         "y": 1150,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "y": 1150.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "y": 380.0
+           },
+           "ease": "linear",
+           "in": 2.18
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "balanco": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.25,
+           "do": "rawr",
+           "dur": "resto"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "balanco": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "balanco": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "seg": 4.6,
+    "cenario": "mon_palco",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.56,
+        "pose": {
+         "tecla": 9.2
+        },
+        "ease": "linear",
+        "in": 4.53
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "a banda da festa do pijama"
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_cozinha",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "a pipoca da festa",
+    "cantam": [
+     "gogo"
+    ],
+    "objetos": {
+     "pp0": {
+      "id": "pipoca",
+      "x": 1350,
+      "y": 555,
+      "z": 5,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "tam": 1.0,
+         "gira": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 3.87,
+        "pose": {
+         "gira": 1.0
+        },
+        "ease": "linear",
+        "in": 3.84
+       }
+      ]
+     },
+     "pp1": {
+      "id": "pipoca",
+      "x": 1650,
+      "y": 555,
+      "z": 5,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "tam": 1.0,
+         "gira": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 1.3,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 3.87,
+        "pose": {
+         "gira": 1.0
+        },
+        "ease": "linear",
+        "in": 3.84
+       }
+      ]
+     }
+    },
+    "atores": {
+     "nhoque": {
+      "x": 900,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "eat",
+        "dur": "resto"
+       },
+       {
+        "t": 2.36,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "segura": "biscoito",
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    }
+   }
+  ],
+  "ponte#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BALANÇA O BRACINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pendulo"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_pijama",
+       "camera": {
+        "x": 1300,
+        "y": 640,
+        "zoom": 1.3,
+        "zoom_fim": 1.38
+       },
+       "cantam": [
+        "mimi"
+       ],
+       "atores": {
+        "mimi": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "joelho"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 0.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_festa",
+       "camera": {
+        "x": 1300,
+        "y": 640,
+        "zoom": 1.3,
+        "zoom_fim": 1.38
+       },
+       "atores": {
+        "nhoque": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "dance",
+           "dur": "resto",
+           "style": "joelho"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 0.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 1.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bal1_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "CHACOALHA O JOELHINHO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "tremor": [
+     2.08
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DESMONTA, DESMONTA…",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "derreter",
+        "dur": "resto",
+        "parte": "tudo"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "E MONTA DE NOVO, CERTINHO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 1100,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 1.0,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "estatua",
+        "dur": "resto"
+       },
+       {
+        "t": 1.2,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "verso#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "MAS O ZUZU, MEDROSINHO…",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.67,
+        "do": "pensar",
+        "dur": "resto"
+       }
+      ],
+      "expr": "scared"
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.97,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.94
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "SE ESCONDEU ATRÁS DO SOFÁ!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "sofa": {
+      "id": "sofa",
+      "x": 1300,
+      "y": 935,
+      "z": 4,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       }
+      ]
+     },
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 500,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1250.0,
+        "dur": 3.37
+       }
+      ],
+      "y": 935,
+      "depth": 0.9,
+      "z": 2,
+      "expr": "scared"
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "esqueleto"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "bal0_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bal1_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 3.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_pijama_escuro",
+       "camera": {
+        "x": 1300,
+        "y": 560,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "sofa": {
+         "id": "sofa",
+         "x": 1300,
+         "y": 935,
+         "z": 4,
+         "depth": 0.62,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {},
+           "ease": "step"
+          }
+         ]
+        },
+        "bal0_330": {
+         "id": "balao",
+         "x": 330,
+         "y": 470,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 2.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        },
+        "bal1_2270": {
+         "id": "balao",
+         "x": 2270,
+         "y": 510,
+         "z": 0,
+         "depth": 0.28,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cor": 3.0,
+            "enche": 1.0,
+            "balanco": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.37,
+           "pose": {
+            "balanco": 3.4
+           },
+           "ease": "linear",
+           "in": 3.34
+          }
+         ]
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "shock_reaction",
+           "dur": "resto"
+          }
+         ],
+         "y": 935,
+         "depth": 0.9,
+         "z": 2,
+         "expr": "scared"
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "TEM UM ESQUELETO DANÇANDO!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "QUEM VAI ME SALVAR?",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 1.6,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "expr": "scared"
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "A MIMI ACENDEU A LUZ!",
+      "color": "amarelo"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "point",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1800,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "expr": "surprised"
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "QUE SURPRESA!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 1.74,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "balanco": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "ERA O GOGO DE PIJAMA!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1150,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "cheguei",
+        "dur": "resto"
+       },
+       {
+        "t": 1.54,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 1600,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 1.54,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_festa",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E O ZUZU CAIU NA DANÇA!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 900,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "slip",
+        "dur": "resto"
+       },
+       {
+        "t": 1.4,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "expr": "joy",
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "gogo": {
+      "x": 1850,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "balanco": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "final#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_pijama",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E VOCÊ? BALANÇA O OSSINHO?",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      },
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.94,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.91
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.94,
+        "pose": {
+         "balanco": 3.0
+        },
+        "ease": "linear",
+        "in": 2.91
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_brilho_azul",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DÁ UM JOINHA!",
+      "color": "azul"
+     }
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "nhoque"
+    ],
+    "objetos": {
+     "joinha": {
+      "x": 1380,
+      "y": 900,
+      "z": 3,
+      "depth": 1.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       }
+      ]
+     },
+     "bal0_1660": {
+      "id": "balao",
+      "x": 1660,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.07,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 2.04
+       },
+       {
+        "t": 2.07,
+        "pose": {
+         "balanco": 2.1
+        },
+        "ease": "linear",
+        "in": 2.04
+       }
+      ]
+     }
+    },
+    "atores": {
+     "nhoque": {
+      "x": 640,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_vila",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 1300,
+         "turn": 0.2,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "point",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.07,
+           "pose": {
+            "x": 1140.0
+           },
+           "ease": "linear",
+           "in": 2.04
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.07,
+           "pose": {
+            "x": 2240.0
+           },
+           "ease": "linear",
+           "in": 2.04
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "atores": {
+        "mimi": {
+         "x": 1300,
+         "turn": -0.2,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ],
+         "pose": {
+          "ossinhos": 1.0,
+          "brilho_osso": 1.0
+         }
+        }
+       },
+       "objetos": {
+        "lua": {
+         "id": "lua",
+         "x": 600,
+         "y": 300,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {},
+           "ease": "step"
+          },
+          {
+           "t": 1.28,
+           "pose": {
+            "lid": 1.0
+           },
+           "ease": "out"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CHAMA O PAPAI E A MAMÃE!",
+      "color": "verde"
+     }
+    ],
+    "cantam": [
+     "gogo"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_vermelho",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "INSCREVA-SE!",
+      "color": "vermelho"
+     }
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "cantam": [
+     "gogo"
+    ],
+    "objetos": {
+     "botao": {
+      "id": "botao_inscrever",
+      "x": 1260,
+      "y": 760,
+      "z": 3,
+      "depth": 1.2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0,
+         "aperta": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "aperta": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "aperta": 0.0
+        },
+        "ease": "in",
+        "in": 0.27
+       }
+      ]
+     },
+     "bal0_1240": {
+      "id": "balao",
+      "x": 1240,
+      "y": 1150,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 3.0,
+         "enche": 1.0,
+         "y": 1150.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.97,
+        "pose": {
+         "y": 380.0
+        },
+        "ease": "linear",
+        "in": 3.94
+       },
+       {
+        "t": 3.97,
+        "pose": {
+         "balanco": 4.0
+        },
+        "ease": "linear",
+        "in": 3.94
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 2.63,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quarto",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "hora de dormir… ainda não!",
+    "objetos": {
+     "cama": {
+      "id": "cama",
+      "x": 1700,
+      "y": 935,
+      "z": 1,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       }
+      ]
+     },
+     "bal0_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 4.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "balanco": 3.7
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     },
+     "bal1_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 0.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "balanco": 3.7
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "espreguicar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.83,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    }
+   }
+  ],
+  "final#2": [
+   {
+    "linhas": 1,
+    "seg": 2.2,
+    "cenario": "mon_abertura",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! TCHAU!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 400,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "mimi": {
+      "x": 1000,
+      "turn": 0.15,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "nhoque": {
+      "x": 1600,
+      "turn": -0.15,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "zuzu": {
+      "x": 2200,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.30000000000000004,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "bilu": {
+      "x": 700,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 975,
+      "depth": 0.74,
+      "z": 3,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     },
+     "gogo": {
+      "x": 1900,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.5,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 975,
+      "depth": 0.74,
+      "z": 3,
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 0.0
+      }
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 2.27,
+    "cenario": "mon_pijama_escuro",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "RAWR!",
+      "color": "vermelho"
+     }
+    ],
+    "titulo": "o rawr final no escuro",
+    "cantam": [
+     "gogo"
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "rawr",
+        "dur": "resto"
+       },
+       {
+        "t": 1.4,
+        "do": "dance",
+        "dur": "resto",
+        "style": "esqueleto"
+       }
+      ],
+      "pose": {
+       "ossinhos": 1.0,
+       "brilho_osso": 1.0
+      }
+     }
+    },
+    "objetos": {
+     "bal0_2270": {
+      "id": "balao",
+      "x": 2270,
+      "y": 470,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 1.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "balanco": 2.3
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     },
+     "bal1_330": {
+      "id": "balao",
+      "x": 330,
+      "y": 510,
+      "z": 0,
+      "depth": 0.28,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cor": 2.0,
+         "enche": 1.0,
+         "balanco": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.21,
+        "pose": {
+         "balanco": 2.3
+        },
+        "ease": "linear",
+        "in": 2.18
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

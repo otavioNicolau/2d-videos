@@ -5,12 +5,12 @@
  "palavras_tema": [
   "esqueletinho",
   "ossinho",
-  "plec",
+  "balança",
   "treme",
   "pijama"
  ],
  "tipo": "danca",
- "tema": "série 'DANÇA DO/DA ___': FESTA DO PIJAMA na Vila Monstrinha — o GOGO veste um PIJAMA DE OSSINHOS que brilha no escuro; a luz apaga e só aparecem os ossinhos dançando: plec, plec! Refrão-desafio (os passos): 'dança do esqueletinho! plec, plec, balança o ossinho! rawr! treme todo, tremidinho!' (a criança balança os braços soltinhos e treme o corpo todo). Ponte = comandos (balança o bracinho, chacoalha o joelhinho, bate o queixo tec-tec, treme o pezinho; mexe a cabecinha, sacode o bumbunzinho, desmonta… e PLEC, monta de novo). Virada (medo bobo): o ZUZU, medrosinho, se esconde atrás do sofá achando que é um esqueleto de verdade; a MIMI acende a luz — era o Gogo de pijama! — e o Zuzu cai na dança",
+ "tema": "série 'DANÇA DO/DA ___': FESTA DO PIJAMA na Vila Monstrinha — o GOGO veste um PIJAMA DE OSSINHOS que brilha no escuro; a luz apaga e só aparecem os ossinhos dançando! Refrão-desafio (os passos): 'dança do esqueletinho! balança, balança o ossinho! rawr! treme todo, tremidinho!' (a criança balança os braços soltinhos e treme o corpo todo). Ponte = comandos (balança o bracinho, chacoalha o joelhinho, bate o queixo, treme o pezinho; mexe a cabecinha, sacode o bumbunzinho, desmonta… e monta de novo). Virada (medo bobo): o ZUZU, medrosinho, se esconde atrás do sofá achando que é um esqueleto de verdade; a MIMI acende a luz — era o Gogo de pijama! — e o Zuzu cai na dança",
  "dia_a_dia": [
   "festa do pijama com os amigos",
   "medo do escuro é bobo: acende a luz e olha",
@@ -29,7 +29,7 @@
  "cenas": [
   {
    "parte": "intro",
-   "ideia": "luz apagada: só os ossinhos brilhando fazem plec, plec; RAWR da turma"
+   "ideia": "luz apagada: só os ossinhos brilhando balançam; RAWR da turma"
   },
   {
    "parte": "verso 1",
@@ -37,11 +37,11 @@
   },
   {
    "parte": "refrão",
-   "ideia": "todo mundo balança os braços soltinhos (plec, plec) e treme o corpo todo no RAWR; muda quem dança a cada refrão"
+   "ideia": "todo mundo balança os braços soltinhos e treme o corpo todo no RAWR; muda quem dança a cada refrão"
   },
   {
    "parte": "ponte",
-   "ideia": "comandos: bracinho, joelhinho, queixo tec-tec, pezinho; cabecinha, bumbunzinho, desmonta… e PLEC, monta de novo"
+   "ideia": "comandos: bracinho, joelhinho, queixo, pezinho; cabecinha, bumbunzinho, desmonta… e monta de novo"
   },
   {
    "parte": "verso 2",
@@ -57,14 +57,87 @@
   170
  ],
  "alternativas": [],
- "status": "letra_revisada",
- "versoes": [],
+ "status": "aprovada",
+ "versoes": [
+  "Dança do Esqueletinho!"
+ ],
  "persona": "fofolucos",
- "revisao": "02/12/2026: nova 14 — série 'Dança do/da', 5 a 8 anos, mesmo formato da 13 (Dança da Gosma)",
+ "revisao": "02/12/2026: nova 14 — série 'Dança do/da', 5 a 8 anos, mesmo formato da 13 (Dança da Gosma) · 02/12/2026 (usuário: o Suno não canta bonito os barulhos): sem onomatopeias (plec, tec) — abertura 'Apagou a luz! Rawr!'",
  "youtube": {
-  "resumo": "DANÇA DO ESQUELETINHO! 👾💀 Na festa do pijama da Vila Monstrinha, o Gogo vestiu um pijama de ossinhos que brilha no escuro… a luz apagou e os ossinhos começaram a dançar: plec, plec! E o Zuzu achou que era um esqueleto de verdade… Dança junto com os Fofolucos!",
-  "resumo_short": "DANÇA DO ESQUELETINHO! 👾💀 Plec, plec, balança o ossinho… e treme todo, tremidinho!",
+  "resumo": "DANÇA DO ESQUELETINHO! 👾💀 Na festa do pijama da Vila Monstrinha, o Gogo vestiu um pijama de ossinhos que brilha no escuro… a luz apagou e os ossinhos começaram a dançar! E o Zuzu achou que era um esqueleto de verdade… Dança junto com os Fofolucos!",
+  "resumo_short": "DANÇA DO ESQUELETINHO! 👾💀 Balança, balança o ossinho… e treme todo, tremidinho!",
   "curiosidade": "A gente tem mais de 200 ossinhos no corpo, e são eles que deixam a gente ficar em pé e dançar!",
-  "miniatura": "DANÇA DO\nESQUELETINHO!"
- }
+  "miniatura": "DANÇA DO\nESQUELETINHO!",
+  "miniatura_cena": {
+   "fundo": "aneis",
+   "centro": [
+    420,
+    420
+   ],
+   "cores": [
+    [
+     40,
+     42,
+     110
+    ],
+    [
+     255,
+     214,
+     90
+    ],
+    [
+     120,
+     90,
+     200
+    ],
+    [
+     170,
+     255,
+     210
+    ]
+   ],
+   "heroi": {
+    "id": "gogo",
+    "pose": {
+     "expr": "joy",
+     "turn": 0.15,
+     "mouth": "D",
+     "hand_n_x": -130,
+     "hand_n_y": -140,
+     "hand_n_bend": 0.5,
+     "paw_n": 3,
+     "hand_f_x": 120,
+     "hand_f_y": -60,
+     "paw_f": 3,
+     "ossinhos": 1.0,
+     "brilho_osso": 1.0
+    }
+   },
+   "par": {
+    "id": "zuzu",
+    "pose": {
+     "expr": "scared",
+     "turn": -0.2,
+     "mouth": "O"
+    },
+    "tam": 480,
+    "x": 1080,
+    "corte": 120
+   },
+   "objetos": [
+    {
+     "id": "lanterna",
+     "pose": {
+      "liga": 1.0,
+      "dir": 0.5
+     },
+     "tam": 300,
+     "x": 820,
+     "base": 700
+    }
+   ],
+   "frente": []
+  }
+ },
+ "escolhida": "Dança do Esqueletinho!"
 }

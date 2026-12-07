@@ -23,7 +23,7 @@ from .plano import Flat, _surf
 
 W_INT, H = 2600, 1080
 CHAO_Y = 760
-CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal")
+CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal", "mon_pijama", "mon_pijama_escuro")
 GRAF_KINDS = ("raios", "xadrez", "brilho")
 CORES = {"roxo": ("#4A158F", "#9B4FF0"), "azul": ("#0A4FC0", "#3AA6FF"), "verde": ("#0B8740", "#46D677"),
          "laranja": ("#E85A08", "#FFA63A"), "rosa": ("#C2166C", "#FF6AB2"), "vermelho": ("#B00D28", "#FF4A5E")}
@@ -667,8 +667,72 @@ def natal(rng):
     return s, W_INT
 
 
+def _pijama(escuro: bool):
+    """FESTA DO PIJAMA na Vila Monstrinha (Fofolucos 14, "Dança do Esqueletinho!"): sala com parede AMARELO-CLARO de
+    estrelinhas, VARAL DE LUZINHAS no alto, janela com a lua à esquerda, CABANINHA de lençol listrado à direita,
+    colchonetes e almofadas no chão, abajur. `escuro` = a luz apagou: tudo azul-noite, só a lua, as luzinhas e o abajur
+    desligado — os ossinhos do pijama brilham (canal `brilho_osso`). Amarelo-claro/azul-noite não são cor de monstrinho."""
+    s, c = _surf(W_INT, H, ESC_CENA)
+    p = P(c)
+    parede, pinta = ("#1F2150", "#2A2D66") if escuro else ("#FFF3C4", "#FCE7A0")
+    p.rect(0, 0, W_INT, CHAO_Y, parede)
+    for x in range(60, W_INT, 170):                                               # estrelinhas do papel de parede
+        for y in range(190, CHAO_Y - 120, 170):
+            p.estrela(x + (85 if (y // 170) % 2 else 0), y, 16, pinta)
+    p.rect(0, CHAO_Y - 70, W_INT, CHAO_Y, "#262862" if escuro else "#F2C66B")    # rodapé
+    p.rect(160, 200, 620, 600, "#3A3C7A" if escuro else "#FFFFFF", r=26)         # janela com lua
+    p.rect(182, 222, 598, 578, "#141338" if escuro else "#2B2A7A", r=18)
+    p.circ(470, 320, 66, "#FFE88A")
+    p.circ(498, 302, 58, "#141338" if escuro else "#2B2A7A")
+    for x, y in ((240, 280), (300, 470), (520, 500), (260, 380), (420, 250)):
+        p.estrela(x, y, 11, "#FFF6C9")
+    if escuro:                                                                    # luar entrando pela janela
+        p.poly([(182, 578), (598, 578), (900, CHAO_Y + 60), (40, CHAO_Y + 60)], "#3B3F86", alpha=0.35)
+    luzes = ("#FF4A5E", "#FFD23F", "#46D677", "#3AA6FF", "#FF6AB2")
+    for k in range(0, W_INT + 1, 120):                                            # varal de luzinhas
+        y = 110 + 40 * math.sin(k / 200.0)
+        p.circ(k, y + 14, 26 if escuro else 18, luzes[(k // 120) % 5], alpha=0.45 if escuro else 0.25)
+        p.oval(k, y + 14, 11, 15, luzes[(k // 120) % 5])
+    for i in range(0, W_INT, 30):
+        p.circ(i, 110 + 40 * math.sin(i / 200.0), 3, "#4A3A2A" if not escuro else "#0E0D26")
+    tenda = ("#6A4E8C", "#5A3F7A") if escuro else ("#FFB3D9", "#FF8CC6")         # cabaninha de lençol listrado
+    p.poly([(1850, CHAO_Y + 10), (2150, 330), (2450, CHAO_Y + 10)], tenda[0], smooth=False)
+    for j in range(5):
+        x0 = 1850 + j * 120
+        p.poly([(x0, CHAO_Y + 10), (2150, 330), (x0 + 60, CHAO_Y + 10)], tenda[1], smooth=False)
+    p.poly([(2060, CHAO_Y + 10), (2150, 560), (2240, CHAO_Y + 10)], "#141338" if escuro else "#7A2E5A", smooth=False)
+    p.rect(760, 520, 800, CHAO_Y - 20, "#B98A4A" if not escuro else "#3A2E3A")    # abajur
+    p.poly([(690, 540), (870, 540), (830, 430), (730, 430)], "#4A4470" if escuro else "#FFD23F", smooth=False)
+    if not escuro:
+        p.circ(780, 560, 120, "#FFF6C9", alpha=0.35)
+    p.rect(700, CHAO_Y - 30, 860, CHAO_Y - 10, "#8A5A2B", r=6)
+    piso = ("#2C2A55", "#24224A") if escuro else ("#E9B97A", "#D9A463")
+    p.rect(0, CHAO_Y, W_INT, H, piso[0])                                          # piso
+    p.rect(0, CHAO_Y, W_INT, CHAO_Y + 18, piso[1])
+    for x0, cor in ((120, "#7FD8C8"), (520, "#FF8A3D")):                          # colchonetes e almofadas
+        p.rect(x0, CHAO_Y + 30, x0 + 330, CHAO_Y + 90, dark_(cor) if escuro else cor, r=24)
+    for x0, cor in ((1650, "#FFD23F"), (1760, "#46D677")):
+        p.oval(x0, CHAO_Y + 40, 70, 40, dark_(cor) if escuro else cor)
+    p.oval(1300, 975, 520, 76, "#3A3C7A" if escuro else "#FFFFFF")                # tapete redondo
+    p.oval(1300, 975, 400, 54, "#2E3070" if escuro else "#FFE4A8")
+    return s, W_INT
+
+
+def dark_(cor):
+    r, g, b = (int(cor[i:i + 2], 16) for i in (1, 3, 5))
+    return "#%02X%02X%02X" % (int(r * 0.45), int(g * 0.45), int(b * 0.55))
+
+
+def pijama(rng):
+    return _pijama(False)
+
+
+def pijama_escuro(rng):
+    return _pijama(True)
+
+
 SCENES = {"mon_parque": parque, "mon_vila": vila, "mon_quarto": quarto, "mon_palco": palco, "mon_noite": noite,
-          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal}
+          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal, "mon_pijama": pijama, "mon_pijama_escuro": pijama_escuro}
 
 
 # ───────────────────────── fundos gráficos ─────────────────────────

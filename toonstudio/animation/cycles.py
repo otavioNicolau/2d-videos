@@ -291,6 +291,50 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
                "foot_f_bend": 0.6, "head_tilt": 0.0, "head_dy": -8}),
         (3.5, {"body_y": 10, "squash": 0.95, "foot_n_y": 0, "foot_f_y": 0, "foot_n_bend": 0.2, "foot_f_bend": 0.2, "head_dy": 3}),
     ]),
+    # Fofolucos 14 "Dança do Esqueletinho!": "BALANÇA, BALANÇA O OSSINHO" (2 tempos: braços SOLTINHOS pendurados
+    # balançando de um lado pro outro, joelho mole, cabeça tomba junto) e "TREME TODO, TREMIDINHO" (2 tempos: o corpo
+    # inteiro treme rapidinho, braços sacudindo, pé batendo) — o passo do refrão
+    "esqueleto": (4, [
+        (0.0, {"rot": -0.12, "body_x": -14, "body_y": 6, "squash": 0.98, "head_tilt": 0.14, "hand_n_x": -40, "hand_n_y": 95,
+               "hand_n_bend": 0.9, "paw_n": 0, "hand_f_x": 120, "hand_f_y": 55, "hand_f_bend": -0.9, "paw_f": 0,
+               "foot_n_bend": 0.35, "foot_f_bend": 0.15}),
+        (0.5, {"rot": 0.0, "body_x": 0, "body_y": 14, "head_tilt": 0.0, "hand_n_x": -70, "hand_n_y": 100, "hand_f_x": 70,
+               "hand_f_y": 100, "foot_n_bend": 0.4, "foot_f_bend": 0.4}),
+        (1.0, {"rot": 0.12, "body_x": 14, "body_y": 6, "head_tilt": -0.14, "hand_n_x": -120, "hand_n_y": 55, "hand_n_bend": 0.9,
+               "hand_f_x": 40, "hand_f_y": 95, "hand_f_bend": -0.9, "foot_n_bend": 0.15, "foot_f_bend": 0.35}),
+        (1.5, {"rot": 0.0, "body_x": 0, "body_y": 14, "head_tilt": 0.0, "hand_n_x": -70, "hand_n_y": 100, "hand_f_x": 70,
+               "hand_f_y": 100, "foot_n_bend": 0.4, "foot_f_bend": 0.4}),
+        (2.0, {"rot": -0.05, "body_x": -10, "body_y": 4, "squash": 0.97, "head_tilt": 0.08, "hand_n_x": -125, "hand_n_y": -20,
+               "hand_n_bend": 0.5, "paw_n": 3, "hand_f_x": 125, "hand_f_y": -10, "hand_f_bend": -0.5, "paw_f": 3,
+               "foot_n_y": -14, "foot_n_bend": 0.3, "foot_f_bend": 0.3}),
+        (2.25, {"rot": 0.05, "body_x": 10, "body_y": 10, "squash": 1.02, "head_tilt": -0.08, "hand_n_x": -110, "hand_n_y": 0,
+                "hand_f_x": 140, "hand_f_y": -25, "foot_n_y": 0, "foot_f_y": -14}),
+        (2.5, {"rot": -0.05, "body_x": -10, "body_y": 4, "squash": 0.97, "head_tilt": 0.08, "hand_n_x": -140, "hand_n_y": -25,
+               "hand_f_x": 110, "hand_f_y": 0, "foot_n_y": -14, "foot_f_y": 0}),
+        (2.75, {"rot": 0.05, "body_x": 10, "body_y": 10, "squash": 1.02, "head_tilt": -0.08, "hand_n_x": -110, "hand_n_y": 0,
+                "hand_f_x": 140, "hand_f_y": -25, "foot_n_y": 0, "foot_f_y": -14}),
+        (3.0, {"rot": -0.05, "body_x": -10, "body_y": 4, "squash": 0.97, "head_tilt": 0.08, "hand_n_x": -140, "hand_n_y": -25,
+               "hand_f_x": 110, "hand_f_y": 0, "foot_n_y": -14, "foot_f_y": 0}),
+        (3.25, {"rot": 0.05, "body_x": 10, "body_y": 10, "squash": 1.02, "head_tilt": -0.08, "hand_n_x": -110, "hand_n_y": 0,
+                "hand_f_x": 140, "hand_f_y": -25, "foot_n_y": 0, "foot_f_y": -14}),
+        (3.5, {"rot": -0.05, "body_x": -10, "body_y": 4, "squash": 0.97, "head_tilt": 0.08, "hand_n_x": -140, "hand_n_y": -25,
+               "hand_f_x": 110, "hand_f_y": 0, "foot_n_y": -14, "foot_f_y": 0}),
+        (3.75, {"rot": 0.0, "body_x": 0, "body_y": 8, "squash": 1.0, "head_tilt": 0.0, "hand_n_x": -90, "hand_n_y": 60,
+                "hand_f_x": 90, "hand_f_y": 60, "foot_n_y": 0, "foot_f_y": 0}),
+    ]),
+    # Laurinha 39 "Dança do Peixinho!": MÃOZINHAS JUNTAS na frente do peito nadando de um lado pro outro (como o rabinho do
+    # peixe), o corpo acompanha e o joelho dobra de leve — pés no chão (movimento B)
+    "peixinho": (2, [
+        (0.0, {"hand_n_x": -10, "hand_n_y": -55, "hand_n_bend": 0.6, "paw_n": 3, "hand_f_x": 40, "hand_f_y": -50,
+               "hand_f_bend": -0.6, "paw_f": 3, "rot": -0.07, "body_x": -10, "body_y": 6, "head_tilt": 0.08,
+               "foot_n_bend": 0.3, "foot_f_bend": 0.15}),
+        (0.5, {"hand_n_x": 40, "hand_n_y": -70, "hand_f_x": 90, "hand_f_y": -66, "rot": 0.0, "body_x": 0, "body_y": 12,
+               "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+        (1.0, {"hand_n_x": 90, "hand_n_y": -55, "hand_f_x": 140, "hand_f_y": -50, "rot": 0.07, "body_x": 10, "body_y": 6,
+               "head_tilt": -0.08, "foot_n_bend": 0.15, "foot_f_bend": 0.3}),
+        (1.5, {"hand_n_x": 40, "hand_n_y": -70, "hand_f_x": 90, "hand_f_y": -66, "rot": 0.0, "body_x": 0, "body_y": 12,
+               "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+    ]),
     # marcha: joelho alto alternado, braços em oposição
     "marcha": (2, [
         (0.0, {"foot_n_y": -55, "foot_n_x": 25, "foot_n_bend": 0.9, "foot_f_y": 0, "foot_f_bend": 0.05, "body_y": -3,

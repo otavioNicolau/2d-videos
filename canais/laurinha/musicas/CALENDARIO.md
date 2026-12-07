@@ -38,7 +38,7 @@ Já publicadas: 01 Zum Zum, Cheguei!, 02 Bate Palminha, 03 Sorriso Brilhante, 04
 | 15/06/2027 | 36 | Espelho, Espelhinho | Disco infantil | B | Luisinho |  |
 | 22/06/2027 | 37 | Dança do Canguru | Axé | R | Laurinha | série "Dança do/da" — trocada em 29/11/2026 (a Quadrilha da Turminha foi guardada para junho: `_guardadas/quadrilha_da_turminha`) |
 | 29/06/2027 | 38 | Olha a Pamonha! | Xote | A | Laurinha | **São Pedro (29/06/2027)** — festa junina |
-| 06/07/2027 | 39 | Blub, Blub, Peixinho! | Reggae infantil | E | Luisinho |  |
+| 06/07/2027 | 39 | Dança do Peixinho! | Reggae infantil | E | Luisinho |  |
 | 13/07/2027 | 40 | Quente ou Frio? | Samba infantil | D | Laurinha |  |
 | 20/07/2027 | 41 | Abelhinha | Forró pé de serra | A | Luisinho |  |
 | 26/07/2027 | 42 | Meu Papai | Rock infantil | R | Luisinho | **Dia dos Pais (08/08/2027)** |

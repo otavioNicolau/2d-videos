@@ -66,17 +66,27 @@ def build_scenes(edit_tnz: Path, render_dir: Path, columns: list[dict], timeout:
     for p in [edit_tnz, *outs.values()]:
         p.unlink(missing_ok=True)
     import time
-    started = time.time() - 2
-    try:
-        proc = subprocess.run([tool("opentoonz"), to_win(script)], capture_output=True, timeout=timeout)
-    except subprocess.TimeoutExpired:
-        subprocess.run(["/mnt/c/Windows/System32/taskkill.exe", "/IM", "OpenToonz.exe", "/F"], capture_output=True)
-        raise StudioError(f"OpenToonz não terminou em {timeout}s ao montar {edit_tnz.name} (processo encerrado)")
-    out = (proc.stdout + proc.stderr).decode("utf-8", "replace")
-    # o OpenToonz nem sempre repassa o print() do script para a saída: o critério é o arquivo novo em disco
-    missing = [p for p in [edit_tnz, *outs.values()] if not p.exists() or p.stat().st_mtime < started]
-    if missing:
-        raise StudioError(f"OpenToonz não criou {', '.join(p.name for p in missing) or 'as cenas'}:\n{out[-1200:]}")
+    # 02/12: falha passageira da ponte WSL↔Windows ("UtilAcceptVsock: accept4 failed") às vezes impede o OpenToonz de
+    # salvar as cenas (derrubou a Laurinha 39 no plano 40) — tenta de novo até 3 vezes antes de desistir
+    for tentativa in range(1, 4):
+        started = time.time() - 2
+        try:
+            proc = subprocess.run([tool("opentoonz"), to_win(script)], capture_output=True, timeout=timeout)
+        except subprocess.TimeoutExpired:
+            subprocess.run(["/mnt/c/Windows/System32/taskkill.exe", "/IM", "OpenToonz.exe", "/F"], capture_output=True)
+            if tentativa == 3:
+                raise StudioError(f"OpenToonz não terminou em {timeout}s ao montar {edit_tnz.name} (processo encerrado)")
+            print(f"  aviso: OpenToonz travou ao montar {edit_tnz.name} — tentando de novo ({tentativa + 1}/3)", flush=True)
+            continue
+        out = (proc.stdout + proc.stderr).decode("utf-8", "replace")
+        # o OpenToonz nem sempre repassa o print() do script para a saída: o critério é o arquivo novo em disco
+        missing = [p for p in [edit_tnz, *outs.values()] if not p.exists() or p.stat().st_mtime < started]
+        if not missing:
+            return outs
+        if tentativa == 3:
+            raise StudioError(f"OpenToonz não criou {', '.join(p.name for p in missing) or 'as cenas'}:\n{out[-1200:]}")
+        print(f"  aviso: OpenToonz não criou {len(missing)} cena(s) de {edit_tnz.name} — tentando de novo ({tentativa + 1}/3)", flush=True)
+        time.sleep(3)
     return outs
 
 

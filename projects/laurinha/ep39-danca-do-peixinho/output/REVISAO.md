@@ -1,0 +1,144 @@
+# Revisão — Dança do Peixinho!
+
+- Vídeo: `ep39-danca-do-peixinho.mp4`
+- Prancha: `prancha.png`
+- Aprovação humana (storyboard → render definitivo): **SIM**
+
+## Falas (QA por transcrição cega)
+
+| cena | texto | ouvido | sim. | dur. |
+|---|---|---|---|---|
+
+## Cenas
+
+- **s01_intro** — 60 quadros; aq: 60 desenhos
+- **s02_intro** — 93 quadros; laurinha: 93 desenhos, aq: 93 desenhos, pb: 93 desenhos
+- **s03_intro** — 65 quadros; pb: 65 desenhos, gtf: 65 desenhos
+- **s04_intro** — 96 quadros; laurinha: 96 desenhos, luisinho: 96 desenhos
+- **s05_intro** — 75 quadros; luisinho: 75 desenhos, pb: 75 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s06_verso** — 66 quadros; vovo: 66 desenhos, laurinha: 66 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s07_verso** — 52 quadros; aq: 52 desenhos
+- **s08_verso** — 52 quadros; aq: 52 desenhos, pb: 52 desenhos
+- **s09_verso** — 66 quadros; luisinho: 66 desenhos, aq: 66 desenhos, pb: 66 desenhos
+- **s10_verso** — 53 quadros; vovozinho: 39 desenhos, pb: 53 desenhos, gtf: 53 desenhos
+- **s11_verso** — 52 quadros; formiguinha: 52 desenhos, pb: 52 desenhos, gtf: 52 desenhos
+- **s12_verso** — 52 quadros; laurinha: 52 desenhos, pb: 52 desenhos, gtf: 52 desenhos
+- **s13_verso__p0** — 105 quadros; pb: 105 desenhos, gtf: 105 desenhos
+- **s13_verso__p1** — 105 quadros; laurinha: 105 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s13_verso** — 105 quadros; 
+- **s14_refrao** — 53 quadros; laurinha: 53 desenhos, luisinho: 53 desenhos, pb: 53 desenhos, gtf: 53 desenhos
+- **s15_refrao__p0** — 66 quadros; luisinho: 66 desenhos, gtf: 66 desenhos
+- **s15_refrao__p1** — 66 quadros; px: 66 desenhos, bo0: 65 desenhos, bo1: 65 desenhos
+- **s15_refrao** — 66 quadros; 
+- **s16_refrao** — 105 quadros; laurinha: 105 desenhos, gtf: 105 desenhos
+- **s17_refrao** — 39 quadros; laurinha: 39 desenhos, formiguinha: 39 desenhos, luisinho: 39 desenhos
+- **s18_refrao** — 66 quadros; luisinho: 66 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s19_refrao** — 105 quadros; luisinho: 105 desenhos, vovo: 105 desenhos, pb: 105 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s20_intervalo** — 78 quadros; laurinha: 78 desenhos, luisinho: 78 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s21_intervalo__p0** — 126 quadros; laurinha: 126 desenhos
+- **s21_intervalo__p1** — 126 quadros; luisinho: 126 desenhos
+- **s21_intervalo** — 126 quadros; 
+- **s22_intervalo** — 132 quadros; luisinho: 132 desenhos, laurinha: 132 desenhos, bat: 132 desenhos, tec: 132 desenhos, pbb: 132 desenhos
+- **s23_intervalo** — 121 quadros; vovo_cico: 85 desenhos, pb: 121 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s24_ponte** — 66 quadros; laurinha: 66 desenhos, formiga_mae: 66 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s25_ponte** — 144 quadros; luisinho: 144 desenhos, px: 144 desenhos, bo0: 143 desenhos, bo1: 143 desenhos
+- **s26_ponte** — 65 quadros; laurinha: 65 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s27_ponte** — 92 quadros; luisinho: 92 desenhos, gtf: 92 desenhos
+- **s28_verso** — 103 quadros; vovo: 103 desenhos, aq: 103 desenhos, gtv: 103 desenhos
+- **s29_verso** — 40 quadros; gtv3: 40 desenhos
+- **s30_verso** — 65 quadros; luisinho: 65 desenhos, aq: 65 desenhos, gtv4: 9 desenhos
+- **s31_verso__p0** — 52 quadros; gtv5: 50 desenhos, gt_0: 1 desenhos, gt_1: 1 desenhos, gt_2: 1 desenhos
+- **s31_verso__p1** — 52 quadros; luisinho: 52 desenhos, gtf: 52 desenhos
+- **s31_verso** — 52 quadros; 
+- **s32_verso__p0** — 90 quadros; gtv6: 88 desenhos, gt2_0: 4 desenhos, gt2_1: 4 desenhos, gt2_2: 4 desenhos
+- **s32_verso__p1** — 90 quadros; aq: 90 desenhos
+- **s32_verso** — 90 quadros; 
+- **s33_verso** — 118 quadros; laurinha: 64 desenhos, aq: 118 desenhos, gtv7: 20 desenhos
+- **s34_refrao** — 52 quadros; luisinho: 52 desenhos, laurinha: 52 desenhos, pb: 52 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s35_refrao__p0** — 65 quadros; laurinha: 65 desenhos, bo0: 64 desenhos, bo1: 64 desenhos
+- **s35_refrao__p1** — 65 quadros; px: 65 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s35_refrao** — 65 quadros; 
+- **s36_refrao** — 104 quadros; luisinho: 104 desenhos, bo0: 103 desenhos, bo1: 103 desenhos
+- **s37_refrao** — 39 quadros; luisinho: 39 desenhos, joaninha: 39 desenhos, laurinha: 39 desenhos
+- **s38_refrao** — 65 quadros; laurinha: 65 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s39_refrao** — 104 quadros; laurinha: 104 desenhos, joaninha: 104 desenhos, px: 104 desenhos, bo0: 103 desenhos, bo1: 103 desenhos
+- **s40_intervalo** — 105 quadros; vovo: 105 desenhos, gtb: 45 desenhos, pgb0: 4 desenhos, pgb1: 4 desenhos
+- **s41_intervalo** — 105 quadros; luisinho: 105 desenhos, laurinha: 105 desenhos, vovozinho: 105 desenhos, bat: 105 desenhos, tec: 105 desenhos
+- **s42_intervalo** — 104 quadros; laurinha: 104 desenhos, luisinho: 104 desenhos, aq: 104 desenhos, pbv: 104 desenhos
+- **s43_intervalo** — 89 quadros; formiga_mae: 89 desenhos, px: 88 desenhos, px2: 88 desenhos, bo0: 88 desenhos, bo1: 88 desenhos
+- **s44_refrao** — 52 quadros; laurinha: 52 desenhos, luisinho: 52 desenhos, pb: 52 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s45_refrao__p0** — 64 quadros; luisinho: 64 desenhos
+- **s45_refrao__p1** — 64 quadros; px: 64 desenhos, bo0: 62 desenhos, bo1: 62 desenhos
+- **s45_refrao** — 64 quadros; 
+- **s46_refrao** — 104 quadros; laurinha: 104 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s47_refrao** — 39 quadros; laurinha: 39 desenhos, vovo: 39 desenhos, luisinho: 39 desenhos
+- **s48_refrao** — 65 quadros; luisinho: 65 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s49_refrao** — 116 quadros; luisinho: 116 desenhos, mamae: 116 desenhos, pb: 116 desenhos, nv0: 4 desenhos, nv1: 4 desenhos, sem: 47 desenhos
+- **s50_final** — 90 quadros; luisinho: 90 desenhos, gtf: 90 desenhos
+- **s51_final** — 40 quadros; joaninha: 40 desenhos, joinha: 13 desenhos
+  - ⚠ joinha: 1 quadros vazios (ex.: [1])
+- **s52_final** — 64 quadros; luisinho: 64 desenhos, mamae: 64 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s53_final** — 111 quadros; laurinha: 111 desenhos, botao: 41 desenhos
+  - ⚠ botao: 1 quadros vazios (ex.: [1])
+- **s54_final** — 83 quadros; aq: 83 desenhos, gtf: 28 desenhos
+- **s55_final** — 78 quadros; laurinha: 78 desenhos, luisinho: 78 desenhos, pbf: 78 desenhos, nv0: 4 desenhos, nv1: 4 desenhos
+- **s56_final** — 99 quadros; laurinha: 99 desenhos, gtf: 99 desenhos
+
+## Avisos
+
+- storyboard s01_intro: pendente
+- storyboard s02_intro: pendente
+- storyboard s03_intro: pendente
+- storyboard s04_intro: pendente
+- storyboard s05_intro: pendente
+- storyboard s06_verso: pendente
+- storyboard s07_verso: pendente
+- storyboard s08_verso: pendente
+- storyboard s09_verso: pendente
+- storyboard s10_verso: pendente
+- storyboard s11_verso: pendente
+- storyboard s12_verso: pendente
+- storyboard s13_verso: pendente
+- storyboard s14_refrao: pendente
+- storyboard s15_refrao: pendente
+- storyboard s16_refrao: pendente
+- storyboard s17_refrao: pendente
+- storyboard s18_refrao: pendente
+- storyboard s19_refrao: pendente
+- storyboard s20_intervalo: pendente
+- storyboard s21_intervalo: pendente
+- storyboard s22_intervalo: pendente
+- storyboard s23_intervalo: pendente
+- storyboard s24_ponte: pendente
+- storyboard s25_ponte: pendente
+- storyboard s26_ponte: pendente
+- storyboard s27_ponte: pendente
+- storyboard s28_verso: pendente
+- storyboard s29_verso: pendente
+- storyboard s30_verso: pendente
+- storyboard s31_verso: pendente
+- storyboard s32_verso: pendente
+- storyboard s33_verso: pendente
+- storyboard s34_refrao: pendente
+- storyboard s35_refrao: pendente
+- storyboard s36_refrao: pendente
+- storyboard s37_refrao: pendente
+- storyboard s38_refrao: pendente
+- storyboard s39_refrao: pendente
+- storyboard s40_intervalo: pendente
+- storyboard s41_intervalo: pendente
+- storyboard s42_intervalo: pendente
+- storyboard s43_intervalo: pendente
+- storyboard s44_refrao: pendente
+- storyboard s45_refrao: pendente
+- storyboard s46_refrao: pendente
+- storyboard s47_refrao: pendente
+- storyboard s48_refrao: pendente
+- storyboard s49_refrao: pendente
+- storyboard s50_final: pendente
+- storyboard s51_final: pendente
+- storyboard s52_final: pendente
+- storyboard s53_final: pendente
+- storyboard s54_final: pendente
+- storyboard s55_final: pendente
+- storyboard s56_final: pendente

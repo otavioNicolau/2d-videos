@@ -111,7 +111,7 @@ class FlatMuri(Character):
                 "foot_f_x": 16.0, "foot_f_y": 0.0, "foot_f_bend": 0.0, "foot_f_rot": 0.0,
                 "mouth": "X", "smile": 0.8, "brow_y": 0.2, "blush": 1.0, "stars": 0.0, "speed": 0.0,
                 "holding": "", "holding_f": "", "wing_phase": 0.0, "bank": 0.0, "dangle": 0.0, "hair_bounce": 0.0,
-                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
+                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
                 "despenteado": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
                 "boca_o": 0.0,
             })
@@ -411,7 +411,13 @@ class FlatMuri(Character):
             x, c = v.sphere(C[0], r * 0.9, side * 0.72)
             if c > 0.25:
                 q = rot((x, C[1] + 34), ht, C)
-                k.shape(ellipse_pts(q[0], q[1], 22 * c, 20, 0, 16), fill=_rgba(L.cheek, 0.85 * P.get("blush", 1.0)), line=0)
+                bo = P.get("bochecha", 0.0)
+                if bo > 0.02:                        # Laurinha 39: BOCHECHA ESTUFADA (cheia de ar) — bolota saindo do rosto
+                    q = rot((x + side * 14 * bo, C[1] + 30), ht, C)
+                    k.shape(ellipse_pts(q[0], q[1], (22 + 26 * bo) * c, 20 + 22 * bo, 0, 18), fill=_rgba(L.cheek, 0.95), line=0)
+                    k.shape(ellipse_pts(q[0] - 8 * c, q[1] - 10, 7 * bo, 5 * bo, -0.5, 10), fill=_rgba("#FFFFFF", 0.7), line=0)
+                else:
+                    k.shape(ellipse_pts(q[0], q[1], 22 * c, 20, 0, 16), fill=_rgba(L.cheek, 0.85 * P.get("blush", 1.0)), line=0)
         for side in (-1, 1):
             e = _olho(v, C[0], r, side)
             if e:

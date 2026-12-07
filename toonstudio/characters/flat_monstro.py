@@ -50,6 +50,29 @@ class FlatMonstro(FlatMuri):
     def _blob(self, k: Ink, x, y, rx, ry, cor, ang=0.0, alpha=1.0):
         return k.shape(ellipse_pts(x, y, rx, ry, ang, 28), fill=_rgba(cor, alpha), line=0)
 
+    PIJAMA = "#2E2B55"                                       # Fofolucos 14: pijama azul-noite com OSSINHOS brancos
+
+    def _osso(self, k: Ink, a, b, P, w=9.0):
+        """um ossinho branco de a até b (pontas arredondadas em dupla, como osso de desenho); brilha no escuro (`brilho_osso`)."""
+        ox = P.get("ossinhos", 0.0)
+        if ox < 0.5:
+            return
+        enc = 0.18
+        p0 = (a[0] + (b[0] - a[0]) * enc, a[1] + (b[1] - a[1]) * enc)
+        p1 = (a[0] + (b[0] - a[0]) * (1 - enc), a[1] + (b[1] - a[1]) * (1 - enc))
+        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+        n = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / n * w * 0.62, dx / n * w * 0.62
+        gl = P.get("brilho_osso", 0.0)
+        if gl > 0.01:
+            self._line(k, [p0, p1], "#BFFFD6", w=w * 1.9, alpha=0.45 * gl)
+            for q in (p0, p1):
+                self._blob(k, q[0], q[1], w * 1.3, w * 1.3, "#BFFFD6", alpha=0.4 * gl)
+        self._line(k, [p0, p1], "#F6F7EE", w=w)
+        for q in (p0, p1):
+            for sd in (-1, 1):
+                self._blob(k, q[0] + nx * sd, q[1] + ny * sd, w * 0.72, w * 0.72, "#F6F7EE")
+
     # ------------------------------------------------------------------ corpo
     def draw(self, ink: Ink, P: dict) -> None:
         L = self.look
@@ -89,6 +112,15 @@ class FlatMonstro(FlatMuri):
             for dx, dy, r in ((-40, -60, 9), (44, -40, 11), (-46, -10, 7)):
                 q = T((dx * (1 - 0.4 * s), dy))
                 self._blob(ink, q[0], q[1], r, r, L.extra["manchas"])
+        if P.get("ossinhos", 0.0) >= 0.5:                      # Fofolucos 14: PIJAMA DE OSSINHOS (brilha no escuro)
+            self._shape(ink, corpo, self.PIJAMA)
+            if not v.back:
+                self._osso(ink, T((f * s * 8, -82)), T((f * s * 8, 10)), P, w=12)          # coluninha
+                for dy, lg in ((-64, 40), (-44, 44), (-24, 40)):                        # costelinhas
+                    c0 = T((f * s * 8, dy))
+                    for sd in (-1, 1):
+                        self._osso(ink, c0, T((f * s * 8 + sd * lg * (1 - 0.35 * s), dy + 10)), P, w=10)
+                self._osso(ink, T((f * s * 8 - 26, 0)), T((f * s * 8 + 26, 0)), P, w=10)     # bacia
         est = P.get("estufa", 0.0)
         if est > 0.01 and L.extra.get("pelagem"):          # Fofolucos 10: o pelo SECA e ESTUFA — vira uma nuvem fofa redondinha
             cc = T((0, -122))
@@ -152,7 +184,12 @@ class FlatMonstro(FlatMuri):
         bend = P[f"hand_{which}_bend"]
         E, H = ik2(S, T_, ARM_A, ARM_B, (-f if bend >= 0 else f, 0.4))
         col = dark(self.look.body, 0.8 if behind else 0.9)
-        self._line(k, [S, E, H], col, w=LIMB_M)
+        if P.get("ossinhos", 0.0) >= 0.5:
+            self._line(k, [S, E, H], dark(self.PIJAMA, 0.85 if behind else 1.0), w=LIMB_M)
+            self._osso(k, S, E, P, w=7)
+            self._osso(k, E, H, P, w=7)
+        else:
+            self._line(k, [S, E, H], col, w=LIMB_M)
         item = P.get("holding", "") if which == "n" else P.get("holding_f", "")
         if item:
             from .flat_props import draw_item
@@ -178,7 +215,12 @@ class FlatMonstro(FlatMuri):
         F = (Hp[0] + P[f"foot_{which}_x"] * f * 0.7, P[f"foot_{which}_y"] * 0.7)
         ankle = (F[0], F[1] - 16)
         K, A = ik2(Hp, ankle, 36, 34, (f, 0.0))
-        self._line(k, [Hp, K, A], dark(L.body, 0.8 if behind else 0.9), w=LIMB_M)
+        if P.get("ossinhos", 0.0) >= 0.5:
+            self._line(k, [Hp, K, A], dark(self.PIJAMA, 0.85 if behind else 1.0), w=LIMB_M)
+            self._osso(k, Hp, K, P, w=7)
+            self._osso(k, K, A, P, w=7)
+        else:
+            self._line(k, [Hp, K, A], dark(L.body, 0.8 if behind else 0.9), w=LIMB_M)
         cx, cy = A[0] + f * 8, A[1] + 6
         rotf = P[f"foot_{which}_rot"] * f
         pe = L.feet if not behind else dark(L.feet, 0.88)

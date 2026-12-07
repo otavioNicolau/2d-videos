@@ -58,3 +58,8 @@ sem medo de verdade) e sempre com o RAWR num passo; nunca "monstro" (sempre "mon
   (balança os ossinhos, plec-plec), Dança do Fantasminha (flutua, "buuu!", some e aparece), Dança do Monstrinho (garra,
   rawr, pisa forte), Dança da Gosma (derrete no chão e levanta), Dança do Vampirinho (capa pra lá e pra cá, sorriso de
   dentinho), Dança da Aranha (oito patinhas, faz teia), Dança da Abóbora (rola, "Halloween" fofinho).
+
+## Duração: menos de 3 min (02/12/2026 — usuário: "a do fofolucos está ficando 3 min mais")
+Com 58 linhas cantadas os takes deram 2:25–2:54 (a Gosma quase 3:00). Agora: **ponte com UMA metade só** (4 linhas:
+3 comandos + o remate, sem "E mais!"), **intervalos de 4 e 6 s**, último refrão inteiro (é o que vicia). ~53 linhas →
+estimativa ~2:26. O verificador conta 1,45 compasso por linha (remedido nos takes 12, 13, 37 e 38).

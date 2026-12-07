@@ -2013,6 +2013,78 @@ class Peixinho(_Prop):
 PROPS.update({"castelo_areia": CasteloAreia, "siri": Siri, "baldinho": Baldinho, "onda": Onda, "peixinho": Peixinho})
 
 
+class Aquario(_Prop):
+    """AQUÁRIO redondo da vovó (Laurinha 39 "Dança do Peixinho!") em cima de um aparadorzinho de madeira: vidro com água
+    azul-clara, pedrinhas coloridas, plantinha e o PEIXINHO DOURADO desenhado dentro (`peixe` 1 = está no aquário, 0 = fugiu).
+    `agua` nível (0–1), `bolhas` fase das bolhinhas subindo, `respingo` 0→1 a água espirra pra cima (o gato pulou!),
+    `nada` fase do rabinho, `boca` 0→1 (blub/risada), `lid` 1 = pisca, `px` −1…1 onde o peixe nada (de um lado ao outro).
+    Origem = o chão (embaixo dos pés do aparador)."""
+
+    def __init__(self):
+        super().__init__("aquario", "Aquário", (900, 1100), (450, 1060), 520,
+                         {"agua": 1.0, "bolhas": 0.0, "respingo": 0.0, "peixe": 1.0, "nada": 0.0, "boca": 0.0, "lid": 0.0, "px": 0.0})
+
+    def paint(self, k, P):
+        mad, mad2 = "#C98A4E", "#9A6535"
+        for sx in (-1, 1):                                                         # pés do aparador
+            shape(k, [(sx * 230, 0), (sx * 250, 0), (sx * 270, -330), (sx * 220, -330)], mad2, line=dark(mad2), smooth=False)
+        shape(k, [(-330, -330), (330, -330), (330, -380), (-330, -380)], mad, line=dark(mad), smooth=False)   # tampo
+        shape(k, [(-300, -380), (300, -380), (300, -400), (-300, -400)], mad2, line=dark(mad2), smooth=False)
+        cy, r = -650, 260                                                          # o vidro redondo
+        shape(k, ellipse_pts(0, cy, r, r * 0.96, 0, 48), "#E6F7FF", line="#7FC4EE", alpha=0.55, w=LINE * 1.4)
+        nv = max(0.0, min(1.0, P["agua"]))
+        topo = cy + r * 0.96 - (2 * r * 0.96) * 0.78 * nv                         # superfície da água
+        pts = [(math.cos(a) * r * 0.97, cy + math.sin(a) * r * 0.93) for a in [i * math.pi / 40 for i in range(41)]]
+        agua = [(x, max(y, topo)) for x, y in pts if y >= topo - 1]
+        if len(agua) > 3:
+            shape(k, agua, "#7FD3F5", alpha=0.55, smooth=True)
+            ln(k, [(x, topo) for x in range(-int(r * 0.9), int(r * 0.9), 40)], "#FFFFFF", w=LINE, alpha=0.6)
+        for j, (x, cor) in enumerate(((-120, "#FF8AB0"), (-60, "#FFD23F"), (0, "#7CD67C"), (60, "#9B8CFF"), (120, "#FF9A2E"))):
+            shape(k, ellipse_pts(x, cy + r * 0.86, 34, 18, 0, 12), cor, line=dark(cor))   # pedrinhas
+        for j, x0 in enumerate((-150, -120)):                                      # plantinha
+            ln(k, [(x0, cy + r * 0.8), (x0 - 20, cy + r * 0.45), (x0 + 10, cy + r * 0.15)], "#3FA34D", w=LINE * 2.2)
+        if P["peixe"] > 0.5:                                                       # o peixinho dourado nadando dentro
+            pxx = P["px"] * r * 0.45
+            self._peixe(k, pxx, cy + r * 0.25, 0.75, 1.0 if P["nada"] % 2 < 1 else 1.0, P)
+        b = P["bolhas"]
+        for j in range(4):                                                         # bolhinhas subindo
+            fase = (b + j * 0.25) % 1.0
+            y = cy + r * 0.8 - fase * (r * 1.5)
+            if y > topo:
+                shape(k, ellipse_pts(-40 + j * 40, y, 12, 12, 0, 10), "#FFFFFF", line="#7FC4EE", alpha=0.8)
+        rp = max(0.0, min(1.0, P["respingo"]))
+        if rp > 0.02:                                                              # respingo: a água pula pra cima
+            for j in range(9):
+                a = math.pi * (0.15 + 0.7 * j / 8)
+                d = 60 + 260 * rp
+                x, y = -math.cos(a) * d, topo - math.sin(a) * d
+                shape(k, ellipse_pts(x, y, 20 * (1.1 - rp), 26 * (1.1 - rp), 0, 12), "#9BD8F5", line="#5FB3E3", alpha=1 - 0.6 * rp)
+        shape(k, ellipse_pts(-r * 0.5, cy - r * 0.5, r * 0.16, r * 0.08, -0.7, 16), "#FFFFFF", alpha=0.85)   # brilho do vidro
+        ln(k, [(math.cos(a) * r * 0.62, cy + math.sin(a) * r * 0.6) for a in [i * 0.1 for i in range(-26, -14)]],
+           "#FFFFFF", w=LINE * 1.3, alpha=0.6)
+        shape(k, ellipse_pts(0, cy - r * 0.93, r * 0.62, 26, 0, 24), "#BFE6FF", line="#7FC4EE", alpha=0.7)   # boca do aquário
+
+    def _peixe(self, k, ox, oy, sc, sx, P):
+        w = math.sin(2 * math.pi * P["nada"]) * 22
+        cor, lin = "#FF9A2E", "#C9661A"
+        T = lambda x, y: (ox + x * sc, oy + (y + 110) * sc)                       # noqa: E731
+        shape(k, [T(-90 * sx, -110), T(-190 * sx, -170 + w), T(-170 * sx, -110), T(-190 * sx, -50 + w)], cor, line=lin)
+        shape(k, ellipse_pts(ox, oy, 120 * sc, 76 * sc, 0, 28), cor, line=lin)
+        shape(k, [T(-10 * sx, -180), T(50 * sx, -210), T(60 * sx, -176)], cor, line=lin)
+        e = T(56 * sx, -128)
+        if P["lid"] > 0.5:
+            ln(k, [(e[0] - 12 * sc, e[1]), (e[0], e[1] - 8 * sc), (e[0] + 12 * sc, e[1])], "#222222", w=LINE)
+        else:
+            shape(k, ellipse_pts(e[0], e[1], 18 * sc, 20 * sc, 0, 14), "#FFFFFF", line=lin)
+            k.dot(e[0] + 4 * sx * sc, e[1] + 3 * sc, 8 * sc, _rgba("#1F1F1F"))
+        bb = max(0.0, min(1.0, P["boca"]))
+        q = T(104 * sx, -96)
+        shape(k, ellipse_pts(q[0], q[1], 10 * sc, (6 + 10 * bb) * sc, 0, 12), "#C63A3A", line=lin)
+
+
+PROPS.update({"aquario": Aquario})
+
+
 # ───────────────────────── 15 Bolha de Sabão ─────────────────────────
 
 
@@ -2021,7 +2093,8 @@ class Bolha(_Prop):
     (ploc!); `balanco` −1…1 ondula (achata de um lado). A origem é o FUNDO da bolha (para ela 'carregar' quem está dentro)."""
 
     def __init__(self):
-        super().__init__("bolha", "Bolha de sabão", (1000, 980), (500, 900), 420, {"tam": 1.0, "estoura": 0.0, "balanco": 0.0})
+        super().__init__("bolha", "Bolha de sabão", (1000, 980), (500, 900), 420, {"tam": 1.0, "estoura": 0.0, "balanco": 0.0,
+                                                                                     "peixe": 0.0, "nada": 0.0, "boca": 0.0, "lid": 0.0, "lado": 1.0})
 
     def paint(self, k, P):
         t = max(0.0, min(1.0, P["tam"]))
@@ -2031,6 +2104,8 @@ class Bolha(_Prop):
         sq = 0.06 * math.sin(math.pi * P["balanco"])
         if e < 0.15:
             shape(k, ellipse_pts(0, cy, r * (1 + sq), r * (1 - sq), 0, 48), "#D8F2FF", line="#4FA8E8", alpha=0.34, w=LINE * 1.5)
+            if P.get("peixe", 0.0) > 0.5:                    # Laurinha 39: o PEIXINHO DOURADO viajando dentro da bolha (cor viva)
+                Aquario._peixe(self, k, 0.0, cy + r * 0.05, r / 380 * 0.95, 1.0 if P.get("lado", 1.0) >= 0 else -1.0, P)
             ln(k, [(math.cos(a) * r * 0.93 * (1 + sq), cy + math.sin(a) * r * 0.93 * (1 - sq)) for a in [i * 0.2 for i in range(33)]],
                "#FFFFFF", w=LINE * 1.2, alpha=0.7)                                  # borda brilhante por dentro
             for j, (cor, d) in enumerate((("#FF9AC8", 0.86), ("#FFE066", 0.80), ("#9BE7FF", 0.74))):   # reflexos de arco-íris

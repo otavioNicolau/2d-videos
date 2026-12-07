@@ -14,7 +14,7 @@ tema, ritmo e cenas, sem nenhum verso tradicional (e sem trocar palavras para dr
 | 21 | Meu Limão, Meu Limoeiro | Careta de Limão! |
 | 24 | O Sapo Não Lava o Pé | Chulé de Sapo! |
 | 27 | A Canoa Virou | Canoa de Papel |
-| 30 | Peixe Vivo | Blub, Blub, Peixinho! |
+| 30 | Peixe Vivo | Dança do Peixinho! |
 | 33 | A Galinha do Vizinho | Ovinho no Ninho |
 | 36 | Alecrim Dourado | Atchim! (outro tema, na auditoria) |
 

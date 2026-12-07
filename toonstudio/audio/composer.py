@@ -39,6 +39,10 @@ GENEROS_NA_LETRA = ["frevo", "rock", "axé", "axe", "samba", "forró", "forro", 
 PROIBIDAS = ["rebola*", "sarra*", "novinha", "popozao", "bunda", "cachorra", "safad*", "gostosa", "gostoso", "matar", "morre*",
              "sangue", "arma", "armas", "tiro", "cerveja", "bebida", "cigarro", "beijo na boca", "namorad*"]
 OFENSAS = ["burro", "burra", "idiota", "chato", "chata", "feio", "feia", "gordo", "gorda", "bobo", "boba"]
+# 02/12/2026, usuário: "o suno não consegue reproduzir de forma bonita esses barulhos — evite usar" (ex.: "Blub, blub…
+# SPLASH!"). Onomatopeia/efeito sonoro na letra sai feio no take. Só os bordões dos canais ficam (zum, zum / rawr).
+BARULHOS = ["splash", "blub", "ploc", "ploft", "plim", "plec", "tec", "tchibum", "boing", "pof", "puf", "vrum", "nhac",
+            "crec", "crac", "toc", "tum", "bum", "pow", "bip", "fiu", "buuu*", "hum", "bi-bi", "fom-fom", "atchim", "smack"]
 MOVIMENTO = ["pula", "gira", "roda", "bate", "mexe", "abaixa", "levanta", "agacha", "balança", "arrasta", "pro lado",
              "pro outro", "mão pra cima", "parou", "voa", "voei", "dança", "sacode", "pisa", "estica", "aponta",
              "palminha", "pezinho", "escova", "mostra", "conta", "tchau", "abraça"]
@@ -381,7 +385,7 @@ def _segundos_tag(tag: str) -> float:
     return float(m.group(1)) if m else 0.0
 
 
-COMPASSOS_POR_LINHA = 1.3      # 21/11: medido nos takes reais (Fofolucos 02 1,48 · 03 1,31 · Laurinha 29 1,25), intro/viradas/outro incluídos
+COMPASSOS_POR_LINHA = 1.45     # 02/12: remedido nos takes reais de 58 linhas (Fofolucos 12 1,44 · 13 1,56 · Laurinha 37 1,28 · 38 1,44; antes 1,3 subestimava ~25 s — "está ficando 3 min mais")
 
 
 def estimar_duracao(seq: list[tuple[str, str]], bpm: float | None = None) -> float:
@@ -471,6 +475,10 @@ def checar(d: Path) -> Checagem:
     ev = [f"{w} (use {s})" for w, s in evitar.items() if _tem(full, w)]
     if ev:
         ck.add("erro", "palavras do canal", "palavra que o canal evita: " + ", ".join(ev))
+    bar = sorted({w.rstrip("*") for w in BARULHOS if _tem(full, w)})
+    if bar:
+        ck.add("aviso" if f.get("status") == "aprovada" else "erro", "barulhos",
+               "barulho/onomatopeia que o Suno não canta bonito (troque por palavra cantada): " + ", ".join(bar))
     ofs = [w for w in OFENSAS if _tem(full, w)]
     if ofs:
         ck.add("aviso", "idade", "confira o contexto (pode soar como xingamento): " + ", ".join(ofs))

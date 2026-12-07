@@ -352,3 +352,20 @@ Teste A×B na 37 (Dança do Canguru) → "B ficou melhor": na Laurinha a mistura
 voz −1 dB, resto −2 dB** (`canais/laurinha/canal.json → mistura.ganhos_db`); volume final igual (−14 LUFS). Fofolucos segue
 o rebalanceamento antigo.
 
+
+## Sem barulhos na letra (02/12/2026 — usuário: "o suno não consegue reproduzir de forma bonita esses barulhos, evite usar")
+Onomatopeia/efeito sonoro (SPLASH, blub, ploc, tchibum, plec, tec-tec, boing, nhac, bi-bi…) sai feio no take do Suno.
+**Troque por palavra cantada** ("Fugiu do aquário!", "Apagou a luz!"). Ficam só os bordões dos canais: **"Zum, zum!"**
+(Laurinha) e **"Rawr!"** (Fofolucos). O verificador (`musica checar`) acusa erro em letra nova (aviso nas já gravadas).
+
+## Letra viciante = receita dos Fofolucos (02/12/2026 — usuário: "as letras da Laurinha estão muito bobas, não viciantes;
+## as do Fofolucos estão melhores")
+O jeito "historinha" de 18/11 (narrador contando cena, refrão que só repete o título) ficou bobo. Toda letra nova da
+Laurinha segue o molde da Fofolucos 13 (Dança da Gosma):
+- **Refrão-desafio de 4 linhas, repetido**: "Dança do ___!" + um PASSO fácil · "Dança do ___!" + **"Zum, zum!" + a graça**
+  (o "Zum, zum!" é o "Rawr!" da Laurinha). Ex.: "Dança do peixinho! / Mãozinha nadando, nadando! / Dança do peixinho! /
+  Zum, zum! Bochecha estufando!"
+- **Abertura chamativa** (gancho): ação/piada + "Zum, zum!" / o nome da dança / "Laurinha e Luisinho!".
+- **Verso 1**: personagem com nome (Laurinha, Luisinho, vovó, vovô Ciço, gato, formiguinha…) + o que aconteceu, termina
+  chamando pra dançar. **Ponte**: 3 comandos + remate (1 metade só, por causa da duração). **Verso 2**: virada com PIADA no fim ("Gato não sabe nadar!").
+- Amostra: 39 "Dança do Peixinho!" (reescrita 02/12).

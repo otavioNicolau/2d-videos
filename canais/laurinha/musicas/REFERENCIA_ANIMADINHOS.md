@@ -98,3 +98,47 @@ Classificador de gêneros (PANNs/AudioSet) nas 18 referências × nossas 01–20
 **Leitura:** o "gênero Animadinhos" é **música engraçada de desenho / jingle infantil** com groove de **funk + swing**
 (sax e metais curtos, piano e teclado saltitantes, melodia de synth de videogame, toques latinos), sempre com cara de
 comédia. As nossas, desde o E2, foram para **pop/eletrônico** (house, disco, afrobeat) — é isso que soa diferente.
+
+## Andamento reanalisado — todas as nossas × Animadinhos (02/12/2026)
+Pedido do usuário: "reanalise o andamento de todas as músicas que geramos desde o início dos canais com o canal de
+referência". Mesmo método para todas (`scripts/referencias/andamento.py`: 90 s do meio, parte percussiva, librosa;
+precisão ±4 BPM — os valores caem em degraus 129/136/144). Dados em `referencias/andamento_tabela.json`.
+
+| | Animadinhos (18) | Laurinha 01–38 | Fofolucos 01–13 |
+|---|---|---|---|
+| Mediana | **126** | 136 | 136 |
+| Abaixo de 120 (groove latino/reggaeton, ~95–117) | **7 de 18 (39 %)** | 6 de 38 (todas antes de 21/11) | 1 de 13 (a 03) |
+| 120–145 | 9 de 18 | 24 de 38 | 12 de 13 |
+| Acima de 145 (piseiro/marchinha/frevo) | 2 de 18 | 8 de 38 (todas antes de 21/11) | 0 |
+| Andamentos diferentes | 11 | 9 | 4 |
+| Densidade de ataques / pegada | 5,0 / 0,32 | 5,0 / 0,38 | 5,0 / 0,43 |
+
+- **Desde 21/11 (regra 130–140 BPM) TODAS as nossas saem a ~136**: Laurinha 29–38 = 136 ou 144; Fofolucos 04–13 = 136
+  (10 de 10). O Suno arredonda o pedido de 130–136 para ~136. Resultado: o canal soa sempre no mesmo passo.
+- **A referência varia de música para música** (96 a 172) e tem um grupo forte LENTO-DANÇANTE (Geladin 96, Patinho
+  99, Som dos Animais 99, Dança do Esqueleto 103, Larguei a Chupeta 103, Boi da Cara Preta 112, Celular 117): pulso de
+  ~100 com o chimbal/teclado no DOBRO (força do dobro ≈ 1,0) — balança gostoso sem ser corrido.
+- A "Dança do Esqueleto" deles anda a **103** (sentido 206 no chimbal); a nossa Esqueletinho saiu a 136.
+- Densidade e pegada iguais às deles: o que falta não é batida, é **variedade de andamento**.
+
+## Teclado e chimbal — por que a batida deles vicia (02/12/2026)
+Usuário: "a batida deles é bem viciante, até agora não conseguimos chegar no nível" · "teclado e chimbal tornam
+viciante". Medido com `scripts/referencias/teclado_chimbal.py` (faixas do Demucs, 60 s do meio; dados em
+`referencias/teclado_chimbal.json`). Medianas:
+
+| | Animadinhos (18) | Laurinha 29–38 | Fofolucos 04–13 |
+|---|---|---|---|
+| Chimbal: desenho | **varia por música**: colcheias, galope "tiki-tá" (`Xx.X`), 3-3-2 (`X..x`), semicolcheias | **o mesmo em quase todas**: colcheia reta `X.X.` (16 de 20) | idem |
+| Chimbal: volume dentro da bateria | **−22,5 dB** (tiquezinho baixo; bumbo e caixa mandam) | −16 dB (6 dB mais alto) | −17 dB |
+| Chimbal: acento no contratempo | 0,57 | 0,72 ("tss" marcado) | 0,68 |
+| Teclado: riff que volta igualzinho (1–2 compassos) | **0,89** | 0,80 | 0,81 |
+| Teclado: ataques por tempo | **1,96** (bombando em semicolcheia `XXxX` em 7 de 18) | 1,67 | 1,77 |
+| Teclado: desenho | piano/órgão pulsando junto com a batida | acorde picado só no contratempo `x.X.` (ska) | idem |
+| Teclado: brilho (centro do espectro) | **1 760 Hz** (médio, quente: piano, órgão) | 2 290 Hz (agudo, fino) | 2 030 Hz |
+| Teclado × voz / × bateria | −6,5 / −6,5 dB | −3,3 / −3,5 dB | −2,3 / −3,5 dB |
+
+Leitura: o viciante deles é **um riff de teclado curto, no médio, que volta IDÊNTICO a música inteira, pulsando em
+semicolcheia junto com a batida**, e um **chimbal baixinho com desenho próprio de cada música** (galope, 3-3-2…) por
+baixo de bumbo e caixa fortes. O nosso Style ("BRIGHT HIGH-PITCHED keyboard", "keyboard stabs on the off-beats",
+"LOTS of keyboard") gera o contrário: teclado agudo e picado no contratempo, alto demais em relação à bateria, e o
+mesmo chimbal reto em toda música.

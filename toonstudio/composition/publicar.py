@@ -144,7 +144,7 @@ def publicar(project: str, musica: Path, copiar: bool = True) -> Path:
     ytx = ["Capítulos:"] + [f"{_ts(t)} {n}" for t, n in caps] if caps else ["(vídeo curto: sem capítulos)"]
     ytx += ["", "Configurações do envio:", "- Público: SIM, é conteúdo para crianças", "- Categoria: Música",
             "- Idioma do vídeo: Português (Brasil)", f"- Legenda: enviar {slug}.srt (Português)",
-            f"- Miniatura: miniatura-{slug}-1280x720.jpg", "- Conteúdo alterado/sintético: desenho animado não realista (normalmente não exige aviso; confira no Studio)",
+            f"- Miniatura: miniatura-{slug}-1280x720.jpg", "- Uso de IA (Studio → Atributos → \"Uso de IA\"): marcar SIM — a música (letra cantada e instrumental) é gerada por IA (Suno), e a ajuda do YouTube manda declarar música gerada por IA; declarar não reduz alcance nem monetização (02/12/2026)",
             "- Música gerada no plano pago do Suno (uso comercial)"]
     ytx += ["", "Playlists (adicionar o vídeo em):"] + [f"- {n}" for n in pls]
     (out / f"{slug}.youtube.txt").write_text("\n".join(ytx) + "\n", encoding="utf-8")
