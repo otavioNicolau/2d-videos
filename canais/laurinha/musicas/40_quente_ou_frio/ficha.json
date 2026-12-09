@@ -5,19 +5,20 @@
  "palavras_tema": [
   "quente",
   "frio",
-  "calor",
-  "treme"
+  "abana",
+  "treme",
+  "presente"
  ],
  "tipo": "brincadeira",
- "tema": "se abanar no calor e tremer no frio, alternando cada vez mais rápido",
+ "tema": "BRINCADEIRA DO QUENTE OU FRIO (não é 'Dança': alterna com a 39), na receita viciante (07/12): a VOVÓ esconde um presente no jardim; o LUISINHO procura e a LAURINHA dá as dicas — chegou pertinho é QUENTE (se abana), foi pra longe é FRIO (treme e congela). Refrão-desafio: 'quente ou frio? abana, abana, abanou! quente ou frio? zum, zum! tremeu, congelou!' (abanar com as mãos × tremer e congelar em estátua). Ponte = comandos (quente abana, frio treme, quentinho… achou! pula). Virada com piada: o presente era um PICOLÉ de morango, que ficou embaixo do sol quente — virou suco e o Luisinho se melou inteiro",
  "dia_a_dia": [
-  "calor e frio",
-  "vestir casaco",
-  "brincadeira de comandos"
+  "brincar de quente ou frio",
+  "picolé derrete no sol",
+  "dar dicas pro amigo achar"
  ],
- "curiosidade": "quando faz frio a gente treme, e tremer esquenta o corpo",
+ "curiosidade": "o picolé derrete no sol porque o calor faz o gelo virar água de novo",
  "ritmo": "samba_infantil",
- "bpm": 130,
+ "bpm": 136,
  "estrutura": "D",
  "voz": "laurinha",
  "cantam": {
@@ -28,23 +29,27 @@
  "cenas": [
   {
    "parte": "intro",
-   "ideia": "a casa; a Laurinha entre a geladeira aberta e a janela de sol"
+   "ideia": "sol forte no jardim; a Laurinha se abana: que calor! zum, zum!"
   },
   {
    "parte": "verso 1",
-   "ideia": "o friozinho (brrr) e o calorzinho (ufa); ventilador e cachecol ao mesmo tempo"
+   "ideia": "a vovó esconde a caixa de presente no jardim; o Luisinho procura; a Laurinha dá as dicas: perto = abana, longe = treme"
   },
   {
    "parte": "refrão",
-   "ideia": "abana no quente, treme no frio"
+   "ideia": "quente: todo mundo se abana; frio: treme e congela em estátua no 'zum, zum'; muda quem brinca a cada refrão"
   },
   {
    "parte": "ponte",
-   "ideia": "cada vez mais rápido: quente, frio, quente… congelou!"
+   "ideia": "comandos: quente abana, frio treme, quentinho, quentinho… achou! pula"
+  },
+  {
+   "parte": "verso 2",
+   "ideia": "o Luisinho acha a caixa embaixo do sol; é um picolé de morango que virou suco; ele se mela inteiro e todo mundo ri"
   },
   {
    "parte": "final",
-   "ideia": "convite; a Laurinha de cachecol e leque ao mesmo tempo dando tchau"
+   "ideia": "'você prefere quente ou frio?' · joinha · inscreva-se · tchau com picolés novinhos"
   }
  ],
  "duracao_alvo": [
@@ -52,14 +57,90 @@
   170
  ],
  "alternativas": [],
- "status": "letra_revisada",
- "versoes": [],
+ "status": "aprovada",
+ "versoes": [
+  "Quente ou Frio"
+ ],
  "youtube": {
-  "resumo": "QUENTE OU FRIO? 🥵🥶 Abriu a geladeira: brrr! Foi pro sol: ufa! Quente: abana! Frio: treme! Cada vez mais rápido… congelei!",
-  "resumo_short": "QUENTE OU FRIO? ☀️❄️ Abana no calor e treme no frio com a Laurinha e o Luisinho!",
-  "curiosidade": "Quando faz frio a gente treme, e tremer esquenta o corpo"
+  "resumo": "QUENTE OU FRIO? ☀️❄️ A vovó escondeu um presente lá no fundo do jardim e o Luisinho foi procurar! Chegou pertinho: QUENTE, abana, abana! Foi pra longe: FRIO, tremeu, congelou! Mas o presente estava embaixo do sol quente… era um picolé de morango que virou suco! Brinca junto com a Laurinha e o Luisinho!",
+  "resumo_short": "QUENTE OU FRIO? ☀️❄️ Abana, abana, abanou! Zum, zum! Tremeu, congelou!",
+  "curiosidade": "Quando faz frio a gente treme: tremer é o jeito do corpo se esquentar sozinho.",
+  "miniatura": "QUENTE OU\nFRIO?",
+  "miniatura_cena": {
+   "fundo": "circulo",
+   "centro": [
+    420,
+    430
+   ],
+   "cores": [
+    [
+     255,
+     190,
+     120
+    ],
+    [
+     150,
+     215,
+     255
+    ],
+    [
+     255,
+     235,
+     160
+    ],
+    [
+     200,
+     235,
+     255
+    ]
+   ],
+   "heroi": {
+    "id": "luisinho",
+    "pose": {
+     "expr": "joy",
+     "turn": 0.15,
+     "mouth": "D",
+     "hand_n_x": -180,
+     "hand_n_y": -140,
+     "hand_n_bend": 0.3,
+     "paw_n": 3,
+     "hand_f_x": 200,
+     "hand_f_y": -175,
+     "hand_f_bend": -0.6,
+     "paw_f": 3,
+     "suor": 1.0
+    }
+   },
+   "par": {
+    "id": "laurinha",
+    "pose": {
+     "expr": "surprised",
+     "turn": -0.2,
+     "mouth": "O",
+     "frio": 1.0
+    },
+    "tam": 470,
+    "x": 1100,
+    "corte": 120
+   },
+   "objetos": [
+    {
+     "id": "presente",
+     "pose": {
+      "abre": 1.0,
+      "picole": 1.0,
+      "fase": 0.3
+     },
+     "tam": 440,
+     "x": 800,
+     "base": 700
+    }
+   ],
+   "frente": []
+  }
  },
  "origem": "brincadeiras com o corpo (18/11/2026), inspiradas no gênero de No Ritmo Quá Quá / Morto-Vivo — nada copiado",
  "persona": "laurinha",
- "revisao": "18/11/2026: jeito da referência (premissa engraçada, molde, rima, bloco que volta, uma voz) · 23/11/2026: reescrita para 5 a 8 anos"
+ "revisao": "18/11/2026: jeito da referência (premissa engraçada, molde, rima, bloco que volta, uma voz) · 23/11/2026: reescrita para 5 a 8 anos · 07/12/2026: reescrita na receita dos Fofolucos (história da brincadeira do quente ou frio com o presente da vovó, refrão-desafio com 'Zum, zum!', piada do picolé derretido), sem barulhos (Brrr, Hehe), ponte curta",
+ "escolhida": "Quente ou Frio"
 }

@@ -1,6 +1,6 @@
 extends Node2D
 ## Partículas decorativas determinísticas (dependem só do número do quadro → render reproduzível).
-## Tipos: bolhas, confete, notas, estrelas, coracoes, chuva. Ficam acima dos personagens e abaixo dos textos.
+## Tipos: bolhas, confete, notas, estrelas, coracoes, chuva, neve, calor. Ficam acima dos personagens e abaixo dos textos.
 
 var specs: Array = []
 var frame := 0
@@ -56,6 +56,32 @@ func _draw() -> void:
 				var pts := PackedVector2Array([Vector2(x4, y4 - gl), Vector2(x4 + gl * 0.28, y4), Vector2(x4, y4 + gl * 0.32), Vector2(x4 - gl * 0.28, y4)])
 				draw_colored_polygon(pts, Color("#9CD8FF"))
 				draw_polyline(PackedVector2Array([pts[0], pts[1], pts[2], pts[3], pts[0]]), Color("#4A9BE0"), 2.0, true)
+			elif kind == "neve":
+				# Laurinha 40 "frio!": flocos de neve caindo devagar e balançando (branco com contorno azul clarinho)
+				var vy5 := 60.0 + 80.0 * r2
+				var y5 := fmod(r1 * (H + 120.0) + vy5 * t, H + 120.0) - 60.0
+				var x5 := fposmod(r4 * W + 50.0 * sin(t * (0.7 + r3) + i * 1.3), W)
+				var fr := size * 0.32
+				draw_set_transform(Vector2(x5, y5), t * (0.5 + r3) + i, Vector2.ONE)
+				for k2 in range(3):
+					var dv := Vector2(cos(k2 * PI / 3.0), sin(k2 * PI / 3.0)) * fr
+					draw_line(-dv, dv, Color("#8DB8E8"), max(5.0, fr * 0.42), true)
+					draw_line(-dv, dv, Color(1, 1, 1, 0.95), max(3.0, fr * 0.26), true)
+				draw_circle(Vector2.ZERO, fr * 0.3, Color(1, 1, 1, 1))
+				draw_set_transform(Vector2.ZERO, 0, Vector2.ONE)
+			elif kind == "calor":
+				# Laurinha 40 "quente!": ondinhas de calor subindo (laranja translúcido), tremendo de leve
+				var vy6 := 120.0 + 90.0 * r2
+				var y6 := H + 100.0 - fmod(r1 * (H + 200.0) + vy6 * t, H + 200.0)
+				var x6 := r4 * W
+				var alt := 90.0 + 70.0 * r3
+				var onda := PackedVector2Array()
+				for k3 in range(12):
+					var u := k3 / 11.0
+					onda.append(Vector2(x6 + 16.0 * sin(u * TAU * 1.5 + t * 6.0 + i), y6 - u * alt))
+				var a6: float = 0.55 * clampf(y6 / H * 1.4, 0.0, 1.0)
+				draw_polyline(onda, Color(1.0, 0.55, 0.15, a6), 7.0, true)
+				draw_polyline(onda, Color(1.0, 0.85, 0.3, a6), 3.0, true)
 			elif kind == "estrelas" or kind == "coracoes" or kind == "notas":
 				var vx := (r2 - 0.5) * 60.0
 				var vy3 := -(25.0 + 45.0 * r3)

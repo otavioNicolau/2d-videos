@@ -30,13 +30,13 @@ PRINCIPAIS = tuple(_PP) if _PP is not None else (tuple(_canal_atual().protagonis
 # (medida, rótulo, mínimo, máximo, como melhorar)
 ITENS = [
     ("planos", "planos (cortes)", 45, 999, "quebrar planos longos: reação em close, detalhe do objeto, plano geral"),
-    ("cenarios_reais", "cenários de verdade (fora o fundo de dança)", 4, 99, "a história anda: casa → quintal → rua → festa"),
+    ("cenarios_reais", "cenários de verdade (fora o fundo de dança)", 2, 99, "só os lugares que a letra/história pede"),
     ("pct_fundo_danca", "% de planos em fundo de dança", 0, 25, "dançar DENTRO do cenário, com o objeto da história"),
     ("tipos_acao", "tipos de ação diferentes", 24, 999, "atuação que conta a letra: pensar, tropeçar, cochichar, esconder…"),
     ("pct_camera", "% de planos com câmera viva (close/zoom/movimento)", 60, 100, "close na reação, zoom na piada, plano geral na dança"),
-    ("tipos_objeto", "tipos de objeto/bicho em cena", 6, 999, "um objeto novo por verso; coadjuvantes (bichos, mamãe, vovó)"),
+    ("tipos_objeto", "tipos de objeto/bicho em cena", 6, 999, "objetos que a letra pede, reagindo; nada de outro vídeo"),
     ("objetos_animados_pl", "objetos animados por plano", 1.8, 3.0, "o objeto reage: pula, acende, cai, gira (alvo fixo 1,8–3,0)"),
-    ("coadjuvantes", "coadjuvantes (fora Laurinha e Luisinho)", 1, 99, "mamãe, vovó, vovô, joaninha, formiguinha, bichos"),
+    ("coadjuvantes", "coadjuvantes (fora Laurinha e Luisinho)", 1, 99, "quem faz sentido na história (quem mora ali, quem a letra cita)"),
     ("pct_arranjo_repetido", "% de planos com a mesma arrumação do anterior", 0, 15, "trocar lado, altura, profundidade, quem está em cena"),
     ("telas_divididas", "telas divididas (dois lugares ao mesmo tempo)", 2, 99, "dois personagens em lugares diferentes fazendo a mesma coisa; antes × depois"),
     ("sons_pl", "efeitos sonoros por plano (a partir da 19)", 0.8, 99, "cada ação com dono tem som: musicas/EFEITOS_SONOROS.md"),
@@ -46,6 +46,12 @@ SO_DA_19 = {"sons_pl"}
 # é mais um nível desenhado em todos os quadros; com a regra "nunca abaixo da média" o número só subia (1,25 → 2,67) e o
 # render da 38 chegou a ~4 h. Os vídeos continuam evoluindo nos outros itens (cenários, ações, tipos de objeto, história).
 FAIXA_FIXA = {"objetos_animados_pl"}
+# 07/12/2026 (usuário: "evite usar contexto de outros vídeos… está ficando conteúdo sem empenho, feito de qualquer jeito;
+# só reutilize quando estiver no contexto da cena"): cenários, coadjuvantes, tipos de objeto e telas divididas valem só pelo
+# MÍNIMO — não precisam passar a média das anteriores. Contar quantidade empurrava o roteiro a encher a cena com praia,
+# polo gelado, pinguim, ventilador e bichos de outros vídeos só para o número subir. A evolução agora vem de dentro da
+# história (ações, câmera, cortes, arrumação) e a lista "O QUE ENTRA EM CENA" é conferida item a item com a letra.
+SO_MINIMO = {"cenarios_reais", "coadjuvantes", "tipos_objeto", "telas_divididas"}
 
 
 def _efeitos_ligados() -> bool:
@@ -94,6 +100,27 @@ def medir(roteiro: dict) -> dict:
             "telas_divididas": telas}
 
 
+def inventario(roteiro: dict) -> dict:
+    """o que entra em cena (07/12): cenário, coadjuvante e objeto → em quantos planos. Conferir cada item com a letra:
+    o que não é da história desta música (veio de outro vídeo só para encher) sai do roteiro."""
+    from collections import Counter
+    cen, coad, obj = Counter(), Counter(), Counter()
+    for v in roteiro["partes"].values():
+        for p in v:
+            subs = [p] + list((p.get("tela_dividida") or {}).get("paineis", []))
+            cs, ws, os_ = set(), set(), set()
+            for sb in subs:
+                c = sb.get("cenario")
+                if isinstance(c, str):
+                    cs.add(c)
+                ws |= {w for w in (sb.get("atores") or {}) if w not in PRINCIPAIS}
+                ws |= {w for w in (sb.get("segura") or {})} if isinstance(sb.get("segura"), dict) else set()
+                os_ |= {o.get("id", k) for k, o in (sb.get("objetos") or {}).items()}
+                os_ |= {a["segura"] for a in (sb.get("atores") or {}).values() if a.get("segura")}
+            cen.update(cs); coad.update(ws); obj.update(os_)
+    return {"cenários": cen, "coadjuvantes": coad, "objetos": obj}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("musica", nargs="?")
@@ -119,7 +146,7 @@ def main():
         ok = lo <= v <= hi
         media = round(st.mean(h["medidas"][k] for h in ant), 2) if ant else None
         menor_melhor = hi < 99
-        pior = media is not None and k not in FAIXA_FIXA and ((v > media) if menor_melhor else (v < media))
+        pior = media is not None and k not in FAIXA_FIXA and k not in SO_MINIMO and ((v > media) if menor_melhor else (v < media))
         linhas.append((rot, v, media, "ok" if ok else ("ABAIXO" if v < lo else "ACIMA")))
         if not ok:
             falhas.append((rot, dica))
@@ -135,6 +162,9 @@ def main():
     print(f"{'medida':52s} {'nosso':>7} {'média 3 ant.':>12}  resultado")
     for rot, v, media, res in linhas:
         print(f"{rot:52s} {v!s:>7} {media!s:>12}  {res}")
+    print("\nO QUE ENTRA EM CENA (conferir com a letra — tirar o que não é desta história):")
+    for grupo, cont in inventario(json.loads((d / "roteiro.json").read_text(encoding="utf-8"))).items():
+        print(f"  {grupo}: " + ", ".join(f"{k} ({v})" for k, v in cont.most_common()))
     if piorou:
         print("\nPIOROU em relação às 3 anteriores (não pode — refazer antes do storyboard):")
         for p in piorou:

@@ -1,0 +1,1776 @@
+{
+  "schema": "1.1",
+  "id": "ep15-sopa-de-monstrinho-short",
+  "projeto": "fofolucos/ep15-sopa-de-monstrinho",
+  "title": "Sopa de Monstrinho! — Short",
+  "logline": "Clipe de \"Sopa de Monstrinho!\" — COMIDA ENGRAÇADA (alterna com as 'Dança do/da', 07/12): o NHOQUE vira cozinheiro, de chapéu e avental, e faz uma SOPA DE MONSTRINHO no caldeirão gigante — com minhoca de gelatina e olho de bala, tudo de mentirinha — e chama a turma pra provar. Refrão-desafio (o passo): 'sopa de monstrinho! mexe, mexe o caldeirão! rawr! uma colher na mão!' (a criança mexe o caldeirão com os dois braços e levanta a colher). Ponte = comandos (mexe pra direita, pro outro lado, sopra que tá quente, prova um bocado). Virada com piada: o ZUZU faz careta ('minhoca eu não vou comer!'), o Nhoque conta que é gelatina, o Zuzu prova, gosta, pede mais e mais… e lambe até o fundo do caldeirão. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 42.7333,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "FOFOLUCOS",
+      ""
+    ],
+    "logo_png": "/home/otavio/2d/library/brand/fofolucos/logo.png"
+  },
+  "cast": {
+    "gogo": {
+      "character": "gogo"
+    },
+    "mimi": {
+      "character": "mimi"
+    },
+    "cd": {
+      "character": "caldeirao"
+    },
+    "teco": {
+      "character": "teco"
+    },
+    "nhoque": {
+      "character": "nhoque"
+    },
+    "bilu": {
+      "character": "bilu"
+    },
+    "zuzu": {
+      "character": "zuzu"
+    },
+    "cd1": {
+      "character": "caldeirao"
+    },
+    "cd2": {
+      "character": "caldeirao"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "cd15": {
+      "character": "caldeirao"
+    },
+    "cd4": {
+      "character": "caldeirao"
+    },
+    "cd8": {
+      "character": "caldeirao"
+    },
+    "cd6": {
+      "character": "caldeirao"
+    },
+    "cd14": {
+      "character": "caldeirao"
+    }
+  },
+  "approval": {
+    "storyboard": false,
+    "final_render": false
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Sopa de monstrinho!",
+      "duration": 1.7667,
+      "description": "Sopa de monstrinho!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0,
+            "cozinheiro": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.717,
+              "style": "mexe_caldeirao"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.05,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "borbulha": 2.65
+              },
+              "ease": "linear",
+              "in": 1.677
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "fumaca": 1.41
+              },
+              "ease": "linear",
+              "in": 1.677
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "mexe": 1.94
+              },
+              "ease": "linear",
+              "in": 1.677
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "SOPA DE MONSTRINHO!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "flash_in": true,
+      "sing": []
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Mexe, mexe o caldeirão!",
+      "duration": 2.2,
+      "description": "Mexe, mexe o caldeirão!",
+      "background": "mon_jantar",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 2.15,
+              "style": "mexe_caldeirao"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd1": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.05,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "borbulha": 3.3
+              },
+              "ease": "linear",
+              "in": 2.11
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "fumaca": 1.76
+              },
+              "ease": "linear",
+              "in": 2.11
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "mexe": 2.42
+              },
+              "ease": "linear",
+              "in": 2.11
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.23,
+          "text": "MEXE, MEXE O CALDEIRÃO!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Sopa de monstrinho!",
+      "duration": 1.3333,
+      "description": "Sopa de monstrinho!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 1.333,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "cd2": {
+          "start": {
+            "x": 1300.0,
+            "y": 1000,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.05,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.5,
+              "pose": {
+                "respinga": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.1,
+              "pose": {
+                "respinga": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 1.273,
+              "pose": {
+                "borbulha": 2.0
+              },
+              "ease": "linear",
+              "in": 1.243
+            },
+            {
+              "t": 1.273,
+              "pose": {
+                "fumaca": 1.07
+              },
+              "ease": "linear",
+              "in": 1.243
+            },
+            {
+              "t": 1.273,
+              "pose": {
+                "mexe": 1.47
+              },
+              "ease": "linear",
+              "in": 1.243
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": -0.07,
+          "text": "MINHOCA DE GELATINA!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Rawr! Uma colher na mão!",
+      "duration": 2.2,
+      "description": "Rawr! Uma colher na mão!",
+      "background": "mon_jantar",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "colher"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.2,
+              "dur": 1.95
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "RAWR! UMA COLHER NA MÃO!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s05_refrao",
+      "title": "Sopa de monstrinho!",
+      "duration": 1.7667,
+      "description": "Sopa de monstrinho!",
+      "background": "mon_jantar",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.717,
+              "style": "mexe_caldeirao"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd4": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.05,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "borbulha": 2.65
+              },
+              "ease": "linear",
+              "in": 1.677
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "fumaca": 1.41
+              },
+              "ease": "linear",
+              "in": 1.677
+            },
+            {
+              "t": 1.707,
+              "pose": {
+                "mexe": 1.94
+              },
+              "ease": "linear",
+              "in": 1.677
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "SOPA DE MONSTRINHO!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s06_refrao",
+      "title": "Mexe, mexe o caldeirão!",
+      "duration": 1.3333,
+      "description": "Mexe, mexe o caldeirão!",
+      "background": "mon_jantar",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 1.333,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.283,
+              "style": "mexe_caldeirao"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "MEXE, MEXE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s07_refrao",
+      "title": "Sopa de monstrinho!",
+      "duration": 2.2,
+      "description": "Sopa de monstrinho!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "look_around",
+              "t": 0.0,
+              "dur": 0.9
+            },
+            {
+              "do": "lingua",
+              "t": 1.0,
+              "dur": 1.15
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd6": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.0,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "borbulha": 3.3
+              },
+              "ease": "linear",
+              "in": 2.11
+            },
+            {
+              "t": 2.14,
+              "pose": {
+                "fumaca": 1.76
+              },
+              "ease": "linear",
+              "in": 2.11
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "SOPA DE MONSTRINHO!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s08_refrao",
+      "title": "Rawr! Uma colher na mão!",
+      "duration": 1.7667,
+      "description": "Rawr! Uma colher na mão!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "cozinheiro": 1.0,
+            "holding": "colher"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.05,
+              "dur": 1.667
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "RAWR! UMA COLHER NA MÃO!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "E você? Mexe o caldeirão?",
+      "duration": 3.5333,
+      "description": "E você? Mexe o caldeirão?",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.533,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0,
+            "cozinheiro": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 1.183
+            },
+            {
+              "do": "dance",
+              "t": 1.333,
+              "dur": 2.15,
+              "style": "mexe_caldeirao"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd8": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 1.0,
+                "minhoca": 1.0,
+                "olho": 1.0,
+                "respinga": 0.0,
+                "mexe": 0.05,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.473,
+              "pose": {
+                "borbulha": 5.3
+              },
+              "ease": "linear",
+              "in": 3.443
+            },
+            {
+              "t": 3.473,
+              "pose": {
+                "fumaca": 2.83
+              },
+              "ease": "linear",
+              "in": 3.443
+            },
+            {
+              "t": 3.473,
+              "pose": {
+                "mexe": 3.89
+              },
+              "ease": "linear",
+              "in": 3.443
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E VOCÊ? MEXE O CALDEIRÃO?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_esq",
+        "dur": 0.4
+      },
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s10_final",
+      "title": "Dá um joinha!",
+      "duration": 2.1667,
+      "description": "Dá um joinha!",
+      "background": "mon_jantar",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.167,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 2.017
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 3.5333,
+      "description": "Chama o papai e a mamãe",
+      "background": "mon_jantar",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.533,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1170.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 3.283
+            }
+          ]
+        },
+        "bilu": {
+          "start": {
+            "x": 1440.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.3,
+              "dur": 3.183
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s12_final",
+      "title": "Pra se inscrever no canal! Rawr!",
+      "duration": 3.047,
+      "description": "Pra se inscrever no canal! Rawr!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.047,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.797
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 420,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 1.5,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.8,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s13_final",
+      "title": "Pra se inscrever no canal! Rawr!",
+      "duration": 2.6863,
+      "description": "Pra se inscrever no canal! Rawr!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.686,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.713,
+              "dur": 1.923
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.71,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s14_final",
+      "title": "Fofolucos! Tchau! Rawr!",
+      "duration": 3.6667,
+      "description": "Fofolucos! Tchau! Rawr!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.667,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1115.0,
+            "y": 960,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.1,
+              "dur": 3.517
+            }
+          ]
+        },
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.88,
+            "cozinheiro": 1.0,
+            "holding": "colher"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.337,
+              "dur": 2.28
+            }
+          ]
+        },
+        "mimi": {
+          "start": {
+            "x": 1485.0,
+            "y": 960,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.2,
+              "dur": 3.417
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "FOFOLUCOS! TCHAU!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "zoom",
+        "dur": 0.4
+      },
+      "sing": []
+    },
+    {
+      "id": "s15_final",
+      "title": "o caldeirão vazio e a turma feliz",
+      "duration": 2.47,
+      "description": "",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.47,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 2,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "lingua",
+              "t": 0.1,
+              "dur": 2.32
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd14": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 0.6,
+                "minhoca": 0.0,
+                "olho": 0.0,
+                "respinga": 0.0,
+                "mexe": 0.0,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.73,
+              "pose": {
+                "cheio": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.41,
+              "pose": {
+                "borbulha": 3.71
+              },
+              "ease": "linear",
+              "in": 2.38
+            },
+            {
+              "t": 2.41,
+              "pose": {
+                "fumaca": 1.98
+              },
+              "ease": "linear",
+              "in": 2.38
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "LAMBEU ATÉ O FUNDO!",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s16_final",
+      "title": "o caldeirão vazio e a turma feliz",
+      "duration": 2.1967,
+      "description": "",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.197,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "surprised",
+            "z": 2,
+            "depth": 1.0,
+            "cozinheiro": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "shock_reaction",
+              "t": 0.1,
+              "dur": 1.0
+            },
+            {
+              "do": "laugh",
+              "t": 1.15,
+              "dur": 0.997
+            }
+          ]
+        }
+      },
+      "props": {
+        "cd15": {
+          "start": {
+            "x": 1300.0,
+            "y": 1020,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.36
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cheio": 0.0,
+                "minhoca": 0.0,
+                "olho": 0.0,
+                "respinga": 0.0,
+                "mexe": 0.0,
+                "borbulha": 0.0,
+                "fumaca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.137,
+              "pose": {
+                "borbulha": 3.3
+              },
+              "ease": "linear",
+              "in": 2.107
+            },
+            {
+              "t": 2.137,
+              "pose": {
+                "fumaca": 1.76
+              },
+              "ease": "linear",
+              "in": 2.107
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "ACABOU A SOPA!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s17_final",
+      "title": "Fofolucos! Tchau! Rawr!",
+      "duration": 2.433,
+      "description": "Fofolucos! Tchau! Rawr!",
+      "background": "mon_jantar",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.433,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1115.0,
+            "y": 960,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.1,
+              "dur": 2.283
+            }
+          ]
+        },
+        "gogo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.88
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 1.403,
+              "dur": 0.98
+            }
+          ]
+        },
+        "zuzu": {
+          "start": {
+            "x": 1485.0,
+            "y": 960,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 2,
+            "depth": 0.72
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.2,
+              "dur": 2.183
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "FOFOLUCOS! TCHAU!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    },
+    {
+      "id": "s18_final",
+      "title": "Fofolucos! Tchau! Rawr!",
+      "duration": 2.4336,
+      "description": "Fofolucos! Tchau! Rawr!",
+      "background": "mon_cozinha",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.434,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "nhoque": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "cozinheiro": 1.0,
+            "holding": "colher"
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.1,
+              "dur": 2.284
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    }
+  ]
+}

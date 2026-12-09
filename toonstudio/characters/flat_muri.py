@@ -111,8 +111,8 @@ class FlatMuri(Character):
                 "foot_f_x": 16.0, "foot_f_y": 0.0, "foot_f_bend": 0.0, "foot_f_rot": 0.0,
                 "mouth": "X", "smile": 0.8, "brow_y": 0.2, "blush": 1.0, "stars": 0.0, "speed": 0.0,
                 "holding": "", "holding_f": "", "wing_phase": 0.0, "bank": 0.0, "dangle": 0.0, "hair_bounce": 0.0,
-                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
-                "despenteado": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
+                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "cozinheiro": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
+                "despenteado": 0.0, "melado": 0.0, "frio": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
                 "boca_o": 0.0,
             })
 
@@ -399,6 +399,17 @@ class FlatMuri(Character):
             self._shape(k, [(base_l[0], base_l[1] - 4), (base_r[0], base_r[1] - 4), (base_r[0], base_r[1] + 22),
                             (base_l[0], base_l[1] + 22)], "#FFFFFF", smooth=False)
             self._shape(k, ellipse_pts(ponta[0], ponta[1], 22, 22, 0, 14), "#FFFFFF")
+        fr_ = P.get("frio", 0.0)
+        if fr_ > 0.05:                       # Laurinha 40 "CONGELOU!": montinho de NEVE no alto da cabeça + gotinhas de gelo
+            sc_ = min(1.0, fr_)
+            neve = [rot((C[0] + dx * r * sc_, C[1] - r * 0.86 + dy * r * sc_), ht, C) for dx, dy in
+                    ((-0.62, 0.1), (-0.55, -0.12), (-0.3, -0.26), (-0.05, -0.2), (0.18, -0.32), (0.45, -0.18), (0.62, 0.08),
+                     (0.3, 0.16), (0.0, 0.1), (-0.3, 0.17))]
+            self._shape(k, neve, "#FFFFFF", line="#8DB8E8")
+            for dx in (-0.4, -0.05, 0.32):   # pinguinhos de gelo escorrendo da neve
+                q0 = rot((C[0] + dx * r, C[1] - r * 0.74), ht, C)
+                self._shape(k, [(q0[0] - 9 * sc_, q0[1]), (q0[0] + 9 * sc_, q0[1]), (q0[0], q0[1] + 30 * sc_)], "#CFEFFF",
+                            line="#8DB8E8", smooth=False)
         if L.extra.get("flor"):              # florzinha no lugar do laço (mamãe)
             q = rot((C[0] - 56 * f + f * s * 30, C[1] - r * 0.78), ht, C)
             for j in range(5):
@@ -417,7 +428,12 @@ class FlatMuri(Character):
                     k.shape(ellipse_pts(q[0], q[1], (22 + 26 * bo) * c, 20 + 22 * bo, 0, 18), fill=_rgba(L.cheek, 0.95), line=0)
                     k.shape(ellipse_pts(q[0] - 8 * c, q[1] - 10, 7 * bo, 5 * bo, -0.5, 10), fill=_rgba("#FFFFFF", 0.7), line=0)
                 else:
-                    k.shape(ellipse_pts(q[0], q[1], 22 * c, 20, 0, 16), fill=_rgba(L.cheek, 0.85 * P.get("blush", 1.0)), line=0)
+                    cor_b = L.cheek
+                    if P.get("frio", 0.0) > 0.05:     # frio: a bochecha fica AZULADA
+                        t_ = min(1.0, P["frio"])
+                        c1, c2 = L.cheek.lstrip("#"), "8FC8FF"
+                        cor_b = "#" + "".join(f"{round(int(c1[i:i + 2], 16) * (1 - t_) + int(c2[i:i + 2], 16) * t_):02X}" for i in (0, 2, 4))
+                    k.shape(ellipse_pts(q[0], q[1], 22 * c, 20, 0, 16), fill=_rgba(cor_b, 0.85 * P.get("blush", 1.0)), line=0)
         for side in (-1, 1):
             e = _olho(v, C[0], r, side)
             if e:
@@ -490,11 +506,31 @@ class FlatMuri(Character):
             for dx, dy, R_ in ((-30, 46, 13), (26, 50, 11), (-6, 60, 9), (40, 38, 7)):
                 q = rot((nx_ + dx, C[1] + dy), ht, C)
                 k.shape(ellipse_pts(q[0], q[1], R_ * ch, R_ * 0.8 * ch, 0.3, 14), fill=_rgba("#6B3A1E"), line=0)
+        if P.get("melado", 0) > 0.05:        # Laurinha 40: MELADO de suco de picolé de morango (manchas + pingos escorrendo)
+            self._melado(k, P["melado"], C, r, ht)
         if P.get("bigode", 0) > 0.5:          # bigodinho de leite
             m = rot((nx_, C[1] + 40), ht, C)
             pts = [(m[0] - 34, m[1] + 4), (m[0] - 20, m[1] - 8), (m[0], m[1] - 4), (m[0] + 20, m[1] - 8), (m[0] + 34, m[1] + 4),
                    (m[0] + 18, m[1] + 10), (m[0], m[1] + 6), (m[0] - 18, m[1] + 10)]
             self._shape(k, pts, "#FFFFFF", line="#C9D6E0")
+
+    def _melado(self, k: Ink, t: float, C, r: float, ht: float):
+        """Suco de morango na cabeça: manchas cor-de-rosa com pingos compridos escorrendo (nunca em cima dos olhos)."""
+        for j, (dx, dy, R, gota) in enumerate(((-0.35, -0.8, 36, 0.0), (0.42, -0.72, 30, 0.0), (0.88, 0.05, 20, 46),
+                                               (-0.86, 0.15, 22, 52), (0.05, -0.95, 22, 0.0), (-0.5, 0.7, 16, 30))):
+            if t <= j * 0.12:
+                continue
+            sc = min(1.0, (t - j * 0.12) / 0.3)
+            q = rot((C[0] + dx * r, C[1] + dy * r), ht, C)
+            pts = [(q[0] + math.cos(a) * R * sc * (1 + 0.22 * math.sin(4 * a + j)),
+                    q[1] + math.sin(a) * R * sc * (1 + 0.22 * math.sin(4 * a + j))) for a in (i * 2 * math.pi / 21 for i in range(21))]
+            k.shape(pts, fill=_rgba("#F2577A", 0.92), line=0)
+            k.shape(ellipse_pts(q[0] - R * 0.3 * sc, q[1] - R * 0.3 * sc, R * 0.22 * sc, R * 0.14 * sc, -0.5, 10),
+                    fill=_rgba("#FFFFFF", 0.6), line=0)
+            if gota:                          # o pingo escorrendo para baixo
+                g = gota * sc
+                k.shape([(q[0] - 7 * sc, q[1]), (q[0] + 7 * sc, q[1]), (q[0] + 6 * sc, q[1] + g),
+                         (q[0], q[1] + g + 10 * sc), (q[0] - 6 * sc, q[1] + g)], fill=_rgba("#F2577A", 0.92), line=0)
 
     def _tinta(self, k: Ink, t: float, C, r: float, ht: float):
         """Manchas de tinta na cabeça (topo, lateral e queixo; nunca em cima dos olhos). t 0→1 = quanto sujou."""

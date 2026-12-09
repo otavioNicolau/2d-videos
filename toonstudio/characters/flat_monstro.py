@@ -133,7 +133,19 @@ class FlatMonstro(FlatMuri):
                 pts.append((cc[0] + math.cos(a_) * rr, cc[1] + math.sin(a_) * rr * 0.92))
             self._shape(ink, pts, L.extra["pelagem"], smooth=False)
             self._blob(ink, cc[0] - rb * 0.25, cc[1] - rb * 0.3, rb * 0.35, rb * 0.22, "#FFFFFF", alpha=0.25 * est)
+        if P.get("cozinheiro", 0.0) >= 0.5 and not v.back:     # Fofolucos 15: AVENTAL de cozinheiro (antes da cabeça)
+            av = [T(p) for p in ((-40, -70), (40, -70), (46, 4), (-46, 4))]
+            self._shape(ink, av, "#FFFFFF", smooth=False)
+            bq = T((f * s * 6, -24))
+            self._blob(ink, bq[0], bq[1], 16, 12, "#FF6B6B")                      # bolsinho vermelho
         self._head(ink, P, C, hv, ht)
+        if P.get("cozinheiro", 0.0) >= 0.5:                      # CHAPÉU de cozinheiro (por cima, no alto da cabeça)
+            topo = rot((C[0], C[1] - R_CAB * 0.82), ht, C)
+            faixa = [rot((C[0] + x, C[1] - R_CAB * 0.82 + y), ht, C) for x, y in ((-70, 0), (70, 0), (66, -40), (-66, -40))]
+            self._shape(ink, faixa, "#F2F2F2", smooth=False)
+            for dx, dy, rr in ((-50, -80, 48), (0, -100, 56), (50, -80, 48), (-25, -125, 40), (25, -125, 40)):
+                q = rot((C[0] + dx, C[1] - R_CAB * 0.82 + dy), ht, C)
+                self._blob(ink, q[0], q[1], rr, rr * 0.9, "#FFFFFF")
         lam = P.get("lama", 0.0)
         if lam > 0.01:                                      # Fofolucos 10: manchas de LAMA (somem com o banho)
             for dx, dy, rx, ry in ((-30, -40, 22, 16), (36, -66, 16, 12), (14, -8, 18, 12), (-44, -78, 12, 9)):

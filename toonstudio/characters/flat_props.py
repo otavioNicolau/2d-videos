@@ -128,6 +128,19 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         for j in range(6):
             yy = -62 + j * 12
             ln(k, Q([(10, yy), (26, yy)]), PAL["pente"], w=LINE * 0.9)
+    elif name == "minhoca_gelatina":                          # Fofolucos 15: minhoca de gelatina (de mentirinha) pendurada
+        pts = [q(6 * math.sin(j * 0.9) * (1 + j * 0.1), -10 - j * 9) for j in range(10)]
+        for j in range(len(pts) - 1):
+            ln(k, [pts[j], pts[j + 1]], ("#7CE06A", "#FF8FC8")[j // 5], w=LINE * 3.2)
+        x, y = pts[-1]
+        k.dot(x - 4, y - 2, 3.5, _rgba("#1F1F1F")); k.dot(x + 4, y - 2, 3.5, _rgba("#1F1F1F"))
+    elif name == "olho_bala":                                 # Fofolucos 15: bala de olho (de mentirinha)
+        x, y = q(0, -32)
+        r = 22 * S
+        shape(k, ellipse_pts(x, y, r, r, 0, 24), "#FFFFFF", line="#C9D6E0")
+        shape(k, ellipse_pts(x + r * 0.15, y, r * 0.5, r * 0.5, 0, 20), "#46B4FF", line=None)
+        shape(k, ellipse_pts(x + r * 0.2, y, r * 0.25, r * 0.25, 0, 14), "#1F1F1F", line=None)
+        shape(k, ellipse_pts(x - r * 0.05, y - r * 0.2, r * 0.12, r * 0.1, 0, 10), "#FFFFFF", line=None)
     elif name == "colher":                                    # 35 Banda da Turminha: colher de pau (baqueta da panela)
         ln(k, Q([(0, 18), (0, -70)]), "#B9803F", w=LINE * 2.2)
         shape(k, ellipse_pts(*q(0, -86), 16 * S, 24 * S, 0, 18), "#D39A55", line="#8E5E33")
@@ -256,6 +269,20 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         shape(k, Q([(-40, -48), (40, -48), (40, -34), (-40, -34)]), "#FFD23F", line="#C99A1A", smooth=False)
         for sx in (-1, 1):
             shape(k, ellipse_pts(*q(sx * 18, -88), 18 * S, 11 * S, 0, 14), "#FFD23F", line="#C99A1A")
+    elif name in ("picole", "palito_melado"):               # Laurinha 40: PICOLÉ DE MORANGO no palito / só o palito melado
+        def q(px, py, _q=q):                                  # 3/4 do tamanho: na mão ele não cobre a carinha
+            return _q(px * 0.75, py * 0.75)
+
+        def Q(pts):
+            return [q(*p) for p in pts]
+        box(k, *q(-7, -36), *q(7, 26), "#E8C27A", line="#B98A3E", r=5)
+        if name == "picole":
+            shape(k, Q([(-30, -130), (-22, -142), (22, -142), (30, -130), (30, -30), (-30, -30)]), "#FF6F91", line="#C93D62")
+            shape(k, Q([(-30, -130), (-22, -142), (22, -142), (30, -130), (30, -110), (-30, -110)]), "#FFB3C6", line="#C93D62")
+            for dx, dy in ((-12, -80), (10, -64), (-4, -50)):              # sementinhas de morango
+                k.dot(*q(dx, dy), 2.4 * S, _rgba("#FFE3EA"))
+        else:
+            shape(k, Q([(-9, -40), (9, -40), (8, -26), (2, -12), (-2, -26)]), "#F2577A", line="#C93D62")   # um pingo de suco
     elif name == "sininho":                                 # Fofolucos 12: sininho dourado de Natal (plim, plim!)
         shape(k, Q([(-30, -14), (-24, -50), (-12, -72), (12, -72), (24, -50), (30, -14), (36, -4), (-36, -4)]), "#FFC83D",
               line="#C99A1A")
@@ -2083,6 +2110,159 @@ class Aquario(_Prop):
 
 
 PROPS.update({"aquario": Aquario})
+
+
+class Presente(_Prop):
+    """PRESENTE GRANDE da vovó escondido no jardim (Laurinha 40 "Quente ou Frio?"): caixa azul com fita amarela e laço.
+    `abre` 0→1 a tampa pula pra cima e cai de lado · `picole` 0→1 o PICOLÉ DE MORANGO (com carinha) sobe de dentro ·
+    `derrete` 0→1 o picolé derrete (encolhe, pinga, a carinha se assusta) e a caixa vira SUCO (transborda pelas bordas) ·
+    `espirra` 0→1 o suco espirra pra cima · `brilho` 0→1 estrelinhas em volta (achou!) · `fase` contínua (brilho/suco).
+    Origem = meio de baixo da caixa (no chão)."""
+
+    def __init__(self):
+        super().__init__("presente", "Presente", (1100, 1200), (550, 1120), 320,
+                         {"abre": 0.0, "picole": 0.0, "derrete": 0.0, "espirra": 0.0, "brilho": 0.0, "fase": 0.0})
+
+    def paint(self, k, P):
+        azul, azul2, fita, fita2 = "#3C8BF0", "#2F6FCC", "#FFD23F", "#C99A1A"
+        rosa, rosa2 = "#F2577A", "#C93D62"
+        W2, TOP = 180, -300
+        ab = max(0.0, min(1.0, P["abre"]))
+        dr = max(0.0, min(1.0, P["derrete"]))
+        fs = P["fase"]
+        pc = max(0.0, min(1.0, P["picole"]))
+        if pc > 0.01 and dr < 0.98:                                          # o picolé (atrás da frente da caixa)
+            alt = 330 * (1 - 0.85 * dr)
+            base = TOP + 150 - 250 * pc + 200 * dr
+            box(k, -14, base, 14, base + 230, "#E8C27A", line="#B98A3E", r=6)    # o palito entra na caixa
+            topo = base - alt
+            pts = [(-70, base), (-70, topo + 40), (-55, topo + 8), (0, topo - 4), (55, topo + 8), (70, topo + 40), (70, base)]
+            shape(k, pts, "#FF6F91", line=rosa2)
+            if dr > 0.05:                                                    # derretendo: escorre pelos lados
+                for sx, L_ in ((-1, 0.5), (1, 0.75)):
+                    yb = topo + 60
+                    shape(k, [(sx * 70, yb), (sx * 70, yb + 70 * L_ * (1 + dr)), (sx * 62, yb + 90 * L_ * (1 + dr)),
+                              (sx * 54, yb + 70 * L_ * (1 + dr)), (sx * 54, yb)], "#FF6F91", line=rosa2)
+            if dr < 0.2:
+                shape(k, [(-70, topo + 70), (-62, topo + 18), (0, topo + 4), (62, topo + 18), (70, topo + 70)], "#FFB3C6", line=rosa2)
+            for dx, dy in ((-34, 0.55), (30, 0.7), (-10, 0.85)):              # sementinhas
+                k.dot(dx, base - alt * dy + 40, 5, _rgba("#FFE3EA"))
+            if alt > 120:                                                     # carinha (feliz → assustada quando derrete)
+                ey = base - alt * 0.45
+                for sx in (-1, 1):
+                    k.dot(sx * 24, ey, 9, _rgba("#534946"))
+                    k.dot(sx * 24 + 3, ey - 3, 3, _rgba("#FFFFFF"))
+                if dr < 0.15:
+                    ln(k, [(-16, ey + 26), (0, ey + 36), (16, ey + 26)], "#534946", w=LINE * 0.9)
+                else:
+                    shape(k, ellipse_pts(0, ey + 32, 11, 14, 0, 14), "#7A2E3E", line="#534946")
+            for j in range(3 if dr > 0.05 else 0):                            # pingos caindo do picolé
+                fase_ = (fs * 1.3 + j / 3) % 1.0
+                x = (-50, 8, 52)[j]
+                y = topo + 60 + (base - topo) * fase_
+                shape(k, [(x - 8, y), (x + 8, y), (x, y + 22)], rosa, line=rosa2, smooth=False)
+        box(k, -W2, TOP, W2, 0, azul, line=azul2, r=12)                       # a caixa
+        shape(k, [(-W2 + 20, TOP + 30), (-W2 + 60, TOP + 30), (-W2 + 60, -40), (-W2 + 20, -40)], "#5AA2F5", line=None, smooth=False,
+              alpha=0.7)
+        box(k, -26, TOP, 26, 0, fita, line=fita2, r=4)
+        if dr > 0.45:                                                         # virou SUCO: a caixa cheia de suco de morango
+            cheio = min(1.0, (dr - 0.45) / 0.4)
+            shape(k, ellipse_pts(0, TOP + 4, (W2 - 8) * (0.5 + 0.5 * cheio), 26, 0, 30), rosa, line=rosa2)
+            shape(k, ellipse_pts(-50 + 20 * math.sin(fs * 6), TOP + 2, 26, 6, 0, 12), "#FF9DB4", line=None)
+            for j, (x, L_) in enumerate(((-140, 150), (-60, 90), (80, 200), (150, 120))):   # escorrendo pela caixa
+                Lj = L_ * cheio
+                if Lj > 10:
+                    shape(k, [(x - 16, TOP), (x + 16, TOP), (x + 13, TOP + Lj), (x, TOP + Lj + 18), (x - 13, TOP + Lj)], rosa,
+                          line=rosa2)
+        # a tampa: em cima da caixa; abrindo, pula pra cima e tomba pro lado
+        k.c.save()
+        dx_, dy_ = 260 * ab, -280 * math.sin(math.pi * min(1.0, ab * 1.2)) * (1 - 0.5 * ab) + 230 * max(0.0, ab - 0.6) / 0.4
+        k.c.translate(dx_, dy_)
+        k.c.rotate(60 * ab, W2, TOP)
+        box(k, -W2 - 18, TOP - 54, W2 + 18, TOP + 6, azul, line=azul2, r=12)
+        box(k, -26, TOP - 54, 26, TOP + 6, fita, line=fita2, r=4)
+        for sx in (-1, 1):                                                    # o laço
+            shape(k, ellipse_pts(sx * 52, TOP - 86, 54, 34, sx * 0.35, 20), fita, line=fita2)
+        shape(k, ellipse_pts(0, TOP - 70, 22, 22, 0, 14), fita, line=fita2)
+        k.c.restore()
+        ep = max(0.0, min(1.0, P["espirra"]))
+        if 0.02 < ep < 0.99:                                                  # o suco espirra pra cima
+            for j in range(8):
+                a = math.pi * (0.1 + 0.8 * j / 7)
+                d = 60 + 420 * ep
+                x, y = -math.cos(a) * d * 0.9, TOP - math.sin(a) * d + 300 * ep * ep
+                shape(k, ellipse_pts(x, y, 20 * (1.1 - ep), 26 * (1.1 - ep), 0, 12), rosa, line=rosa2, alpha=1 - 0.4 * ep)
+        br = max(0.0, min(1.0, P["brilho"]))
+        if br > 0.02:                                                         # estrelinhas: ACHOU!
+            for j in range(6):
+                a = j * math.pi / 3 + fs * 0.8
+                r = 300 + 30 * math.sin(fs * 5 + j)
+                _estrela(k, math.cos(a) * r, TOP * 0.5 + math.sin(a) * r * 0.75, (26 + 10 * math.sin(fs * 7 + j)) * br, "#FFE14D")
+
+
+class Caldeirao(_Prop):
+    """CALDEIRÃO de sopa do Nhoque cozinheiro (Fofolucos 15 "Sopa de Monstrinho!"), chapado SEM contorno (bíblia dos
+    Fofolucos): panelão roxo-escuro de pezinhos, SOPA VERDE-LIMÃO borbulhando, fumacinha subindo, MINHOCA DE GELATINA
+    saindo da sopa e OLHO DE BALA boiando (de mentirinha) e a COLHER DE PAU mexendo.
+    `borbulha`/`fumaca` fases · `mexe` fase da colher rodando (0 = parada) · `cheio` nível da sopa (0 = lambeu até o fundo)
+    · `minhoca`/`olho` 0/1 · `respinga` 0→1 respingos pra cima. Origem = meio de baixo (os pezinhos)."""
+
+    def __init__(self):
+        super().__init__("caldeirao", "Caldeirão", (1200, 1000), (600, 960), 480,
+                         {"borbulha": 0.0, "fumaca": 0.0, "mexe": 0.0, "cheio": 1.0, "minhoca": 1.0, "olho": 1.0, "respinga": 0.0})
+
+    def paint(self, k, P):
+        roxo, roxo2, borda = "#4B2C7A", "#3A2061", "#6A44A8"
+        sopa, sopa2 = "#9BE34A", "#7CCB2F"
+        for sx in (-1, 1):                                                       # pezinhos
+            shape(k, ellipse_pts(sx * 220, -20, 55, 30, 0, 16), roxo2, line=None)
+        shape(k, ellipse_pts(0, -260, 360, 250, 0, 48), roxo, line=None)          # barriga do caldeirão
+        shape(k, ellipse_pts(-150, -330, 70, 120, -0.3, 20), "#5E3A94", line=None, alpha=0.8)   # brilho
+        cy = -470                                                                 # boca
+        shape(k, ellipse_pts(0, cy, 330, 70, 0, 40), borda, line=None)
+        ch = max(0.0, min(1.0, P["cheio"]))
+        if ch > 0.02:
+            shape(k, ellipse_pts(0, cy + 8, 300 * (0.6 + 0.4 * ch), 52 * (0.6 + 0.4 * ch), 0, 40), sopa, line=None)
+            fb = P["borbulha"]
+            for j in range(6):                                                    # bolhas da sopa
+                fase = (fb + j * 0.17) % 1.0
+                x = -200 + j * 80
+                rr = 10 + 18 * math.sin(math.pi * fase)
+                shape(k, ellipse_pts(x, cy + 4 - 8 * fase, rr, rr * 0.8, 0, 12), sopa2 if j % 2 else "#B8F070", line=None)
+            if P["olho"] > 0.5:                                                   # olho de bala boiando
+                ox = 120 + 20 * math.sin(fb * 2 * math.pi)
+                shape(k, ellipse_pts(ox, cy - 10, 34, 34, 0, 20), "#FFFFFF", line=None)
+                shape(k, ellipse_pts(ox + 6, cy - 10, 17, 17, 0, 16), "#46B4FF", line=None)
+                shape(k, ellipse_pts(ox + 8, cy - 10, 8, 8, 0, 12), "#1F1F1F", line=None)
+            if P["minhoca"] > 0.5:                                                # minhoca de gelatina saindo da sopa
+                pts = [(-120 + 14 * math.sin(j * 0.8 + fb * 6), cy - 10 - j * 16) for j in range(9)]
+                for j in range(len(pts) - 1):
+                    ln(k, [pts[j], pts[j + 1]], ("#FF8FC8", "#7CE06A")[j // 4 % 2], w=26)
+                x, y = pts[-1]
+                k.dot(x - 6, y - 2, 5, _rgba("#1F1F1F")); k.dot(x + 6, y - 2, 5, _rgba("#1F1F1F"))
+        else:
+            shape(k, ellipse_pts(0, cy + 8, 290, 48, 0, 40), roxo2, line=None)   # vazio: o fundo escuro
+        m = P["mexe"]
+        if m > 0.01:                                                              # a colher de pau rodando
+            a = m * 2 * math.pi
+            px, py = 150 * math.cos(a), cy + 18 * math.sin(a)
+            ln(k, [(px, py + 10), (px * 0.6 + 40, cy - 330)], "#B9803F", w=24)
+        fm = P["fumaca"]
+        for j in range(3):                                                        # fumacinha
+            fase = (fm + j / 3) % 1.0
+            x = -120 + j * 120 + 30 * math.sin(fase * 6)
+            y = cy - 80 - 260 * fase
+            shape(k, ellipse_pts(x, y, 50 + 40 * fase, 40 + 30 * fase, 0, 18), "#FFFFFF", line=None, alpha=0.55 * (1 - fase))
+        rp = max(0.0, min(1.0, P["respinga"]))
+        if rp > 0.02:
+            for j in range(7):
+                a = math.pi * (0.15 + 0.7 * j / 6)
+                d = 80 + 260 * rp
+                shape(k, ellipse_pts(-math.cos(a) * d, cy - math.sin(a) * d, 18 * (1.1 - rp), 22 * (1.1 - rp), 0, 12),
+                      sopa, line=None, alpha=1 - 0.5 * rp)
+
+
+PROPS.update({"caldeirao": Caldeirao})
 
 
 # ───────────────────────── 15 Bolha de Sabão ─────────────────────────
@@ -4939,7 +5119,7 @@ class FilhoteCanguru(_Prop):
             shape(k, ellipse_pts(m[0], m[1], 17, 15, 0, 12), cor, line=esc)
 
 
-PROPS.update({"canguru": Canguru, "filhote_canguru": FilhoteCanguru})
+PROPS.update({"canguru": Canguru, "presente": Presente, "filhote_canguru": FilhoteCanguru})
 
 
 class CarroPamonha(_Prop):

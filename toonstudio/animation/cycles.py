@@ -335,6 +335,37 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
         (1.5, {"hand_n_x": 40, "hand_n_y": -70, "hand_f_x": 90, "hand_f_y": -66, "rot": 0.0, "body_x": 0, "body_y": 12,
                "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
     ]),
+    # Laurinha 40 "Quente ou Frio?": ABANA, ABANA, ABANOU! — que calor! as DUAS mãozinhas abertas ao lado do rosto abanando
+    # (as mãos ficam FORA do contorno da cabeça — dentro dele a cabeça cobre a mão e só sobra um "V" de bracinhos)
+    # depressa (duas abanadas por batida), o corpo balança de um lado pro outro e o joelho dobra — pés no chão (movimento B)
+    "abana": (2, [
+        (0.0, {"hand_n_x": -180, "hand_n_y": -140, "hand_n_bend": 0.3, "paw_n": 3, "hand_f_x": 125, "hand_f_y": -145,
+               "hand_f_bend": -0.2, "paw_f": 3, "rot": -0.06, "body_x": -8, "body_y": 6, "head_tilt": 0.07,
+               "foot_n_bend": 0.3, "foot_f_bend": 0.15}),
+        (0.25, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
+        (0.5, {"hand_n_x": -180, "hand_n_y": -140, "hand_n_bend": 0.3, "hand_f_x": 180, "hand_f_y": -140, "hand_f_bend": -0.3,
+               "rot": 0.0, "body_x": 0, "body_y": 12, "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+        (0.75, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
+        (1.0, {"hand_n_x": -180, "hand_n_y": -140, "hand_n_bend": 0.3, "hand_f_x": 180, "hand_f_y": -140, "hand_f_bend": -0.3,
+               "rot": 0.06, "body_x": 8, "body_y": 6, "head_tilt": -0.07, "foot_n_bend": 0.15, "foot_f_bend": 0.3}),
+        (1.25, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
+        (1.5, {"hand_n_x": -180, "hand_n_y": -140, "hand_n_bend": 0.3, "hand_f_x": 180, "hand_f_y": -140, "hand_f_bend": -0.3,
+               "rot": 0.0, "body_x": 0, "body_y": 12, "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+        (1.75, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
+    ]),
+    # Fofolucos 15 "Sopa de Monstrinho!": MEXE, MEXE O CALDEIRÃO — as duas mãos juntas na frente da barriga fazendo
+    # um círculo (a colher grande rodando), o corpo acompanha de leve e o joelho dobra no ritmo
+    "mexe_caldeirao": (2, [
+        (0.0, {"hand_n_x": -20, "hand_n_y": 40, "hand_n_bend": 0.7, "paw_n": 1, "hand_f_x": 30, "hand_f_y": 45,
+               "hand_f_bend": -0.7, "paw_f": 1, "rot": -0.04, "body_x": -6, "body_y": 6, "head_tilt": 0.06,
+               "foot_n_bend": 0.3, "foot_f_bend": 0.2}),
+        (0.5, {"hand_n_x": 40, "hand_n_y": 20, "hand_f_x": 90, "hand_f_y": 25, "rot": 0.0, "body_x": 0, "body_y": 10,
+               "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+        (1.0, {"hand_n_x": 90, "hand_n_y": 40, "hand_f_x": 140, "hand_f_y": 45, "rot": 0.04, "body_x": 6, "body_y": 6,
+               "head_tilt": -0.06, "foot_n_bend": 0.2, "foot_f_bend": 0.3}),
+        (1.5, {"hand_n_x": 40, "hand_n_y": 65, "hand_f_x": 90, "hand_f_y": 70, "rot": 0.0, "body_x": 0, "body_y": 12,
+               "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+    ]),
     # marcha: joelho alto alternado, braços em oposição
     "marcha": (2, [
         (0.0, {"foot_n_y": -55, "foot_n_x": 25, "foot_n_bend": 0.9, "foot_f_y": 0, "foot_f_bend": 0.05, "body_y": -3,
