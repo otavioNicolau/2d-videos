@@ -99,7 +99,9 @@ class FlatMonstro(FlatMuri):
             tip = pts[-1]
             for dx, dy, rr in ((-9, 4, 13), (9, 4, 13), (0, -9, 14), (0, 3, 15)):        # pompom peludinho
                 self._blob(ink, tip[0] + dx, tip[1] + dy, rr, rr, L.extra["cauda"])
-        self._arm(ink, P, "f", T((lerp(42 * f, 10 * f, s), -64)), f, behind=True)
+        frente = P.get("maos_frente", 0.0) >= 0.5 or P.get("lencol", 0.0) >= 0.98   # Fofolucos 16: as DUAS mãos na frente (esconde o rostinho; mangas do lençol)
+        if not frente:
+            self._arm(ink, P, "f", T((lerp(42 * f, 10 * f, s), -64)), f, behind=True)
         self._leg(ink, P, "f", T((lerp(22 * f, 8 * f, s), -4)), f, s, 0.0, behind=True)
         self._leg(ink, P, "n", T((lerp(-22 * f, -6 * f, s), -2)), f, s, 0.0, behind=False)
         # corpinho (gota arredondada) + barriguinha clara
@@ -138,6 +140,7 @@ class FlatMonstro(FlatMuri):
             self._shape(ink, av, "#FFFFFF", smooth=False)
             bq = T((f * s * 6, -24))
             self._blob(ink, bq[0], bq[1], 16, 12, "#FF6B6B")                      # bolsinho vermelho
+        self._barra_lencol = (T((-92, 44)), T((92, 44)))          # Fofolucos 16: a barra do lençol, acima dos pés
         self._head(ink, P, C, hv, ht)
         if P.get("cozinheiro", 0.0) >= 0.5:                      # CHAPÉU de cozinheiro (por cima, no alto da cabeça)
             topo = rot((C[0], C[1] - R_CAB * 0.82), ht, C)
@@ -190,12 +193,54 @@ class FlatMonstro(FlatMuri):
                 q = T((side * 50, -30))
                 self._line(ink, [q, (q[0] + side * 22, q[1] + 26)], "#F4F1E6", w=12)
         self._arm(ink, P, "n", T((lerp(-42 * f, -8 * f, s), -64)), f, behind=False)
+        if frente:
+            self._arm(ink, P, "f", T((lerp(42 * f, 10 * f, s), -64)), f, behind=False)
+        lc = P.get("lencol", 0.0)
+        if 0.02 < lc < 0.98:                                 # o lençol CAINDO por cima / VOANDO com o vento (sobe e vai pro lado)
+            self._lencol(ink, P, C, ht, lc)
+
+    LENCOL = "#F6F7FF"
+    LENCOL_SOMBRA = "#DCE1F2"
+    LENCOIS = (("#F6F7FF", "#DCE1F2", "#C9D0E8"), ("#C9E8FF", "#A6D2F5", "#8EC0EA"), ("#FFD9EA", "#F5B9D3", "#E8A2C2"))  # branco · azul · rosa
+
+    def _cores_lencol(self, P):
+        return self.LENCOIS[int(round(P.get("lencol_cor", 0.0))) % 3]
+
+    def _lencol(self, k: Ink, P, C, ht, lc=1.0):
+        """Fofolucos 16 (Dança do Fantasminha): o LENÇOL branco do varal cobrindo o monstrinho — cúpula sobre a cabeça,
+        caindo até acima dos pés, barra ondulada que balança. `lencol` 1 = vestido; entre 0 e 1 = no ar (sobe
+        (1-lc)·320 px e anda `lencol_vento`·380 px pro lado), para o "se cobriu" e o "o lençol foi pelo ar"."""
+        r = R_CAB * 1.1
+        hl, hr = self._barra_lencol
+        dx = (1 - lc) * P.get("lencol_vento", 0.0) * 380
+        dy = -(1 - lc) * 320
+        onda = P.get("hair_bounce", 0.0) * 0.7 + P.get("lencol_onda", 0.0)
+        cupula = [rot((C[0] + math.cos(a) * r, C[1] + math.sin(a) * r * 0.98), ht, C)
+                  for a in [math.pi * (0.92 + 0.04 * j) for j in range(30)]]          # de baixo-esquerda, por cima, até baixo-direita
+        dir_ = [(lerp(cupula[-1][0], hr[0], t) + 18 * t * t, lerp(cupula[-1][1], hr[1], t)) for t in (0.35, 0.7)]
+        esq = [(lerp(hl[0], cupula[0][0], t) - 18 * (1 - t) ** 2, lerp(hl[1], cupula[0][1], t)) for t in (0.3, 0.65)]
+        barra = []
+        n = 9
+        for j in range(n + 1):                              # barra recortada em ondinhas (vai da direita pra esquerda)
+            t = j / n
+            x = lerp(hr[0] + 10, hl[0] - 10, t)
+            y = lerp(hr[1], hl[1], t) + (14 if j % 2 == 0 else -8) + 7 * math.sin(onda * 5 + j)
+            barra.append((x, y))
+        pts = [(x + dx, y + dy) for x, y in cupula + dir_ + barra + esq]
+        cor, cor2, _ = self._cores_lencol(P)
+        self._shape(k, pts, cor)
+        faixa = [(hr[0] + 8, hr[1] - 30), (hl[0] - 8, hl[1] - 30)] + barra[::-1]      # sombrinha do pano perto da barra
+        self._shape(k, [(x + dx, y + dy) for x, y in faixa], cor2, alpha=0.8)
+        q = rot((C[0] - r * 0.45, C[1] - r * 0.55), ht, C)              # brilho do tecido no alto
+        self._blob(k, q[0] + dx, q[1] + dy, 26, 16, "#FFFFFF", ang=-0.5)
 
     def _arm(self, k: Ink, P, which, S, f, behind):
         T_ = (S[0] + P[f"hand_{which}_x"] * f * ARM_K, S[1] + P[f"hand_{which}_y"] * ARM_K)
         bend = P[f"hand_{which}_bend"]
         E, H = ik2(S, T_, ARM_A, ARM_B, (-f if bend >= 0 else f, 0.4))
         col = dark(self.look.body, 0.8 if behind else 0.9)
+        if P.get("lencol", 0.0) >= 0.98:                      # Fofolucos 16: braço por baixo do lençol (manguinha branca)
+            col = self._cores_lencol(P)[2 if behind else 1]
         if P.get("ossinhos", 0.0) >= 0.5:
             self._line(k, [S, E, H], dark(self.PIJAMA, 0.85 if behind else 1.0), w=LIMB_M)
             self._osso(k, S, E, P, w=7)
@@ -208,7 +253,7 @@ class FlatMonstro(FlatMuri):
             a0 = math.atan2(H[1] - E[1], H[0] - E[0])
             draw_item(k, item, (H[0] + math.cos(a0) * 8, H[1] + math.sin(a0) * 8), f, a0)
         aberta = P[f"paw_{which}"] >= 2.5
-        if self.look.extra.get("garras"):                       # garrinhas brancas pontudas
+        if self.look.extra.get("garras") and P.get("lencol", 0.0) < 0.98:   # garrinhas brancas pontudas
             a0 = math.atan2(H[1] - E[1], H[0] - E[0])
             for da in ((-0.55, 0.0, 0.55) if aberta else (-0.35, 0.35)):
                 a = a0 + da
@@ -250,6 +295,9 @@ class FlatMonstro(FlatMuri):
         L = self.look
         f, s = v.f, v.side
         r = R_CAB
+        vestido = P.get("lencol", 0.0) >= 0.98
+        if vestido:                                          # Fofolucos 16: FANTASMINHA — o lençol cobre tudo; chifre/antena/
+            self._lencol(k, P, C, ht)                        # orelha furam o pano (desenhados depois) e os olhos ficam de fora
         if L.chifres:                                        # chifrinhos atrás do alto da cabeça
             for side in (-1, 1):
                 b = rot((C[0] + side * r * 0.5 + f * s * 12, C[1] - r * 0.78), ht, C)
@@ -304,7 +352,7 @@ class FlatMonstro(FlatMuri):
                 y = b[1] + 22 - 150 * j
                 wj = 36 * (1 - j)
                 self._line(k, [(b[0] - wj + 3, y + 7), (b[0] + wj - 1, y - 7)], dark(L.extra["chifre_unico"], 0.8), w=7)
-        if L.extra.get("pelagem"):                          # pelagem fofa em volta da cabeça (bico a bico)
+        if L.extra.get("pelagem") and not vestido:          # pelagem fofa em volta da cabeça (bico a bico)
             n = 22
             pts = []
             for j in range(n * 2):
@@ -312,14 +360,15 @@ class FlatMonstro(FlatMuri):
                 rr = r * (1.13 if j % 2 == 0 else 0.97)
                 pts.append(rot((C[0] + math.cos(a) * rr, C[1] + math.sin(a) * rr * 0.95), ht, C))
             self._shape(k, pts, L.extra["pelagem"], smooth=False)
-        self._shape(k, ellipse_pts(C[0], C[1], r, r * 0.95, ht, 40), L.body)
-        if L.pelo:                                           # tufinhos de pelo no alto (mesma cor: silhueta)
+        if not vestido:
+            self._shape(k, ellipse_pts(C[0], C[1], r, r * 0.95, ht, 40), L.body)
+        if L.pelo and not vestido:                                           # tufinhos de pelo no alto (mesma cor: silhueta)
             esp = 1.35 if L.extra.get("espetado") else 1.0      # 5–8 anos: pelo mais espetado
             for j, dx in enumerate((-0.42, -0.14, 0.14, 0.42)):
                 b = rot((C[0] + dx * r + f * s * 10, C[1] - r * 0.86 + abs(dx) * 22), ht, C)
                 h = (46 if j in (1, 2) else 36) * esp
                 self._shape(k, [(b[0] - 24, b[1] + 14), (b[0] - 4 + (8 if dx > 0 else -8), b[1] - h), (b[0] + 24, b[1] + 14)], L.body, smooth=False)
-        if L.extra.get("manchas"):                           # manchas de monstro na cabeça (só no alto/lateral)
+        if L.extra.get("manchas") and not vestido:           # manchas de monstro na cabeça (só no alto/lateral)
             for ang_, rr, rm in ((-2.4, 0.8, 16), (-0.75, 0.82, 12), (-1.9, 0.55, 9)):
                 q = rot((C[0] + math.cos(ang_) * r * rr + f * s * 10, C[1] + math.sin(ang_) * r * rr), ht, C)
                 self._blob(k, q[0], q[1], rm, rm, L.extra["manchas"])
@@ -327,7 +376,7 @@ class FlatMonstro(FlatMuri):
             return
         for side in (-1, 1):                                 # bochechas suaves
             x, c = v.sphere(C[0], r * 0.86, side * 0.78)
-            if c > 0.25:
+            if c > 0.25 and not vestido:
                 q = rot((x, C[1] + 50), ht, C)
                 fo = 1.0 + 0.45 * max(0.0, min(1.0, P.get("fofo", 0.0)))          # fofinho: bochecha maior e mais corada
                 k.shape(ellipse_pts(q[0], q[1], 22 * c * fo, 15 * fo, 0, 16), fill=_rgba(L.cheek, 0.8 + 0.2 * P.get("blush", 1.0)), line=0)

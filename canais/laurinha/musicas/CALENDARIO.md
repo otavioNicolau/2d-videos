@@ -40,7 +40,7 @@ Já publicadas: 01 Zum Zum, Cheguei!, 02 Bate Palminha, 03 Sorriso Brilhante, 04
 | 29/06/2027 | 38 | Olha a Pamonha! | Xote | A | Laurinha | **São Pedro (29/06/2027)** — festa junina |
 | 06/07/2027 | 39 | Dança do Peixinho! | Reggae infantil | E | Luisinho |  |
 | 13/07/2027 | 40 | Quente ou Frio? | Samba infantil | D | Laurinha |  |
-| 20/07/2027 | 41 | Abelhinha | Forró pé de serra | A | Luisinho |  |
+| 20/07/2027 | 41 | Isso é Flor? | Forró pé de serra | A | Luisinho |  |
 | 26/07/2027 | 42 | Meu Papai | Rock infantil | R | Luisinho | **Dia dos Pais (08/08/2027)** |
 | 03/08/2027 | 43 | Dança da Minhoca | Forró piseiro | A | Luisinho |  |
 | 10/08/2027 | 44 | Vovó Patinete | Latino infantil (reggaeton/suingueira) | R | Laurinha |  |

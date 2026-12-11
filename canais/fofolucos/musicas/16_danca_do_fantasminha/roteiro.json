@@ -1,0 +1,7198 @@
+{
+ "schema": "roteiro-1.0",
+ "escala_personagens": 1.45,
+ "nota": "Roteiro do canal Fofolucos — 16 'Dança do Fantasminha!' (take inteiro, 2:49, batida nova de suingueira, nota 4,8; série Dança do/da): dia de lavar roupa no QUINTAL (cenário novo `mon_quintal`) com o VARAL (prop novo `varal`); o Teco puxa um lençol e vira FANTASMINHA (canal novo `lencol`), passos novos `flutua` e `some_aparece`; a virada: o vento leva o lençol e ele cai no Bilu (chifrinho e um olhão de fora); a turma leva os outros lençóis e o varal fica vazio; no fim o vento devolve tudo. Gerado por scripts/roteiros/fo16_danca_do_fantasminha.py.",
+ "partes": {
+  "intro#1": [
+   {
+    "seg": 2.9,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.18
+    },
+    "cantam": [
+     "teco"
+    ],
+    "titulo": "o quintal da Vila: dia de lavar roupa, os lençóis no varal",
+    "objetos": {
+     "vr": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 0.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "vento": 2.46
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CADÊ O TECO?",
+      "color": "rosa"
+     },
+     {
+      "t": 2.48,
+      "text": "RAWR!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "vr1": {
+      "id": "varal",
+      "x": 1900,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 0.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.94,
+        "pose": {
+         "vento": 3.6
+        },
+        "ease": "linear",
+        "in": 3.91
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.94,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.91
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1150,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "pensar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.2,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.4,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "OLHA O FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.37,
+        "pose": {
+         "vento": 3.99
+        },
+        "ease": "linear",
+        "in": 4.34
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.37,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 4.34
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 850,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1750,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 2.88,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_xadrez_azul",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 210,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "teco": {
+      "x": 710,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.38,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1210,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.46,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "bilu": {
+      "x": 1710,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.54,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_vila",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "titulo": "a turma vem da rua ver o fantasminha",
+    "cantam": [
+     "zuzu"
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 700,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "walk",
+        "to_x": 1200.0,
+        "dur": 2.63
+       }
+      ],
+      "expr": "joy"
+     },
+     "nhoque": {
+      "x": 1300,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "run",
+        "to_x": 1850.0,
+        "dur": 2.43
+       }
+      ],
+      "expr": "joy"
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "verso#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "DIA DE LAVAR A ROUPA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vr": {
+      "id": "varal",
+      "x": 1750,
+      "y": 945,
+      "z": 0,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 0.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.01,
+        "pose": {
+         "vento": 2.76
+        },
+        "ease": "linear",
+        "in": 2.98
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.01,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.98
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 750,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "take",
+        "dur": "resto"
+       },
+       {
+        "t": 1.84,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 460,
+     "zoom": 1.25,
+     "zoom_fim": 1.35
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "titulo": "os lençóis brancos balançando no varal",
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "LENÇOL BRANCO NO VARAL!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "vr2": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 0.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.51,
+        "pose": {
+         "vento": 3.21
+        },
+        "ease": "linear",
+        "in": 3.48
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.51,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.48
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "O TECO PUXOU UM DELES…",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr3": {
+      "id": "varal",
+      "x": 1350,
+      "y": 945,
+      "z": 0,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 0.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.61,
+        "pose": {
+         "falta": 2.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.04,
+        "pose": {
+         "vento": 2.79
+        },
+        "ease": "linear",
+        "in": 3.01
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.04,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.01
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1050,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.41,
+        "do": "puxar",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1400,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E SE COBRIU…",
+      "color": "laranja"
+     },
+     {
+      "t": 2.68,
+      "text": "QUE LEGAL!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "vr4": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.41,
+        "pose": {
+         "vento": 4.02
+        },
+        "ease": "linear",
+        "in": 4.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.41,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 4.38
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1400,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 2.68,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.0,
+         "lencol_cor": 0.0,
+         "lencol_vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "lencol": 0.3
+        },
+        "ease": "linear",
+        "in": 0.07
+       },
+       {
+        "t": 2.01,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 1.88
+       },
+       {
+        "t": 2.23,
+        "pose": {
+         "lencol": 1.0
+        },
+        "ease": "linear",
+        "in": 0.19
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "TRÊS OLHINHOS DE FORA!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.6,
+        "do": "fofinho",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.61,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 2.58
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 900,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1600
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "SAIU FLUTUANDO NO AR!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vr6": {
+      "id": "varal",
+      "x": 2050,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.91,
+        "pose": {
+         "vento": 3.57
+        },
+        "ease": "linear",
+        "in": 3.88
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.91,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.88
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 700,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1500.0,
+        "dur": 3.87
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "EU SOU O FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr7": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "vento": 3.3
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1800,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 2.2,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 2100,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.17,
+           "pose": {
+            "x": 2340.0
+           },
+           "ease": "linear",
+           "in": 3.14
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 1100,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.17,
+           "pose": {
+            "x": 1340.0
+           },
+           "ease": "linear",
+           "in": 3.14
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_vila",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "mimi": {
+         "x": 1100,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.3,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 100
+          }
+         ]
+        },
+        "zuzu": {
+         "x": 1550,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 2100,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.17,
+           "pose": {
+            "x": 2340.0
+           },
+           "ease": "linear",
+           "in": 3.14
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 1100,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1100.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.17,
+           "pose": {
+            "x": 1340.0
+           },
+           "ease": "linear",
+           "in": 3.14
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "QUEM VAI QUERER DANÇAR?",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   }
+  ],
+  "refrao#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr10": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 650,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1550,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.27,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.24
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.27,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.24
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.15,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.27,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.24
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.27,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.24
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_roxo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "zuzu": {
+      "x": 1360,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.23
+    ],
+    "callout": [
+     {
+      "t": 0.23,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "vr13": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "vento": 1.98
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.23,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.83,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr14": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     },
+     "teco": {
+      "x": 2000,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vr15": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr16": {
+      "id": "varal",
+      "x": 600,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "vento": 0.78
+        },
+        "ease": "linear",
+        "in": 0.78
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 0.78
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 750,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8
+     },
+     "gogo": {
+      "x": 1850,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.15
+    ],
+    "callout": [
+     {
+      "t": 0.15,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.75,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.34,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 4.31
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.34,
+        "pose": {
+         "x": 1340.0
+        },
+        "ease": "linear",
+        "in": 4.31
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr20": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1000,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 2000,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "bilu"
+       ],
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "mimi": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.15,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_xadrez_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "mimi"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "nhoque": {
+      "x": 1360,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.31
+    ],
+    "callout": [
+     {
+      "t": 0.31,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "vr23": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.31,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.91,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr24": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1700,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vr25": {
+      "id": "varal",
+      "x": 600,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.56
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "nhoque"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr26": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "nhoque": {
+      "x": 750,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8
+     },
+     "mimi": {
+      "x": 1850,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.23
+    ],
+    "callout": [
+     {
+      "t": 0.23,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.23,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.83,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 1340.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#3": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr30": {
+      "id": "varal",
+      "x": 600,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.07,
+        "pose": {
+         "vento": 1.92
+        },
+        "ease": "linear",
+        "in": 2.04
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.07,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.04
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1700,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 1300,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": -0.3,
+         "acoes": [
+          {
+           "t": 0.15,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.71,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.68
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr32": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 750,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1850,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.25
+    ],
+    "callout": [
+     {
+      "t": 0.25,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "vr33": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.56
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.25,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.85,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr34": {
+      "id": "varal",
+      "x": 600,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.56
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1800,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA, FLUTUA, LEVINHO!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vr35": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.56
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DANÇA DO FANTASMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vr36": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 750,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1850,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "y": 1000,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "tremor": [
+     0.23
+    ],
+    "callout": [
+     {
+      "t": 0.23,
+      "text": "RAWR! SOME E APARECE!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.23,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.83,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 1340.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1360,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "flutua"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.04,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.01
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.04,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.01
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_vila",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "nhoque": {
+         "x": 1300,
+         "turn": 0.0,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 110
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.04,
+           "pose": {
+            "x": 1940.0
+           },
+           "ease": "linear",
+           "in": 1.01
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.04,
+           "pose": {
+            "x": 840.0
+           },
+           "ease": "linear",
+           "in": 1.01
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   },
+   {
+    "seg": 3.6,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1400,
+     "y": 540,
+     "zoom": 1.2,
+     "zoom_fim": 1.3
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "titulo": "esconde-esconde no varal: o Gogo atrás do lençol… mas os olhinhos das antenas aparecem!",
+    "objetos": {
+     "vri": {
+      "id": "varal",
+      "x": 1400,
+      "y": 945,
+      "z": 3,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "vento": 3.24
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 1580,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "z": 1
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "o Teco fantasminha chega de mansinho… e o Zuzu ri",
+    "objetos": {
+     "vrj": {
+      "id": "varal",
+      "x": 2050,
+      "y": 945,
+      "z": 0,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "vento": 3.3
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.61,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 3.58
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 600,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1050.0,
+        "dur": 3.57
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1650,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 2.02,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 2.64,
+        "do": "cosquinha",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "ponte#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1500,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1100
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA PRA LÁ!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vp1": {
+      "id": "varal",
+      "x": 2000,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "vento": 1.98
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1500,
+      "turn": -0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1000.0,
+        "dur": 2.1
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1100,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1500
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FLUTUA PRA CÁ!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "vp2": {
+      "id": "varal",
+      "x": 600,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.59
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1250,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "ESCONDE O ROSTINHO…",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 2240.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "E APARECE: ACHOU!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "vp4": {
+      "id": "varal",
+      "x": 1950,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.56
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1500,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "verso#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.05,
+     "zoom_fim": 1.15
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "MAS SOPROU UM VENTO FORTE…",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "vv1": {
+      "id": "varal",
+      "x": 1500,
+      "y": 945,
+      "z": 0,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "forte": 1.0
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 3.35,
+        "pose": {
+         "forte": 0.0
+        },
+        "ease": "out",
+        "in": 3.02
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "vento": 3.18
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E O LENÇOL FOI PELO AR…",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "vv2": {
+      "id": "varal",
+      "x": 2050,
+      "y": 945,
+      "z": 0,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 1.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "vento": 3.18
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 950,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 1.34,
+        "do": "slip",
+        "dur": 1.2
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0,
+         "lencol_vento": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.04,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 1.01
+       },
+       {
+        "t": 1.84,
+        "pose": {
+         "lencol": 0.0
+        },
+        "ease": "linear",
+        "in": 0.77
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CAIU EM CIMA DO BILU!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.0,
+         "lencol_cor": 0.0,
+         "lencol_vento": -1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.0
+        },
+        "ease": "linear",
+        "in": 0.0
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.87
+       },
+       {
+        "t": 0.95,
+        "pose": {
+         "lencol": 1.0
+        },
+        "ease": "linear",
+        "in": 0.02
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 2000,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2000.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 2240.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "QUE NEM PAROU DE DANÇAR!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "vv4": {
+      "id": "varal",
+      "x": 650,
+      "y": 945,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "vento": 3.18
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1350,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "FANTASMINHA DE CHIFRINHO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "fofinho",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1550,
+     "y": 470,
+     "zoom": 2.0,
+     "zoom_fim": 2.1
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "COM UM OLHÃO SÓ DE FORA!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "bilu": {
+      "x": 1550,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.1,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 840.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "A TURMA RIU E GRITOU…",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "vv7": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "vento": 3.15
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 700,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1900,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "bounce",
+        "dur": "resto"
+       },
+       {
+        "t": 1.93,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "VEM DANÇAR COM A GENTE AGORA!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "vv8": {
+      "id": "varal",
+      "x": 2050,
+      "y": 945,
+      "z": 0,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "vento": 3.15
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 650,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 1.75,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1450,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#2": [
+   {
+    "seg": 3.26,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "titulo": "a Mimi e o Zuzu correm pro varal…",
+    "objetos": {
+     "vx1": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 0.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.96,
+        "pose": {
+         "vazio": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.2,
+        "pose": {
+         "vento": 2.93
+        },
+        "ease": "linear",
+        "in": 3.17
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.21,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 3.18
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1000,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "puxar",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1620,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.6,
+        "do": "grab",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 3.53,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "…e todo mundo vira fantasminha: rosa, azul e branco!",
+    "atores": {
+     "mimi": {
+      "x": 500,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.4,
+         "lencol_cor": 2.0,
+         "lencol_vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.27
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "lencol": 1.0
+        },
+        "ease": "linear",
+        "in": 0.02
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1100,
+      "turn": 0.1,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.4,
+         "lencol_cor": 1.0,
+         "lencol_vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.47
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "lencol": 1.0
+        },
+        "ease": "linear",
+        "in": 0.02
+       }
+      ]
+     },
+     "teco": {
+      "x": 1700,
+      "turn": -0.1,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 0.4,
+         "lencol_cor": 0.0,
+         "lencol_vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.67
+       },
+       {
+        "t": 0.75,
+        "pose": {
+         "lencol": 1.0
+        },
+        "ease": "linear",
+        "in": 0.02
+       }
+      ]
+     },
+     "bilu": {
+      "x": 2250,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 600,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 600.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 840.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 3.4,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 450,
+     "zoom": 1.3,
+     "zoom_fim": 1.4
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "titulo": "o varal ficou vazio! o Gogo e o Nhoque não acreditam",
+    "objetos": {
+     "vx3": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "vento": 3.06
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "x": 1140.0
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 800,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "shock_reaction",
+        "dur": "resto"
+       },
+       {
+        "t": 2.04,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "z": 4,
+      "depth": 0.75
+     },
+     "nhoque": {
+      "x": 1800,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "tocar",
+        "dur": "resto",
+        "parte": "cabeca"
+       },
+       {
+        "t": 2.21,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "z": 4,
+      "depth": 0.75
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1000,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1600
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "titulo": "os fantasminhas brincam de some e aparece",
+    "atores": {
+     "mimi": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dance",
+        "dur": "resto",
+        "style": "flutua"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "dance",
+        "dur": "resto",
+        "style": "some_aparece"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "x": 2340.0
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1100,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "x": 1340.0
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "final#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E VOCÊ? FLUTUA LEVINHO?",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "teco": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.47,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 3.44
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_brilho_rosa",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DÁ UM JOINHA!",
+      "color": "azul"
+     }
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "mimi"
+    ],
+    "objetos": {
+     "joinha": {
+      "x": 1380,
+      "y": 900,
+      "z": 3,
+      "depth": 1.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 640,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_quintal",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "cantam": [
+        "bilu"
+       ],
+       "atores": {
+        "bilu": {
+         "x": 1300,
+         "turn": 0.2,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "point",
+           "dur": "resto"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lencol": 1.0,
+            "lencol_cor": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.01,
+           "pose": {
+            "x": 1140.0
+           },
+           "ease": "linear",
+           "in": 2.98
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.01,
+           "pose": {
+            "x": 2240.0
+           },
+           "ease": "linear",
+           "in": 2.98
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_vila",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.2,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 230,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.01,
+           "pose": {
+            "x": 1140.0
+           },
+           "ease": "linear",
+           "in": 2.98
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 280,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.01,
+           "pose": {
+            "x": 2240.0
+           },
+           "ease": "linear",
+           "in": 2.98
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CHAMA O PAPAI E A MAMÃE!",
+      "color": "verde"
+     }
+    ],
+    "cantam": [
+     "teco"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_vermelho",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "INSCREVA-SE!",
+      "color": "vermelho"
+     }
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "objetos": {
+     "botao": {
+      "id": "botao_inscrever",
+      "x": 1260,
+      "y": 760,
+      "z": 3,
+      "depth": 1.2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0,
+         "aperta": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "aperta": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "aperta": 0.0
+        },
+        "ease": "in",
+        "in": 0.27
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 2.57,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "final#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! TCHAU! RAWR!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 400,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 2.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1000,
+      "turn": 0.15,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1600,
+      "turn": -0.15,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2
+     },
+     "zuzu": {
+      "x": 2200,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.30000000000000004,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 880,
+      "depth": 0.62,
+      "z": 2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 700,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 975,
+      "depth": 0.74,
+      "z": 3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1900,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.5,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 975,
+      "depth": 0.74,
+      "z": 3
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.24,
+        "pose": {
+         "x": 540.0
+        },
+        "ease": "linear",
+        "in": 3.21
+       }
+      ]
+     },
+     "nv1": {
+      "id": "nuvem",
+      "x": 1500,
+      "y": 280,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.24,
+        "pose": {
+         "x": 1740.0
+        },
+        "ease": "linear",
+        "in": 3.21
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quintal",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.05,
+     "zoom_fim": 1.15
+    },
+    "cantam": [
+     "teco"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "o vento leva os lençóis de volta pro varal — e a turma ri",
+    "objetos": {
+     "vf": {
+      "id": "varal",
+      "x": 1300,
+      "y": 945,
+      "z": 0,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "falta": 2.0,
+         "vazio": 1.0,
+         "forte": 0.0,
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.2,
+        "pose": {
+         "forte": 1.0
+        },
+        "ease": "out",
+        "in": 0.17
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "vazio": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "falta": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.35,
+        "pose": {
+         "forte": 0.0
+        },
+        "ease": "out",
+        "in": 4.12
+       },
+       {
+        "t": 4.77,
+        "pose": {
+         "vento": 4.35
+        },
+        "ease": "linear",
+        "in": 4.74
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 230,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.77,
+        "pose": {
+         "x": 1940.0
+        },
+        "ease": "linear",
+        "in": 4.74
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 650,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 2.27,
+        "do": "sacudir",
+        "dur": "resto"
+       },
+       {
+        "t": 3.62,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0,
+         "lencol_vento": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.32
+       },
+       {
+        "t": 1.0,
+        "pose": {
+         "lencol": 0.0
+        },
+        "ease": "linear",
+        "in": 0.62
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1950,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 2.42,
+        "do": "laugh",
+        "dur": "resto"
+       },
+       {
+        "t": 3.62,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lencol": 1.0,
+         "lencol_cor": 0.0,
+         "lencol_vento": -1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "lencol": 0.97
+        },
+        "ease": "linear",
+        "in": 0.42
+       },
+       {
+        "t": 1.1,
+        "pose": {
+         "lencol": 0.0
+        },
+        "ease": "linear",
+        "in": 0.62
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

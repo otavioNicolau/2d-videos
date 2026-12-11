@@ -1,6 +1,6 @@
 extends Node2D
 ## Partículas decorativas determinísticas (dependem só do número do quadro → render reproduzível).
-## Tipos: bolhas, confete, notas, estrelas, coracoes, chuva, neve, calor. Ficam acima dos personagens e abaixo dos textos.
+## Tipos: bolhas, confete, notas, estrelas, coracoes, chuva, neve, calor, escurinho. Ficam acima dos personagens e abaixo dos textos.
 
 var specs: Array = []
 var frame := 0
@@ -23,6 +23,16 @@ func _draw() -> void:
 		var n: int = int(sp.get("count", 12))
 		var sd: int = int(sp.get("seed", 1))
 		var sc: float = float(sp.get("scale", 1.0))
+		if kind == "escurinho":
+			# Laurinha 41 "ficou tudo escurinho": o mundo visto pelos ÓCULOS DE SOL — tela azul-escura translúcida (entra
+			# em `t0` s, 0,35 s de rampa) e cantos mais escuros (vinheta), sem esconder os personagens
+			var ea: float = clampf((t - float(sp.get("t0", 0.0))) / 0.35, 0.0, 1.0) * float(sp.get("forca", 1.0))
+			if ea > 0.0:
+				draw_rect(Rect2(0, 0, W, H), Color(0.04, 0.03, 0.14, 0.52 * ea))
+				for k4 in range(6):
+					var rr4: float = W * (0.62 + 0.07 * k4)
+					draw_arc(Vector2(W / 2, H / 2), rr4, 0, TAU, 64, Color(0.02, 0.01, 0.08, 0.16 * ea), W * 0.07, true)
+			continue
 		for i in range(n):
 			var r1 := _rnd(sd, i * 7 + 1)
 			var r2 := _rnd(sd, i * 7 + 2)

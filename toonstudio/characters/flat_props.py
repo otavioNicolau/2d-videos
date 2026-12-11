@@ -2112,6 +2112,66 @@ class Aquario(_Prop):
 PROPS.update({"aquario": Aquario})
 
 
+class Varal(_Prop):
+    """Fofolucos 16 "Dança do Fantasminha!": o VARAL do quintal — dois postes de madeira, a corda com caimento e 4 LENÇÓIS
+    presos com pregadores (branco, branco, azul-claro de listras, rosinha) balançando no vento (`vento` = fase). `falta` =
+    qual lençol NÃO está (1–4; 0 = todos: o Teco puxou um), `vazio` 1 = nenhum lençol, `forte` 0–1 = rajada (os lençóis voam pro lado, para o
+    "soprou um vento forte"). ~1500 de largura, postes de 640. Origem = meio do chão entre os postes."""
+
+    def __init__(self):
+        super().__init__("varal", "Varal com lençóis", (1700, 820), (850, 780), 640, {"vento": 0.0, "falta": 0.0, "forte": 0.0,
+                                                                                      "vazio": 0.0})
+
+    CORES = (("#FFFFFF", "#E3E8F5", None), ("#FFFFFF", "#E3E8F5", None), ("#BFE3FF", "#9CCBF0", "#8CC4F5"),
+             ("#FFD3E6", "#F5B4CF", None))
+
+    def paint(self, k, P):
+        X = 720
+        TOPO = -600
+        for sx in (-X, X):                                        # postes de madeira com o travessão
+            shape(k, [(sx - 16, 0), (sx + 16, 0), (sx + 14, TOPO - 20), (sx - 14, TOPO - 20)], "#9A6A3C", smooth=False)
+            shape(k, [(sx - 44, TOPO - 4), (sx + 44, TOPO - 4), (sx + 44, TOPO + 14), (sx - 44, TOPO + 14)], "#7E5430", smooth=False)
+            shape(k, ellipse_pts(sx, 2, 40, 10, 0, 14), "#000000", alpha=0.12)
+
+        def corda(x):                                             # a corda cai no meio
+            t = (x + X) / (2 * X)
+            return TOPO + 5 + 70 * 4 * t * (1 - t)
+        ln(k, [(x, corda(x)) for x in range(-X, X + 1, 60)], "#F2F2F2", w=7)
+        fase, forte = P["vento"], max(0.0, min(1.0, P.get("forte", 0.0)))
+        falta = int(round(P.get("falta", 0.0)))
+        larg, alt = 260, 330
+        for j in range(0 if P.get("vazio", 0.0) >= 0.5 else 4):     # `vazio`: a turma levou TODOS os lençóis
+            if falta == j + 1:
+                continue
+            x0 = -X + 120 + j * 350
+            x1 = x0 + larg
+            cor, cor2, listra = self.CORES[j]
+            onda = math.sin(2 * math.pi * (fase + j * 0.27))
+            voa = forte * (0.7 + 0.3 * math.sin(2 * math.pi * (fase * 2 + j * 0.4)))
+            dxb = 34 * onda + 260 * voa                               # a barra vai pro lado (vento) e sobe na rajada
+            dyb = -150 * voa
+            topo = [(x0, corda(x0)), (x0 + larg / 2, corda(x0 + larg / 2)), (x1, corda(x1))]
+            base = []
+            n = 6
+            for i in range(n + 1):                                   # barra de baixo ondulando
+                t = i / n
+                x = x1 - t * larg + dxb
+                y = corda(x1 - t * larg) + alt + dyb * (0.6 + 0.4 * t) + 12 * math.sin(2 * math.pi * (fase * 1.5 + t + j * 0.3))
+                base.append((x, y))
+            pano = topo + [(x1 + dxb * 0.55, corda(x1) + alt * 0.5 + dyb * 0.4)] + base + [(x0 + dxb * 0.55, corda(x0) + alt * 0.5 + dyb * 0.4)]
+            shape(k, pano, cor)
+            sombra = [(bx, by) for bx, by in base] + [(base[-1][0] + 2, base[-1][1] - 40), (base[0][0] - 2, base[0][1] - 40)]
+            shape(k, sombra, cor2, alpha=0.9)                          # dobrinha mais escura perto da barra
+            if listra:
+                for yy in (0.3, 0.55):
+                    ya, yb = corda(x0) + alt * yy, corda(x1) + alt * yy
+                    ln(k, [(x0 + dxb * yy + 10, ya + dyb * yy), (x1 + dxb * yy - 10, yb + dyb * yy)], listra, w=14)
+            for px in (x0 + 30, x1 - 30):                            # pregadores coloridos
+                py = corda(px)
+                shape(k, [(px - 9, py - 18), (px + 9, py - 18), (px + 9, py + 22), (px - 9, py + 22)],
+                      ("#FF6AB2", "#FFD23F", "#46D677", "#FF8A3D")[j], smooth=False)
+
+
 class Presente(_Prop):
     """PRESENTE GRANDE da vovó escondido no jardim (Laurinha 40 "Quente ou Frio?"): caixa azul com fita amarela e laço.
     `abre` 0→1 a tampa pula pra cima e cai de lado · `picole` 0→1 o PICOLÉ DE MORANGO (com carinha) sobe de dentro ·
@@ -5120,6 +5180,7 @@ class FilhoteCanguru(_Prop):
 
 
 PROPS.update({"canguru": Canguru, "presente": Presente, "filhote_canguru": FilhoteCanguru})
+PROPS.update({"varal": Varal})
 
 
 class CarroPamonha(_Prop):
@@ -5224,3 +5285,76 @@ class Gosma(_Prop):
 
 
 PROPS.update({"gosma": Gosma})
+
+
+class GuardaChuva(_Prop):
+    """GUARDA-CHUVA COLORIDO aberto, fincado no chão do jardim da vovó (Laurinha 41 "Isso é Flor?": a abelhinha sem óculos
+    pousa nele achando que é flor). Seis gomos de cores (vermelho, laranja, amarelo, verde, azul, lilás), cabo de
+    bengala. `balanca` 0→1 o guarda-chuva sacode (pousaram nele) · `fase` contínua (balanço leve do vento).
+    Origem = ponta do cabo no chão."""
+
+    def __init__(self):
+        super().__init__("guarda_chuva", "Guarda-chuva colorido", (900, 900), (450, 860), 620, {"balanca": 0.0, "fase": 0.0})
+
+    def paint(self, k, P):
+        TOPO, R_ = -600, 300
+        ang = 4 * math.sin(P["fase"] * 2 * math.pi) + 9 * P["balanca"] * math.sin(P["fase"] * 2 * math.pi * 5)
+        k.c.save()
+        k.c.rotate(ang, 0, 0)
+        box(k, -9, TOPO + 10, 9, -60, "#8A6A4E", line="#5E4632", r=4)                  # a haste
+        ln(k, [(0, -70), (0, -30), (8, -8), (30, 0), (52, -10), (56, -34)], "#C0392B", w=LINE * 2.6)   # cabo de bengala
+        cores = ("#F2414F", "#FF8A3D", "#FFD23F", "#5CC96B", "#3C8BF0", "#9B6BD9")
+        n, base = len(cores), TOPO + 190
+
+        def costura(xe):                                                           # do biquinho até a borda, em cúpula
+            return [(xe * math.sin(t / 10 * math.pi / 2), TOPO + (base - TOPO) * (t / 10) ** 2) for t in range(11)]
+
+        for j, cor in enumerate(cores):                                                # os gomos
+            x0, x1 = -R_ + j * 2 * R_ / n, -R_ + (j + 1) * 2 * R_ / n
+            pts = costura(x0) + [((x0 + x1) / 2, base + 30)] + costura(x1)[::-1]
+            shape(k, pts, cor)
+        shape(k, ellipse_pts(0, TOPO - 6, 16, 16, 0, 14), "#F2F2F2", line="#B0B0B0")    # biquinho de cima
+        for j in range(n + 1):                                                         # varetas (pontinhas)
+            x = -R_ + j * 2 * R_ / n
+            k.dot(x, base, 7, _rgba("#F2F2F2"))
+        k.c.restore()
+
+
+class Caracol(_Prop):
+    """CARACOL do jardim (Laurinha 41: com os óculos de sol "ficou tudo escurinho: pousou no caracol!"). Casco em
+    espiral laranja/amarelo, corpinho verde-claro com dois olhinhos nas anteninhas e sorriso. `esconde` 0→1 o corpinho
+    entra no casco (susto!) · `anda` fase contínua (o corpinho estica e encolhe devagar). Origem = meio de baixo."""
+
+    def __init__(self):
+        super().__init__("caracol", "Caracol", (900, 700), (450, 640), 300, {"esconde": 0.0, "anda": 0.0})
+
+    def paint(self, k, P):
+        es = max(0.0, min(1.0, P["esconde"]))
+        st = 1 + 0.06 * math.sin(P["anda"] * 2 * math.pi)
+        corpo, corpo2 = "#BFE39A", "#7FB45A"
+        if es < 0.98:                                                                  # o corpinho (sai pela frente)
+            L_ = (230 * st) * (1 - es)
+            shape(k, [(-150, 0), (-150, -60), (60 + L_ * 0.4, -70), (60 + L_, -150 + 60 * es), (110 + L_, -150 + 60 * es),
+                      (130 + L_, -40), (120 + L_, 0)], corpo, line=corpo2)
+            hx = 95 + L_
+            for dx, h in ((-18, 120), (24, 100)):                                      # anteninhas com olhinho
+                hh = h * (1 - es)
+                ln(k, [(hx + dx * 0.4, -140 + 60 * es), (hx + dx, -140 - hh + 60 * es)], corpo2, w=LINE * 1.4)
+                y = -140 - hh + 60 * es
+                shape(k, ellipse_pts(hx + dx, y, 20, 20, 0, 16), "#FFFFFF", line="#534946")
+                k.dot(hx + dx + 4, y + 2, 9, _rgba("#534946"))
+                k.dot(hx + dx + 7, y - 2, 3, _rgba("#FFFFFF"))
+            if es < 0.5:
+                ln(k, [(hx - 18, -100), (hx + 2, -86), (hx + 22, -100)], "#534946", w=LINE * 0.9)
+                k.shape(ellipse_pts(hx - 30, -108, 13, 9, 0, 12), fill=_rgba("#FF9AAE", 0.8), line=0)
+        shape(k, ellipse_pts(-40, -150, 150, 140, 0, 40), "#FF9F43", line="#C96A1E")   # o casco
+        sp = [(-40 + (118 - 13 * t) * math.cos(t) * 0.85, -150 + (118 - 13 * t) * math.sin(t) * 0.8) for t in
+              [i * 0.25 for i in range(34)]]
+        ln(k, sp, "#C96A1E", w=LINE * 1.6)
+        shape(k, ellipse_pts(-90, -215, 30, 16, -0.6, 14), "#FFD9A8", line=None, alpha=0.8)   # brilho
+        if es > 0.3:                                                                   # olhinhos espiando de dentro do casco
+            for dx in (-12, 18):
+                k.dot(70 + dx, -140, 8, _rgba("#534946", min(1.0, (es - 0.3) * 2)))
+
+
+PROPS.update({"guarda_chuva": GuardaChuva, "caracol": Caracol})

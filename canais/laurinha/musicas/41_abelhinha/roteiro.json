@@ -1,0 +1,6642 @@
+{
+ "schema": "roteiro-1.0",
+ "escala_personagens": 1.7,
+ "nota": "Roteiro de 41 'Isso é Flor?' (take 'Isso é Flor', 2:41, Style batida nova, nota 4,7; letra na receita dos Fofolucos): o Luisinho sem óculos no jardim da vovó — os óculos estão na cabeça dele o tempo todo (oculos_cabeca); pousa no vestido florido da vovó (canal novo `vestido`), no guarda-chuva colorido (prop novo `guarda_chuva`) e no nariz vermelho do vovô (canal novo `nariz_vermelho`); refrão com o passo novo `bate_asas`; 2º verso: óculos de sol (canal novo `oculos_sol`, efeito novo `escurinho`), pousa no caracol (prop novo `caracol`), a vovó aponta e ele puxa os óculos pro rosto (canal novo `oculos_grau`); ação nova `enxergar_mal`. Tudo no jardim da vovó. Gerado por scripts/roteiros/ep41_isso_e_flor.py.",
+ "partes": {
+  "intro#1": [
+   {
+    "seg": 2.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.12
+    },
+    "titulo": "o jardim da vovó de manhã: flores, o guarda-chuva colorido e o caracol",
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 1900,
+      "y": 940,
+      "z": 1,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "fase": 1.1
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "cr": {
+      "id": "caracol",
+      "x": 700,
+      "y": 950,
+      "z": 3,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0,
+         "x": 700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "anda": 1.32
+        },
+        "ease": "linear",
+        "in": 2.11
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 760.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 1250,
+      "y": 890,
+      "z": 1,
+      "depth": 0.4,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "vento": 2.2
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "CADÊ MEUS ÓCULOS?",
+      "color": "roxo"
+     },
+     {
+      "t": 2.28,
+      "text": "ZUM, ZUM!",
+      "color": "amarelo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "enxergar_mal",
+        "dur": "resto"
+       },
+       {
+        "t": 2.28,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "vento": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1150,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1150,
+         "turn": 0.3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "look_around",
+           "dur": "resto"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "oculos_cabeca": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.61,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 2.58
+          }
+         ]
+        },
+        "ct": {
+         "id": "canteiro",
+         "x": 450,
+         "y": 850,
+         "z": 1,
+         "depth": 0.32,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "vento": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.61,
+           "pose": {
+            "vento": 2.7
+           },
+           "ease": "linear",
+           "in": 2.58
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1400,
+        "y": 430,
+        "zoom": 2.2,
+        "zoom_fim": 2.35
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1400,
+         "turn": -0.1,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "pensar",
+           "dur": "resto"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "oculos_cabeca": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.61,
+           "pose": {
+            "x": 1160.0
+           },
+           "ease": "linear",
+           "in": 2.58
+          }
+         ]
+        },
+        "ct": {
+         "id": "canteiro",
+         "x": 450,
+         "y": 850,
+         "z": 1,
+         "depth": 0.32,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "vento": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.61,
+           "pose": {
+            "vento": 2.7
+           },
+           "ease": "linear",
+           "in": 2.58
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "CADÊ MEUS ÓCULOS?",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "LAURINHA E LUISINHO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 880,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.34,
+        "pose": {
+         "vento": 3.4
+        },
+        "ease": "linear",
+        "in": 3.31
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 2.4,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.36,
+        "pose": {
+         "tecla": 4.8
+        },
+        "ease": "linear",
+        "in": 2.33
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.34,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.31
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.34,
+        "pose": {
+         "vento": 2.4
+        },
+        "ease": "linear",
+        "in": 2.31
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda no jardim da vovó"
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "titulo": "a Laurinha já viu onde estão os óculos… e guarda o segredo",
+    "atores": {
+     "laurinha": {
+      "x": 1200,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 1.09,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.37,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 2.34
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.37,
+        "pose": {
+         "vento": 2.4
+        },
+        "ease": "linear",
+        "in": 2.34
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "verso#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_quarto_azul",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "O LUISINHO ACORDOU CEDO!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cama": {
+      "id": "cama",
+      "x": 650,
+      "y": 940,
+      "z": 1,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {},
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1350,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "acordar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.83,
+        "do": "espreguicar",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1100,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "PRA BUSCAR O PÓ DA FLOR!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1900,
+      "y": 890,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "vento": 3.9
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.84,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.81
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 500,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "fly",
+        "to_x": 1400.0,
+        "to_y": 930.0,
+        "dur": 2.4
+       }
+      ],
+      "y": 800,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "MAS ESQUECEU OS ÓCULOS…",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "enxergar_mal",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "vento": 2.2
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E CONFUNDIU TUDO!",
+      "color": "laranja"
+     },
+     {
+      "t": 2.6,
+      "text": "QUE HORROR!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1000,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.38,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.27,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 4.24
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.27,
+        "pose": {
+         "vento": 4.3
+        },
+        "ease": "linear",
+        "in": 4.24
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "POUSOU NO VESTIDO DA VOVÓ!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 1550,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 1.0,
+        "do": "take",
+        "dur": "resto"
+       },
+       {
+        "t": 1.8,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 400,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "fly",
+        "to_x": 1530.0,
+        "to_y": 905.0,
+        "dur": 0.9
+       },
+       {
+        "t": 1.1,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "y": 640,
+      "z": 4,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1500,
+     "y": 480,
+     "zoom": 1.15,
+     "zoom_fim": 1.25
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "NO GUARDA-CHUVA DE COR!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 1650,
+      "y": 940,
+      "z": 1,
+      "depth": 0.75,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.59,
+        "pose": {
+         "balanca": 1.0
+        },
+        "ease": "out"
+       },
+       {
+        "t": 2.49,
+        "pose": {
+         "balanca": 0.0
+        },
+        "ease": "out",
+        "in": 0.87
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "fase": 1.74
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 700,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.69,
+        "do": "fly",
+        "to_x": 1610.0,
+        "to_y": 470.0,
+        "dur": 0.9
+       }
+      ],
+      "y": 520,
+      "z": 4,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E NO NARIZ DO VOVÔ!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "vovozinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.85,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 300,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.95,
+        "do": "fly",
+        "to_x": 1300.0,
+        "to_y": 590.0,
+        "dur": 0.9
+       }
+      ],
+      "y": 380,
+      "z": 5,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "VERMELHO QUE NEM FLOR!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "vovozinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "cosquinha",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "y": 560,
+      "z": 5,
+      "depth": 0.42,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 2.08
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "vento": 2.2
+        },
+        "ease": "linear",
+        "in": 2.08
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#1": [
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [],
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 1300,
+      "y": 940,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.27,
+        "pose": {
+         "fase": 2.17
+        },
+        "ease": "linear",
+        "in": 4.24
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.27,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 4.24
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.27,
+        "pose": {
+         "vento": 4.3
+        },
+        "ease": "linear",
+        "in": 4.24
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 2.8,
+      "text": "BATE AS ASAS, SAI DO CHÃO!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "pensar",
+        "dur": "resto"
+       },
+       {
+        "t": 2.7,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.8,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.97,
+      "text": "ZUM, ZUM! QUE CONFUSÃO!",
+      "color": "rosa"
+     }
+    ],
+    "tremor": [
+     1.97
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 700,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "to_x": 1150.0,
+        "dur": 1.67
+       },
+       {
+        "t": 1.77,
+        "do": "crash",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 1500,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 2.37,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 2250,
+      "y": 940,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "fase": 1.74
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.89,
+      "text": "BATE AS ASAS!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 750,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.85
+     },
+     "luisinho": {
+      "x": 1850,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "danca_raios_amarelo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 1.92,
+      "text": "ZUM, ZUM! QUE CONFUSÃO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 620,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       },
+       {
+        "t": 1.92,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "luisinho": {
+      "x": 1300,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       },
+       {
+        "t": 2.02,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "ZUM, ZUM! QUE MASSA!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 880,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1000,
+        "y": 560,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "laurinha": {
+         "x": 1000,
+         "turn": 0.2,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "x": 1960.0
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        },
+        "ct": {
+         "id": "canteiro",
+         "x": 2200,
+         "y": 850,
+         "z": 1,
+         "depth": 0.32,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "vento": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "vento": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "plano_jardim",
+       "camera": {
+        "x": 1650,
+        "y": 560,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "atores": {
+        "luisinho": {
+         "x": 1650,
+         "turn": -0.2,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "oculos_cabeca": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 240,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 1.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "x": 1960.0
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        },
+        "ct": {
+         "id": "canteiro",
+         "x": 2200,
+         "y": 850,
+         "z": 1,
+         "depth": 0.32,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "vento": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.21,
+           "pose": {
+            "vento": 2.3
+           },
+           "ease": "linear",
+           "in": 2.18
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "LAURINHA E LUISINHO!",
+      "color": "rosa"
+     }
+    ],
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "seg": 2.4,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.36,
+        "pose": {
+         "tecla": 4.8
+        },
+        "ease": "linear",
+        "in": 2.33
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.34,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.31
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.34,
+        "pose": {
+         "vento": 2.4
+        },
+        "ease": "linear",
+        "in": 2.31
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda no jardim"
+   },
+   {
+    "seg": 2.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1250,
+     "y": 700,
+     "zoom": 1.6,
+     "zoom_fim": 1.72
+    },
+    "titulo": "o caracol passeando devagarinho no jardim (o próximo pouso errado…)",
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1100,
+      "y": 950,
+      "z": 3,
+      "depth": 0.75,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0,
+         "x": 1100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "anda": 1.2
+        },
+        "ease": "linear",
+        "in": 1.91
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "x": 1300.0
+        },
+        "ease": "linear",
+        "in": 1.91
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.91
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "vento": 2.0
+        },
+        "ease": "linear",
+        "in": 1.91
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "titulo": "a vovó de vestido florido e o vovô do nariz vermelho dançam",
+    "atores": {
+     "vovo": {
+      "x": 850,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "vovozinho": {
+      "x": 1750,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.91
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "vento": 2.0
+        },
+        "ease": "linear",
+        "in": 1.91
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "ponte#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BATE AS ASAS!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.21
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "vento": 1.3
+        },
+        "ease": "linear",
+        "in": 1.21
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.0,
+     "zoom_fim": 1.1
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "VOA PRA CIMA!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 800,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "fly",
+        "to_x": 850.0,
+        "to_y": 800.0,
+        "dur": 1.1
+       }
+      ],
+      "depth": 0.7
+     },
+     "luisinho": {
+      "x": 1750,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.35,
+        "do": "fly",
+        "to_x": 1750.0,
+        "to_y": 780.0,
+        "dur": 1.1
+       }
+      ],
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "vento": 1.7
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "ZIGUE-ZAGUE, ZIGUE-ZAGUE…",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 400,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "fly",
+        "to_x": 780.0,
+        "to_y": 930.0,
+        "dur": 0.45
+       },
+       {
+        "t": 0.5,
+        "do": "fly",
+        "to_x": 1160.0,
+        "to_y": 840.0,
+        "dur": 0.45
+       },
+       {
+        "t": 1.0,
+        "do": "fly",
+        "to_x": 1540.0,
+        "to_y": 930.0,
+        "dur": 0.45
+       },
+       {
+        "t": 1.5,
+        "do": "fly",
+        "to_x": 1920.0,
+        "to_y": 840.0,
+        "dur": 0.45
+       }
+      ],
+      "y": 880,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.08
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "vento": 2.2
+        },
+        "ease": "linear",
+        "in": 2.08
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "POUSA BEM DE MANSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 2150,
+      "y": 890,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.01,
+        "pose": {
+         "vento": 2.1
+        },
+        "ease": "linear",
+        "in": 1.98
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.01,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.98
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 750,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "fly",
+        "to_x": 750.0,
+        "to_y": 930.0,
+        "dur": 1.4
+       }
+      ],
+      "y": 850,
+      "depth": 0.7
+     },
+     "luisinho": {
+      "x": 1500,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "fly",
+        "to_x": 1500.0,
+        "to_y": 930.0,
+        "dur": 1.4
+       }
+      ],
+      "y": 830,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "titulo": "ufa! tanto zigue-zague cansa",
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "ofegante",
+        "dur": "resto"
+       },
+       {
+        "t": 1.88,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.07,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.04
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.07,
+        "pose": {
+         "vento": 3.1
+        },
+        "ease": "linear",
+        "in": 3.04
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "verso#2": [
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.32,
+     "zoom_fim": 1.5
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "A LAURINHA EMPRESTOU…",
+      "color": "rosa"
+     },
+     {
+      "t": 1.3,
+      "text": "ÓCULOS DE SOL!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 880,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "entregar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.43,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_sol": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "oculos_sol": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "receber",
+        "dur": "resto"
+       },
+       {
+        "t": 1.3,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.65,
+        "pose": {
+         "oculos_sol": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "vento": 2.6
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     {
+      "type": "escurinho",
+      "t0": 0.1
+     }
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "FICOU TUDO ESCURINHO!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1100,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "enxergar_mal",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0,
+         "oculos_sol": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "vento": 2.2
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 640,
+     "zoom": 1.25,
+     "zoom_fim": 1.32
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     {
+      "type": "escurinho",
+      "t0": 0.0,
+      "forca": 0.8
+     }
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "POUSOU NO CARACOL!",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1450,
+      "y": 950,
+      "z": 3,
+      "depth": 0.75,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "esconde": 0.0
+        },
+        "ease": "out",
+        "in": 0.47
+       },
+       {
+        "t": 0.85,
+        "pose": {
+         "esconde": 1.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 1.21
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "vento": 1.3
+        },
+        "ease": "linear",
+        "in": 1.21
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 600,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "fly",
+        "to_x": 1380.0,
+        "to_y": 760.0,
+        "dur": 0.8
+       },
+       {
+        "t": 0.6,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "y": 600,
+      "z": 5,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0,
+         "oculos_sol": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "MAS A VOVÓ DEU RISADA!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 1250,
+      "turn": 0.1,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.64,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 1.61
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.64,
+        "pose": {
+         "vento": 1.7
+        },
+        "ease": "linear",
+        "in": 1.61
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E APONTOU PRO LUISINHO!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 850,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "point",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1750,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "oculos_sol": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "vento": 1.8
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 420,
+     "zoom": 1.9,
+     "zoom_fim": 2.05
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "flash": true,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "OS ÓCULOS TÃO NA CABEÇA!",
+      "color": "amarelo"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "tocar",
+        "dur": "resto",
+        "parte": "cabeca"
+       },
+       {
+        "t": 0.92,
+        "do": "take",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_cabeca": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.77,
+        "pose": {
+         "oculos_cabeca": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.77,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.64,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 1.61
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.64,
+        "pose": {
+         "vento": 1.7
+        },
+        "ease": "linear",
+        "in": 1.61
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "TAVA ALI O TEMPO TODINHO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "vovo": {
+      "x": 1950,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.75
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.57,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.54
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.57,
+        "pose": {
+         "vento": 2.6
+        },
+        "ease": "linear",
+        "in": 2.54
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#2": [
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [],
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1300,
+      "y": 950,
+      "z": 3,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0,
+         "x": 1300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "anda": 2.08
+        },
+        "ease": "linear",
+        "in": 3.38
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.91,
+      "text": "BATE AS ASAS, SAI DO CHÃO!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "pensar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.81,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.91,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.9,
+      "text": "ZUM, ZUM! QUE CONFUSÃO!",
+      "color": "rosa"
+     }
+    ],
+    "tremor": [],
+    "atores": {
+     "luisinho": {
+      "x": 950,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 1.9,
+        "do": "zum",
+        "dur": "resto"
+       },
+       {
+        "t": 2.6,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 1650,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bounce",
+        "dur": "resto"
+       },
+       {
+        "t": 2.6,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "vento": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "flash": false,
+    "fx": [
+     "estrelas"
+    ],
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1300,
+      "y": 950,
+      "z": 3,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0,
+         "x": 1300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "anda": 2.1
+        },
+        "ease": "linear",
+        "in": 3.41
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1360.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.44,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.41
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.91,
+      "text": "BATE AS ASAS!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "vovozinho": {
+      "x": 750,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.85
+     },
+     "laurinha": {
+      "x": 1850,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "danca_raios_rosa",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 1.89,
+      "text": "ZUM, ZUM! QUE CONFUSÃO!",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 620,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       },
+       {
+        "t": 1.89,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "luisinho": {
+      "x": 1300,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       },
+       {
+        "t": 1.99,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#2": [
+   {
+    "seg": 2.76,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "fx": [
+     "estrelas"
+    ],
+    "titulo": "de óculos, agora ele enxerga tudo!",
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.52,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "vento": 2.8
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "seg": 2.76,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1500,
+     "y": 620,
+     "zoom": 1.25,
+     "zoom_fim": 1.35
+    },
+    "titulo": "pede desculpa pro caracol — e ele sai do casco",
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1650,
+      "y": 950,
+      "z": 3,
+      "depth": 0.75,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 1.0,
+         "anda": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.1,
+        "pose": {
+         "esconde": 1.0
+        },
+        "ease": "out",
+        "in": 1.07
+       },
+       {
+        "t": 1.7,
+        "pose": {
+         "esconde": 0.0
+        },
+        "ease": "out",
+        "in": 0.57
+       },
+       {
+        "t": 2.693,
+        "pose": {
+         "anda": 1.66
+        },
+        "ease": "linear",
+        "in": 2.663
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.67,
+        "pose": {
+         "vento": 2.7
+        },
+        "ease": "linear",
+        "in": 2.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1050,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       },
+       {
+        "t": 1.38,
+        "do": "fofinho",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "seg": 2.76,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1350,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.04
+    },
+    "fx": [
+     "notas"
+    ],
+    "objetos": {
+     "bat": {
+      "id": "bateria_show",
+      "x": 1700,
+      "y": 940,
+      "z": 4,
+      "depth": 0.6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "kit_a4",
+        "dur": "resto"
+       }
+      ]
+     },
+     "tec": {
+      "id": "teclado_inst",
+      "x": 800,
+      "y": 940,
+      "z": 4,
+      "depth": 0.62,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "tecla": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.727,
+        "pose": {
+         "tecla": 5.5
+        },
+        "ease": "linear",
+        "in": 2.697
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "vento": 2.8
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1700,
+      "y": 930,
+      "turn": -0.2,
+      "z": 3,
+      "segura": "baqueta_a4",
+      "segura_f": "baqueta_a4",
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_bateria_a4",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 800,
+      "y": 930,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "style": "toca_teclado",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "laurinha"
+    ],
+    "titulo": "a banda no jardim (o Luisinho de óculos)"
+   },
+   {
+    "seg": 2.76,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "titulo": "a vovó e o vovô dançam embaixo do guarda-chuva",
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 1300,
+      "y": 940,
+      "z": 1,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.7,
+        "pose": {
+         "fase": 1.38
+        },
+        "ease": "linear",
+        "in": 2.67
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "vento": 2.8
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo": {
+      "x": 950,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "vovozinho": {
+      "x": 1650,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "coracoes"
+    ],
+    "titulo": "o pó da flor, finalmente: numa flor de verdade",
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1400,
+      "y": 890,
+      "z": 1,
+      "depth": 0.55,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.72,
+        "pose": {
+         "vento": 2.8
+        },
+        "ease": "linear",
+        "in": 2.69
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.71,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 500,
+      "turn": 0.4,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "fly",
+        "to_x": 1350.0,
+        "to_y": 860.0,
+        "dur": 1.2
+       },
+       {
+        "t": 1.6,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "y": 800,
+      "z": 4,
+      "depth": 0.7,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "refrao#3": [
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1300,
+      "y": 890,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.94,
+      "text": "BATE AS ASAS, SAI DO CHÃO!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "pensar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.84,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 1.94,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.87,
+      "text": "ZUM, ZUM! QUE CONFUSÃO!",
+      "color": "rosa"
+     }
+    ],
+    "tremor": [],
+    "atores": {
+     "luisinho": {
+      "x": 950,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 1.87,
+        "do": "zum",
+        "dur": "resto"
+       },
+       {
+        "t": 2.57,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 1650,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bounce",
+        "dur": "resto"
+       },
+       {
+        "t": 2.57,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.37,
+        "pose": {
+         "vento": 3.4
+        },
+        "ease": "linear",
+        "in": 3.34
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "flash": false,
+    "fx": [
+     "estrelas",
+     "coracoes"
+    ],
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1300,
+      "y": 890,
+      "z": 1,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "vento": 3.5
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.41,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 3.38
+       }
+      ]
+     }
+    },
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 0.9,
+      "text": "NÃO É, NÃO!",
+      "color": "vermelho"
+     },
+     {
+      "t": 1.92,
+      "text": "BATE AS ASAS!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "vovo": {
+      "x": 750,
+      "turn": 0.25,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.85
+     },
+     "vovozinho": {
+      "x": 1850,
+      "turn": -0.25,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "linhas": 2,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "callout": [
+     {
+      "t": 0.05,
+      "text": "ISSO É FLOR? É, SIM!",
+      "color": "verde"
+     },
+     {
+      "t": 1.87,
+      "text": "ZUM, ZUM!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1300,
+      "y": 890,
+      "z": 1,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.34,
+        "pose": {
+         "vento": 4.4
+        },
+        "ease": "linear",
+        "in": 4.31
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.34,
+        "pose": {
+         "x": 2360.0
+        },
+        "ease": "linear",
+        "in": 4.31
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "sorriso",
+        "dur": "resto"
+       },
+       {
+        "t": 1.87,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 600,
+     "zoom": 1.0,
+     "zoom_fim": 1.1
+    },
+    "fx": [
+     "coracoes",
+     "estrelas"
+    ],
+    "titulo": "a festa no jardim: todo mundo batendo as asas",
+    "objetos": {
+     "gc": {
+      "id": "guarda_chuva",
+      "x": 1300,
+      "y": 940,
+      "z": 1,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "fase": 1.25
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "vento": 2.5
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1900,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "bate_asas"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "vovo": {
+      "x": 1050,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "z": 0,
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.55
+     },
+     "vovozinho": {
+      "x": 1550,
+      "turn": -0.2,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "z": 0,
+      "expr": "joy",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "nariz_vermelho": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "depth": 0.55
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "final#1": [
+   {
+    "linhas": 1,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E VOCÊ? JÁ PERDEU ALGUMA COISA?",
+      "color": "roxo"
+     }
+    ],
+    "titulo": "o Luisinho pergunta e a Laurinha confere se o laço tá no lugar",
+    "atores": {
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "laurinha": {
+      "x": 880,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 1.8,
+        "do": "ajeitar_laco",
+        "dur": "resto"
+       },
+       {
+        "t": 3.59,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.07,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 5.04
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 450,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 5.07,
+        "pose": {
+         "vento": 5.1
+        },
+        "ease": "linear",
+        "in": 5.04
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "danca_raios_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DÁ UM JOINHA!",
+      "color": "azul"
+     }
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "luisinho"
+    ],
+    "objetos": {
+     "joinha": {
+      "x": 1380,
+      "y": 900,
+      "z": 3,
+      "depth": 1.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       }
+      ]
+     }
+    },
+    "atores": {
+     "vovo": {
+      "x": 640,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vestido": 1.0
+        },
+        "ease": "step"
+       }
+      ],
+      "expr": "joy"
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CHAMA O PAPAI E A MAMÃE!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "luisinho": {
+      "x": 880,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "point",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mamae": {
+      "x": 1720,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.51,
+        "pose": {
+         "x": 1160.0
+        },
+        "ease": "linear",
+        "in": 2.48
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "danca_raios_vermelho",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "INSCREVA-SE!",
+      "color": "vermelho"
+     }
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "cantam": [
+     "luisinho"
+    ],
+    "objetos": {
+     "botao": {
+      "id": "botao_inscrever",
+      "x": 1260,
+      "y": 760,
+      "z": 3,
+      "depth": 1.2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0,
+         "aperta": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "aperta": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "aperta": 0.0
+        },
+        "ease": "in",
+        "in": 0.27
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 560,
+      "turn": 0.2,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 2.77,
+        "do": "zum",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_casa_frente",
+    "camera": {
+     "x": 1300,
+     "y": 580,
+     "zoom": 1.32,
+     "zoom_fim": 1.38
+    },
+    "fx": [
+     "coracoes"
+    ],
+    "titulo": "a mamãe já se inscreveu: joinha pro Luisinho",
+    "atores": {
+     "mamae": {
+      "x": 880,
+      "turn": 0.3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1720,
+      "turn": -0.3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.77,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 1.74
+       }
+      ]
+     }
+    },
+    "cantam": [
+     "luisinho"
+    ]
+   }
+  ],
+  "final#2": [
+   {
+    "linhas": 1,
+    "seg": 2.8,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "fx": [
+     "notas"
+    ],
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "ISSO É FLOR?",
+      "color": "amarelo"
+     },
+     {
+      "t": 1.4,
+      "text": "TCHAU!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "cr": {
+      "id": "caracol",
+      "x": 1300,
+      "y": 950,
+      "z": 3,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "esconde": 0.0,
+         "anda": 0.0,
+         "x": 1300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.74,
+        "pose": {
+         "anda": 1.68
+        },
+        "ease": "linear",
+        "in": 2.71
+       },
+       {
+        "t": 2.74,
+        "pose": {
+         "x": 1340.0
+        },
+        "ease": "linear",
+        "in": 2.71
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.74,
+        "pose": {
+         "x": 560.0
+        },
+        "ease": "linear",
+        "in": 2.71
+       }
+      ]
+     },
+     "ct": {
+      "id": "canteiro",
+      "x": 2200,
+      "y": 850,
+      "z": 1,
+      "depth": 0.32,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.74,
+        "pose": {
+         "vento": 2.8
+        },
+        "ease": "linear",
+        "in": 2.71
+       }
+      ]
+     }
+    },
+    "atores": {
+     "laurinha": {
+      "x": 700,
+      "turn": 0.35,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     },
+     "luisinho": {
+      "x": 1900,
+      "turn": -0.35,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "beijo",
+        "dur": "resto"
+       },
+       {
+        "t": 1.3,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "plano_jardim",
+    "camera": {
+     "x": 1300,
+     "y": 500,
+     "zoom": 1.85,
+     "zoom_fim": 1.95
+    },
+    "flash": true,
+    "cantam": [
+     "luisinho"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "ZUM, ZUM!",
+      "color": "amarelo"
+     }
+    ],
+    "titulo": "o último zum: de óculos, na flor de verdade",
+    "objetos": {
+     "ct": {
+      "id": "canteiro",
+      "x": 1300,
+      "y": 890,
+      "z": 1,
+      "depth": 0.6,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "vento": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.34,
+        "pose": {
+         "vento": 2.4
+        },
+        "ease": "linear",
+        "in": 2.31
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 240,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 1.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.54,
+        "pose": {
+         "x": 1960.0
+        },
+        "ease": "linear",
+        "in": 2.51
+       }
+      ]
+     }
+    },
+    "atores": {
+     "luisinho": {
+      "x": 1300,
+      "turn": 0.0,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "zum",
+        "dur": "resto"
+       },
+       {
+        "t": 1.0,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "oculos_grau": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

@@ -113,7 +113,7 @@ class FlatMuri(Character):
                 "holding": "", "holding_f": "", "wing_phase": 0.0, "bank": 0.0, "dangle": 0.0, "hair_bounce": 0.0,
                 "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "cozinheiro": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
                 "despenteado": 0.0, "melado": 0.0, "frio": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
-                "boca_o": 0.0,
+                "boca_o": 0.0, "oculos_grau": 0.0, "oculos_sol": 0.0, "nariz_vermelho": 0.0, "vestido": 0.0,
             })
 
     # ------------------------------------------------------------------ primitivas chapadas
@@ -189,6 +189,20 @@ class FlatMuri(Character):
             for dx in (-14, 0, 14):            # trancinha do tricô
                 self._line(ink, [T((dx - 5, -58)), T((dx, -48)), T((dx + 5, -58))], "#D9C7B0", w=LINE * 0.7)
                 self._line(ink, [T((dx - 5, -36)), T((dx, -26)), T((dx + 5, -36))], "#D9C7B0", w=LINE * 0.7)
+        if P.get("vestido", 0) > 0.5:          # Laurinha 41: VESTIDO FLORIDO da vovó (a abelha sem óculos pousa nele achando que é flor)
+            pano, borda = "#B9A2F5", "#8F72E0"
+            corpo = [T(p) for p in ((0, -86), (34, -80), (48, -50), (52, -14), (78, 34), (40, 44), (0, 46), (-40, 44), (-78, 34),
+                                    (-52, -14), (-48, -50), (-34, -80))]
+            self._shape(ink, corpo, pano, line=borda)
+            for j, (dx, dy) in enumerate(((-24, -60), (20, -44), (-16, -20), (30, -6), (-44, 22), (0, 18), (44, 26), (-6, -70))):
+                q = T((dx, dy))
+                cor = ("#FF6FA8", "#FFD23F", "#FF8A5B")[j % 3]
+                for a_ in range(5):            # florzinha de 5 pétalas
+                    an = a_ * 2 * math.pi / 5 + j
+                    ink.shape(ellipse_pts(q[0] + 8 * math.cos(an), q[1] + 8 * math.sin(an), 6.5, 6.5, 0, 10), fill=_rgba(cor), line=0)
+                ink.dot(q[0], q[1], 4.5, _rgba("#FFF6D6"))
+            gp = [T(p) for p in ((-28, -88), (28, -88), (34, -74), (-34, -74))]
+            self._shape(ink, gp, "#FFFFFF", line=borda, smooth=False)
         if P.get("mochila", 0) > 0.5:          # alças por cima dos ombros
             for side in (-1, 1):
                 self._line(ink, [T((side * 26 - f * s * 10, -76)), T((side * 30, -20))], "#3E7BD6" if not L.bow else "#F0509A", w=LINE * 1.6)
@@ -210,6 +224,26 @@ class FlatMuri(Character):
                 ink.dot(q[0], q[1], 6.5, _rgba(L.extra["colar"]))
         self._head(ink, P, C, hv, ht)
         self._arm(ink, P, "n", T((lerp(-38 * f, -6 * f, s), -62)), f, behind=False)
+
+    def _oculos_rosto(self, k: Ink, P, C, v, r, ht):
+        """Laurinha 41: óculos NO ROSTO — `oculos_grau` (armação roxa, lente clarinha, do Luisinho) e `oculos_sol`
+        (os óculos de sol da Laurinha: armação rosa, lente escura com brilho)."""
+        for canal, aro, lente, alfa in (("oculos_grau", "#8E44AD", "#CFEFFF", 0.45), ("oculos_sol", "#F0509A", "#2B2540", 0.96)):
+            if P.get(canal, 0) <= 0.5 or v.back:
+                continue
+            lentes = []
+            for side in (-1, 1):
+                e = _olho(v, C[0], r, side)
+                if e:
+                    x, c = e
+                    q = rot((x, C[1] - 8), ht, C)
+                    lentes.append(q)
+                    k.shape(ellipse_pts(q[0], q[1], 38 * c, 34, 0, 20), fill=_rgba(lente, alfa),
+                            brush=Brush(LINE * 1.3, 0.0, _rgba(aro), 0.0), dense=True, line=LINE * 1.3)
+                    if canal == "oculos_sol":   # brilho na lente escura
+                        k.shape(ellipse_pts(q[0] - 12 * c, q[1] - 12, 9 * c, 5, -0.6, 10), fill=_rgba("#FFFFFF", 0.8), line=0)
+            if len(lentes) == 2:
+                self._line(k, [(lentes[0][0] + 34, lentes[0][1] - 4), (lentes[1][0] - 34, lentes[1][1] - 4)], aro, w=LINE * 1.3)
 
     def _mochila(self, k: Ink, T, f, s):
         cor = "#3E7BD6" if not self.look.bow else "#F0509A"
@@ -452,6 +486,7 @@ class FlatMuri(Character):
                 self._line(k, [(eyes[0][0] + 30, eyes[0][1] - 4), (eyes[1][0] - 30, eyes[1][1] - 4)], "#534946", w=LINE * 0.9)
         a_m = max(-BOCA_MAX, min(BOCA_MAX, _rosto(v)[1]))          # boca anda junto com os olhos
         nx_ = C[0] + r * 0.72 * math.sin(a_m)              # boca sempre dentro da cabeça, inclusive de perfil
+        self._oculos_rosto(k, P, C, v, r, ht)
         self._mouth(k, P, rot((nx_, C[1] + 52), ht, C), f, s, line)
         self._boca_fx(k, P, rot((nx_, C[1] + 52), ht, C), f)
         if L.extra.get("bigodao_grande") and not v.back:   # BIGODÃO do vovô Ciço (Laurinha 32): enrolado nas pontas, cobre a boca
@@ -466,6 +501,11 @@ class FlatMuri(Character):
             for side in (-1, 1):
                 q = rot((nx_ + side * 26, C[1] + 34), ht, C)
                 self._shape(k, ellipse_pts(q[0], q[1], 30, 14, side * 0.35, 14), L.extra["bigodao"], line="#B8B8C8")
+        if P.get("nariz_vermelho", 0) > 0.05 and not v.back:   # Laurinha 41: o NARIZ VERMELHO do vovô ("vermelho que nem flor!") — por cima do bigode
+            q = rot((nx_, C[1] + 16), ht, C)
+            a_ = min(1.0, P["nariz_vermelho"])
+            self._shape(k, ellipse_pts(q[0], q[1], 28, 24, 0, 18), "#F2414F", line="#B8202E", alpha=a_)
+            k.shape(ellipse_pts(q[0] - 7, q[1] - 7, 6, 4.5, -0.5, 10), fill=_rgba("#FFFFFF", 0.85 * a_), line=0)
         if P.get("oculos_cabeca", 0) > 0.5 and not v.back:   # óculos EM CIMA da cabeça (Laurinha 29: "tava na cabeça dela!")
             lentes = []
             for side in (-1, 1):

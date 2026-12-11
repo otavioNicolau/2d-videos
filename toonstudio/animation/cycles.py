@@ -353,6 +353,31 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
                "rot": 0.0, "body_x": 0, "body_y": 12, "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
         (1.75, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
     ]),
+    # Fofolucos 16 "Dança do Fantasminha!": FLUTUA, FLUTUA, LEVINHO — braços molinhos abertos pros lados fazendo ONDINHA
+    # (um sobe enquanto o outro desce), o corpo BOIA (sobe e desce devagar) e balança de um lado pro outro, na ponta do pé
+    "flutua": (4, [
+        (0.0, {"hand_n_x": -190, "hand_n_y": -70, "hand_n_bend": 0.4, "paw_n": 3, "hand_f_x": 190, "hand_f_y": -15,
+               "hand_f_bend": -0.4, "paw_f": 3, "rot": -0.08, "body_x": -14, "body_y": -10, "head_tilt": 0.08,
+               "foot_n_bend": 0.5, "foot_f_bend": 0.5, "maos_frente": 0.0}),
+        (1.0, {"hand_n_x": -195, "hand_n_y": -15, "hand_f_x": 195, "hand_f_y": -70, "rot": 0.0, "body_x": 0, "body_y": 4,
+               "head_tilt": 0.0}),
+        (2.0, {"hand_n_x": -190, "hand_n_y": -70, "hand_f_x": 190, "hand_f_y": -15, "rot": 0.08, "body_x": 14, "body_y": -10,
+               "head_tilt": -0.08}),
+        (3.0, {"hand_n_x": -195, "hand_n_y": -15, "hand_f_x": 195, "hand_f_y": -70, "rot": 0.0, "body_x": 0, "body_y": 4,
+               "head_tilt": 0.0}),
+    ]),
+    # Fofolucos 16: SOME E APARECE (o esconde-achou) — 1º tempo SOME: agacha, abaixa a cabeça e tapa os olhinhos com as
+    # DUAS mãos (maos_frente: a mão de trás vem pra frente do rosto); 2º tempo APARECE: sobe de braços bem abertos pro alto
+    "some_aparece": (2, [
+        (0.0, {"hand_n_x": 15, "hand_n_y": -175, "hand_n_bend": 0.8, "paw_n": 3, "hand_f_x": -15, "hand_f_y": -175,
+               "hand_f_bend": -0.8, "paw_f": 3, "maos_frente": 1.0, "head_dy": 60, "body_y": 22, "rot": 0.0, "lid": 1.0,
+               "head_tilt": 0.0, "foot_n_bend": 0.4, "foot_f_bend": 0.4}),
+        (0.7, {"hand_n_x": 15, "hand_n_y": -175, "hand_f_x": -15, "hand_f_y": -175, "maos_frente": 1.0, "head_dy": 60,
+               "body_y": 22, "lid": 1.0}),
+        (1.0, {"hand_n_x": -220, "hand_n_y": -200, "hand_n_bend": 0.3, "hand_f_x": 220, "hand_f_y": -200, "hand_f_bend": -0.3,
+               "maos_frente": 0.0, "head_dy": 0, "body_y": -16, "lid": 0.0, "foot_n_bend": 0.0, "foot_f_bend": 0.0}),
+        (1.7, {"hand_n_x": -210, "hand_n_y": -190, "hand_f_x": 210, "hand_f_y": -190, "body_y": -10, "rot": 0.05}),
+    ]),
     # Fofolucos 15 "Sopa de Monstrinho!": MEXE, MEXE O CALDEIRÃO — as duas mãos juntas na frente da barriga fazendo
     # um círculo (a colher grande rodando), o corpo acompanha de leve e o joelho dobra no ritmo
     "mexe_caldeirao": (2, [
@@ -421,6 +446,21 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
     ]),
     # ---- passos das MURIÇOCAS (BIBLIA_VISUAL; ADR-0016): de frente, sem giro do corpo e sem pula-pula; ligados à letra
     # "bati as asinhas": cotovelos batendo como asinhas + asas zumbindo (3 poses de asa por batida)
+    # Laurinha 41 "Isso é flor? … Bate as asas, sai do chão!": os bracinhos batem GRANDE feito asas (as asas zumbem) e no
+    # 2º tempo um pulinho baixinho — o "sai do chão" (pés voltam logo pro chão: movimento B)
+    "bate_asas": (2, [
+        (0.0, {"hand_n_x": -150, "hand_n_y": -120, "hand_n_bend": 0.5, "paw_n": 3, "hand_f_x": 150, "hand_f_y": -120,
+               "hand_f_bend": -0.5, "paw_f": 3, "buzz": 1.0, "wing_phase": 0.1, "body_y": 6, "foot_n_y": 0, "foot_f_y": 0,
+               "head_tilt": 0.05}),
+        (0.5, {"hand_n_x": -170, "hand_n_y": 10, "hand_n_bend": 0.2, "hand_f_x": 170, "hand_f_y": 10, "hand_f_bend": -0.2,
+               "wing_phase": 0.6, "body_y": 14, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
+        (0.9, {"hand_n_x": -175, "hand_n_y": -170, "hand_f_x": 175, "hand_f_y": -170, "wing_phase": 0.1, "body_y": -34,
+               "foot_n_y": -26, "foot_f_y": -26, "foot_n_bend": 0.1, "foot_f_bend": 0.1, "head_tilt": -0.05}),
+        (1.25, {"hand_n_x": -170, "hand_n_y": 10, "hand_f_x": 170, "hand_f_y": 10, "wing_phase": 0.6, "body_y": 10,
+                "foot_n_y": 0, "foot_f_y": 0, "foot_n_bend": 0.3, "foot_f_bend": 0.3}),
+        (1.6, {"hand_n_x": -150, "hand_n_y": -120, "hand_f_x": 150, "hand_f_y": -120, "wing_phase": 0.1, "body_y": 2,
+               "foot_n_bend": 0.0, "foot_f_bend": 0.0}),
+    ]),
     "asinhas": (1, [
         (0.0, {"hand_n_x": -60, "hand_n_y": -50, "hand_n_bend": 0.95, "paw_n": 1, "hand_f_x": 60, "hand_f_y": -50,
                "hand_f_bend": -0.95, "paw_f": 1, "buzz": 1.0, "wing_phase": 0.15, "body_y": 2, "head_tilt": 0.04}),

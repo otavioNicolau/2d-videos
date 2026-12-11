@@ -598,3 +598,20 @@ def sacudir(char, st, a):
     keys.append((d, {"body_x": 0, "head_tilt": 0.0, "rot": 0.0, "lid": 0.0, "body_y": 0, "squash": 1.0, "mouth": "X",
                      **expression("joy")}, "inout"))
     return ActionResult(keys=keys, dur=d, ex=1)
+
+
+@action("enxergar_mal", "acting", "SEM ÓCULOS (Laurinha 41): aperta os olhinhos, inclina pra frente com a mão de viseira na "
+        "testa e procura de um lado pro outro, com a boquinha torta.", {"dur": "s"})
+def enxergar_mal(char, st, a):
+    d = _d(a, 1.6)
+    keys = [(0.0, {}, "step"),
+            (0.25, {"lid": 0.62, "lean": 0.16, "body_y": 8, "hand_n_x": 40, "hand_n_y": -150, "hand_n_bend": 0.9, "paw_n": 1,
+                    "brow_y": -0.5, "mouth": "F", "smile": 0.1, "head_dx": 0}, "out")]
+    t, k = 0.25, 0
+    while t + 0.45 < d - 0.15:              # procura: a cabeça vai de um lado pro outro, devagar
+        t += 0.45
+        k += 1
+        keys.append((t, {"head_dx": 18 if k % 2 else -18, "look_x": 0.8 if k % 2 else -0.8, "head_tilt": 0.06 if k % 2 else -0.06},
+                     "inout"))
+    keys.append((d, {"head_dx": 0, "look_x": 0.0, "head_tilt": 0.0}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)

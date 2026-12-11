@@ -23,7 +23,7 @@ from .plano import Flat, _surf
 
 W_INT, H = 2600, 1080
 CHAO_Y = 760
-CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal", "mon_pijama", "mon_pijama_escuro")
+CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal", "mon_pijama", "mon_pijama_escuro", "mon_quintal")
 GRAF_KINDS = ("raios", "xadrez", "brilho")
 CORES = {"roxo": ("#4A158F", "#9B4FF0"), "azul": ("#0A4FC0", "#3AA6FF"), "verde": ("#0B8740", "#46D677"),
          "laranja": ("#E85A08", "#FFA63A"), "rosa": ("#C2166C", "#FF6AB2"), "vermelho": ("#B00D28", "#FF4A5E")}
@@ -550,6 +550,48 @@ def jantar(rng):
     return s, W_INT
 
 
+def quintal(rng):
+    """QUINTAL da Vila Monstrinha (Fofolucos 16, "Dança do Fantasminha!"): céu azul com nuvens, morrinhos, a CASINHA da Vila
+    à esquerda (amarela, chifrinhos no telhado, janela-olho e porta em arco), cerca de madeira clarinha atrás, árvore à
+    direita, arbustos e florzinhas na grama e o CESTO de roupa ao lado da casa. O VARAL é objeto (`varal`), posto pelo
+    roteiro no meio. Cores longe das dos monstrinhos atrás deles (sem roxo/rosa/azul forte no meio da cena)."""
+    s, c = _surf(W_INT, H, ESC_CENA)
+    p = P(c)
+    _ceu_campo(p, rng, ceu=("#3FA6F2", "#A9DCFF"))
+    for x in range(540, W_INT + 40, 120):                     # cerca de madeira (tom forte: o fantasminha branco não some)
+        p.rect(x, CHAO_Y - 250, x + 70, CHAO_Y + 10, "#C98E55", r=10)
+        p.poly([(x, CHAO_Y - 250), (x + 35, CHAO_Y - 290), (x + 70, CHAO_Y - 250)], "#C98E55", smooth=False)
+    for y in (CHAO_Y - 200, CHAO_Y - 90):
+        p.rect(520, y, W_INT, y + 26, "#A8703C", r=6)
+    p.arvore(2380, CHAO_Y + 30, 560)
+    x, w_, h_ = 60, 420, 520                                                        # casinha da Vila (amarela)
+    topo = CHAO_Y - h_
+    p.rect(x, topo + 90, x + w_, CHAO_Y, "#FFC23D", r=26)
+    p.poly([(x - 30, topo + 110), (x + w_ / 2, topo - 10), (x + w_ + 30, topo + 110)], "#E07B1A", smooth=False)
+    for sd in (-1, 1):
+        bx = x + w_ / 2 + sd * 90
+        p.poly([(bx - 22, topo + 50), (bx + sd * 10, topo - 60), (bx + 26, topo + 46)], "#FFF1B8", smooth=True)
+    ox, oy = x + w_ * 0.72, topo + 230                                              # janela-olho
+    p.circ(ox, oy, 54, "#FFFFFF")
+    p.circ(ox + 6, oy + 8, 24, "#2A1630")
+    p.circ(ox - 2, oy, 8, "#FFFFFF")
+    p.rect(x + 70, CHAO_Y - 190, x + 180, CHAO_Y, "#8A4E22", r=55)                  # porta em arco
+    p.circ(x + 160, CHAO_Y - 90, 9, "#FFD23F")
+    for xb, sb in ((700, 0.9), (1880, 0.8)):
+        p.arbusto(xb, CHAO_Y + 30, sb)
+    cx_, cy_ = 600, CHAO_Y + 70                                                     # cesto de roupa (vime) com roupinha
+    p.oval(cx_, cy_ - 70, 120, 28, "#F7F7FF")
+    p.circ(cx_ - 50, cy_ - 86, 30, "#FFD3E6")
+    p.circ(cx_ + 30, cy_ - 90, 34, "#BFE3FF")
+    p.poly([(cx_ - 120, cy_ - 72), (cx_ + 120, cy_ - 72), (cx_ + 98, cy_), (cx_ - 98, cy_)], "#D9A24E", smooth=False)
+    for xx in range(-90, 100, 30):
+        p.rect(cx_ + xx - 3, cy_ - 66, cx_ + xx + 3, cy_ - 6, "#B9822F")
+    p.oval(cx_, cy_ + 4, 104, 10, "#3E9530")
+    for _ in range(40):
+        p.flor(rng.uniform(0, W_INT), rng.uniform(CHAO_Y + 60, H - 20), rng.choice(["#FFFFFF", "#FFE14D", "#FF9F6B"]), 1.1)
+    return s, W_INT
+
+
 def banheiro(rng):
     """BANHEIRO da Vila Monstrinha (Fofolucos 10, "Banho de Monstrinho!"): azulejos lilás-clarinho (a Mimi rosa e o Gogo
     verde aparecem bem), faixa de azulejos com bolinhas, janelinha redonda com céu, espelho oval e pia à esquerda,
@@ -732,7 +774,7 @@ def pijama_escuro(rng):
 
 
 SCENES = {"mon_parque": parque, "mon_vila": vila, "mon_quarto": quarto, "mon_palco": palco, "mon_noite": noite,
-          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal, "mon_pijama": pijama, "mon_pijama_escuro": pijama_escuro}
+          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal, "mon_pijama": pijama, "mon_pijama_escuro": pijama_escuro, "mon_quintal": quintal}
 
 
 # ───────────────────────── fundos gráficos ─────────────────────────
