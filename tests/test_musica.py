@@ -531,3 +531,16 @@ def test_multicanal_perfis_e_projeto(monkeypatch):
     from toonstudio.audio import composer
     assert composer.estilos()["canal"]["versao"] == "F5"
     assert "fofolucos" in composer.vozes()["vozes"]
+
+
+def test_metrica_silabas_tonica_e_verso2_casando_com_verso1():
+    from toonstudio.audio import metrica
+    assert metrica.silabas("pijama") == (3, 2) and metrica.silabas("canção") == (2, 1)
+    assert metrica.silabas("água") == (2, 2) and metrica.silabas("saiu") == (2, 1)
+    assert metrica.medir("E pulou em cima da cama!")[:2] == (8, 2)
+    assert metrica.medir("E dormiu todo mundo no chão!")[:2] == (9, 1)
+    ruim = "[Verse]\nO Zuzu vestiu o pijama,\nE pulou em cima da cama!\n\n[Verse]\nCantou baixinho uma canção,\nE dormiu todo mundo no chão!\n"
+    assert len(metrica.comparar_versos(ruim)) == 2
+    bom = "[Verse]\nO Zuzu vestiu o pijama,\nE pulou em cima da cama!\n\n[Verse]\nCantou uma canção baixinha,\nE dormiu no chão a turminha!\n"
+    assert metrica.comparar_versos(bom) == []
+    assert metrica.comparar_versos("[Verse]\nUm dois três\n\n[Verse]\nUm dois três\n") == []   # bloco repetido

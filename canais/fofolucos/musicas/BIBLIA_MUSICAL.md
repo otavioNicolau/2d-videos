@@ -41,6 +41,12 @@ animação, nota de ouvido e de olho, um ajuste por vez. Aqui só o que é difer
   pijama, comidas nojentinhas engraçadas, esportes, travessuras — **sem** conteúdo de bebê (cores/números básicos).
 - Fim de toda música: convite para o joinha e para se inscrever **com o papai e a mamãe** (regra do estúdio).
 - Nada de "que delícia"/"gostoso".
+- **Métrica do verso 2 = métrica do verso 1** (11/12/2026 — usuário: "a voz em alguns casos o Suno perde um pouco da
+  rima"): o Suno canta o verso 2 com a MESMA melodia do verso 1. Linha a linha, o verso 2 precisa ter as mesmas sílabas
+  (±1) e a mesma tônica final (oxítona "can-ÇÃO" × paroxítona "pi-JA-ma") da linha correspondente do verso 1 — senão ele
+  espreme a frase e a rima cai fora da nota longa. Até a 28 (Laurinha) o verso 2 repetia o 1 e nunca falhava; das
+  histórias novas, quase todas tinham 3–7 linhas fora. O `musica checar` mede (regra "métrica",
+  `toonstudio/audio/metrica.py`) — zerar o aviso ANTES do Suno.
 
 
 ## Duração a 130–140 BPM (21/11/2026 — usuário: "cuidado pro Suno não fazer música de 1:30")

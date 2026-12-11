@@ -23,6 +23,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 from ..core.config import ROOT, StudioError
+from . import metrica
 
 MUSICAS = ROOT / "canais" / "laurinha" / "musicas"   # canal padrão (Laurinha); o canal atual vem de _mus()
 
@@ -45,7 +46,7 @@ BARULHOS = ["splash", "blub", "ploc", "ploft", "plim", "plec", "tec", "tchibum",
             "crec", "crac", "toc", "tum", "bum", "pow", "bip", "fiu", "buuu*", "hum", "bi-bi", "fom-fom", "atchim", "smack"]
 MOVIMENTO = ["pula", "gira", "roda", "bate", "mexe", "abaixa", "levanta", "agacha", "balança", "arrasta", "pro lado",
              "pro outro", "mão pra cima", "parou", "voa", "voei", "dança", "sacode", "pisa", "estica", "aponta",
-             "palminha", "pezinho", "escova", "mostra", "conta", "tchau", "abraça"]
+             "palminha", "pezinho", "escova", "mostra", "conta", "tchau", "abraça", "boceja", "espreguiça", "deita"]
 
 
 # ───────────────────────── dados ─────────────────────────
@@ -525,6 +526,15 @@ def checar(d: Path) -> Checagem:
         ck.add("aviso", "aula", "verso com \"Sabia que…\": no máximo 1 em cada 3 músicas (o fato entra como jogo ou piada)")
     if re.search(r"^\(.*Zum, zum!\)$", letra.split("\n\n")[0], flags=re.M):
         ck.add("aviso", "abertura", "abertura genérica \"(X! Zum, zum!)\": prefira o gancho ou o som da música")
+
+    # métrica (11/12/2026): o Suno canta o verso 2 na melodia do verso 1 — sílabas/tônica diferentes perdem a rima
+    desc = metrica.comparar_versos(letra)
+    ck.metricas["metrica_versos"] = len(desc)
+    if desc:
+        ck.add("aviso", "métrica", f"{len(desc)} linha(s) do verso 2 fora da métrica do verso 1 (o Suno perde a rima): "
+               + " | ".join(desc[:3]))
+    else:
+        ck.add("ok", "métrica", "verso 2 com as mesmas sílabas e tônica final do verso 1, linha a linha")
 
     # 10 — animação
     mov = sorted({m for m in MOVIMENTO if _tem(full, m)})

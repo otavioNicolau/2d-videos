@@ -57,6 +57,12 @@ Detalhes em [REFERENCIA_ANIMADINHOS.md](REFERENCIA_ANIMADINHOS.md).
 2. **Molde que troca uma palavra** ("estica pro lado / pro outro / pra cima"; "foi o sapo? foi a formiga?"; "passou pela
    cozinha / pelo quintal / pela lua").
 3. **Rima em todo par de versos**, palavras simples.
+   **Métrica do verso 2 = métrica do verso 1** (11/12/2026 — usuário: "a voz em alguns casos o Suno perde um pouco da
+     rima"): o Suno canta o verso 2 com a MESMA melodia do verso 1. Linha a linha, o verso 2 precisa ter as mesmas sílabas
+     (±1) e a mesma tônica final (oxítona "can-ÇÃO" × paroxítona "pi-JA-ma") da linha correspondente do verso 1 — senão ele
+     espreme a frase e a rima cai fora da nota longa. Até a 28 (Laurinha) o verso 2 repetia o 1 e nunca falhava; das
+     histórias novas, quase todas tinham 3–7 linhas fora. O `musica checar` mede (regra "métrica",
+     `toonstudio/audio/metrica.py`) — zerar o aviso ANTES do Suno.
 4. **O bloco repete igual**: verso → refrão → intervalo → ponte → **o mesmo verso** → refrão → intervalo → ponte → refrão
    forte → convite. Poucas linhas diferentes (~22).
 5. **Uma voz narra a música inteira** (a Persona da ficha). Sem respostinha em todo verso: no máximo um "ê!/vai!" no refrão.
