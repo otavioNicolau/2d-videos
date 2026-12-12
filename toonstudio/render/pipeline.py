@@ -31,6 +31,56 @@ LEVEL_ANCHOR = (650, 900)
 CODE_HASH_PATHS = [ROOT / "toonstudio" / "characters", ROOT / "toonstudio" / "animation", ROOT / "toonstudio" / "drawing"]
 
 
+_TELA: dict = {}
+
+
+def _tela_invisivel() -> dict | None:
+    """11/12/2026 (usuário: "quando estiver renderizando não precisa mostrar a tela abrindo, atrapalha nas outras coisas
+    que estou fazendo"): no WSLg a janela "Godot (Ubuntu)" ignorava o `--position` fora da tela, aparecia no canto do
+    monitor e ROUBAVA O FOCO a cada plano (medido: só o Godot abre janela; OpenToonz e tcomposer não). Com o Xvfb
+    instalado (`sudo apt install xvfb`), o Godot desenha numa tela virtual particular, invisível; sem ele, fica como antes.
+    Um Xvfb por processo de build, aberto na 1ª composição e fechado no fim."""
+    if "env" in _TELA:
+        return _TELA["env"]
+    _TELA["env"] = None
+    xvfb = shutil.which("Xvfb")
+    if not xvfb:
+        print("  aviso: Xvfb não instalado — a janela do Godot vai aparecer no Windows (sudo apt install xvfb)", flush=True)
+        return None
+    import atexit
+    import socket
+
+    def conecta(n: int) -> bool:          # no WSL a pasta /tmp/.X11-unix é da tela do Windows (só leitura): o Xvfb
+        s = socket.socket(socket.AF_UNIX)  # atende pelo socket ABSTRATO do Linux, que é o que o Godot (xcb) usa
+        try:
+            s.connect(f"\0/tmp/.X11-unix/X{n}")
+            return True
+        except OSError:
+            return False
+        finally:
+            s.close()
+    for n in range(91, 100):                                     # display livre só para este build
+        if not Path(f"/tmp/.X{n}-lock").exists() and not conecta(n):
+            break
+    else:
+        return None
+    proc = subprocess.Popen([xvfb, f":{n}", "-screen", "0", "1920x1080x24", "-nolisten", "tcp"],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for _ in range(100):
+        if conecta(n):
+            break
+        time.sleep(0.1)
+    else:
+        proc.terminate()
+        print("  aviso: o Xvfb não abriu — a janela do Godot vai aparecer no Windows", flush=True)
+        return None
+    atexit.register(proc.terminate)
+    env = {k: v for k, v in os.environ.items() if k != "WAYLAND_DISPLAY"}
+    env["DISPLAY"] = f":{n}"
+    _TELA["env"] = env
+    return env
+
+
 def _palavras_do_texto(ln: dict) -> list[dict]:
     """Legenda palavra a palavra com as palavras do TEXTO da letra (o que foi escrito) e só os TEMPOS do reconhecimento
     (usuário 25/11: a legenda mostrava "LUCAS! SOMBRA", "SIU!", "ESCANDIDINHO" — palavras do Whisper, sobras da linha
@@ -478,9 +528,12 @@ class Episode:
         try:
             # 30/11 (usuário: "você consegue ocultar essa tela do render?" → opção 1 autorizada): a janela do compositor
             # abre FORA da área visível do monitor; os quadros gravados são os mesmos (conferido pixel a pixel)
-            p = subprocess.run([tool("godot"), "--path", str(GODOT_PROJECT), "--position", "-10000,-10000",
+            env = _tela_invisivel()                  # 11/12: tela virtual (Xvfb) → nenhuma janela no Windows
+            extra = ["--display-driver", "x11"] if env else []
+            p = subprocess.run([tool("godot"), "--path", str(GODOT_PROJECT), *extra, "--position", "-10000,-10000",
                                 "--write-movie", str(tmp / "f.png"),
-                                "--fixed-fps", str(self.fps), "--", f"--job={job}"], capture_output=True, timeout=1800)
+                                "--fixed-fps", str(self.fps), "--", f"--job={job}"], capture_output=True, timeout=1800,
+                               env=env)
         finally:
             if override.exists():
                 override.unlink()

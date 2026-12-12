@@ -357,6 +357,10 @@ def _camera(spec, bg: str, atores: dict, dur: float) -> dict:
             elif kind == "close":
                 y, z0 = base_y - 380 * ESCALA, max(1.15, 1.75 / ESCALA)
         z1 = z0 + 0.06
+    if z0 >= 1.3:                                            # 11/12: close/busto de ADULTO (maior) → menos zoom, mesmo enquadramento
+        t = max([_tamanho(a2.get("personagem", w2)) for w2, a2 in atores.items() if abs(a2.get("x", 960) - x) < 960 / z0] or [1.0])
+        if t > 1.0:
+            z0, z1 = max(1.0, z0 / t), max(1.0, z1 / t)
     if graphic:
         x = 960 if abs(x - 960) < 1 else x
     else:
@@ -378,12 +382,68 @@ def _camera(spec, bg: str, atores: dict, dur: float) -> dict:
             "beat": dict(BEAT_CAM)}
 
 
-def _performance(a: dict, dur: float, graphic: bool) -> dict:
+def _tamanho(who: str) -> float:
+    """Tamanho próprio do personagem (11/12/2026, usuário: "não tem diferença de um adulto pra uma criança"): os adultos
+    são maiores que as crianças. Tabela em canal.json "tamanho_personagens" ({id: fator}); TOONSTUDIO_TAMANHO_TESTE
+    (JSON) sobrepõe a tabela, para teste no laboratório antes de valer no canal."""
+    return float(_tabela_tamanho().get(who, 1.0))
+
+
+def _tabela_tamanho() -> dict:
+    import os
+    from ..core.canal import atual
+    t = os.environ.get("TOONSTUDIO_TAMANHO_TESTE")
+    return json.loads(t) if t else (atual().raw.get("tamanho_personagens") or {})
+
+
+def _padroniza(atores: dict, graphic: bool = False) -> dict:
+    """11/12/2026 (usuário: "a diferença não está padronizada"): com a tabela de tamanhos ligada, quem está NO CHÃO do
+    mesmo plano (no chão OU voando) fica com o MESMO tamanho-base — o maior `depth` que o roteiro deu (padrão 1) — e a
+    diferença criança × adulto vem só da tabela. Antes cada roteiro encolhia um ou outro (vovó 0,75, laurinha 0,85,
+    Luisinho 0,42 no nariz do vovô…) e a proporção mudava de plano para plano. Exceção só com `"escala_livre": true`
+    no ator (piada combinada com o usuário)."""
+    if not _tabela_tamanho():
+        return atores
+    chao = [w for w, a in atores.items() if not a.get("escala_livre")]
+    if not chao:
+        return atores
+    # alguém sem depth = tamanho padrão do plano para todos; todos com depth = o maior deles (cabe todo mundo junto)
+    base = None if any("depth" not in atores[w] for w in chao) else max(float(atores[w]["depth"]) for w in chao)
+    # 11/12 (42 "Segura, Papai!"): adulto 1,3× com a escala 1,7 é mais alto que o cenário — com o pé no chão a antena
+    # passava do topo em QUALQUER enquadramento. O plano todo diminui junto (mesma base, proporção mantida) até o mais
+    # alto de quem está no chão caber com folga. Quem está no ar (jogado, voando, no colo) não conta.
+    lim = None
+    for w in chao:
+        a = atores[w]
+        y = float(a.get("y", 1010 if graphic else GROUND))
+        if y < (1010 if graphic else GROUND) - 60:
+            continue
+        try:
+            h = _altura(a.get("personagem", w))
+        except Exception:
+            continue
+        cab = (y - 40) / (h * ESCALA * _tamanho(a.get("personagem", w)))
+        lim = cab if lim is None else min(lim, cab)
+    if lim is not None and lim < (base if base is not None else (1.3 if graphic else 1.0)):
+        base = round(lim, 3)
+    out = dict(atores)
+    for w in chao:
+        a = dict(atores[w])
+        if base is None:
+            a.pop("depth", None)
+        else:
+            a["depth"] = base
+        out[w] = a
+    return out
+
+
+def _performance(a: dict, dur: float, graphic: bool, who: str = "") -> dict:
     from ..animation.acting import HOLD_SIDE
     st = {"x": a.get("x", 960), "y": a.get("y", 1010 if graphic else GROUND), "turn": a.get("turn", 0.15),
           "expr": a.get("expr", "happy"), "z": a.get("z", 3)}
-    if graphic or "depth" in a or ESCALA != 1.0:
-        st["depth"] = round(a.get("depth", 1.3 if graphic else 1.0) * ESCALA, 3)
+    tam = _tamanho(a.get("personagem", who))
+    if graphic or "depth" in a or ESCALA != 1.0 or tam != 1.0:
+        st["depth"] = round(a.get("depth", 1.3 if graphic else 1.0) * ESCALA * tam, 3)
     for k in ("mochila", "bigode", "fly", "dangle"):
         if k in a:
             st[k] = a[k]
@@ -434,9 +494,9 @@ def _sem_cortar_topo(y: float, x: float, z0: float, z1: float, atores: dict, gra
             h = _altura(who)
         except Exception:
             continue
-        d = a.get("depth", 1.3 if graphic else 1.0) * ESCALA
+        d = a.get("depth", 1.3 if graphic else 1.0) * ESCALA * _tamanho(a.get("personagem", who))
         acoes = {ac.get("do") for ac in a.get("acoes", [])}
-        extra = 95 if acoes & {"jump", "pulinho", "shock_reaction"} else (45 if "rawr" in acoes else 0)   # pulo / esticão do RAWR
+        extra = 95 if acoes & {"jump", "pulinho", "shock_reaction", "bounce"} else (45 if "rawr" in acoes else 0)   # pulo / esticão do RAWR
         t = a.get("y", 1010 if graphic else GROUND) - (h + extra) * d - margem
         topo = t if topo is None else min(topo, t)
     if topo is None:
@@ -534,12 +594,12 @@ def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_
             if isinstance(sub_bg, list):
                 sub_bg = sub_bg[(occ - 1) % len(sub_bg)]
             g2 = sub_bg.startswith(GRAPHIC)
-            atores = sub.get("atores", {})
+            atores = _padroniza(sub.get("atores", {}), g2)
             _confere_elenco(atores, sid)
             for w in atores:
                 cast.setdefault(w, {"character": atores[w].get("personagem", w)})
             panel = {"background": sub_bg, "camera": _camera(sub.get("camera"), sub_bg, atores, dur),
-                     "characters": {w: _performance(a, dur, g2) for w, a in atores.items()}}
+                     "characters": {w: _performance(a, dur, g2, w) for w, a in atores.items()}}
             if sub.get("fx"):
                 panel["fx"] = sub["fx"]
             props = _objetos(sub.get("objetos"), cast, dur)       # 20/11: objetos também em cada metade da tela
@@ -550,7 +610,7 @@ def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_
                 panel["sing"] = sing
             sc["panels"].append(panel)
         return sc
-    atores = p.get("atores", {})
+    atores = _padroniza(p.get("atores", {}), bg.startswith(GRAPHIC))
     _confere_elenco(atores, sid)
     for w in atores:                                          # 28/11: `personagem` = o mesmo personagem 2x (o "reflexo" da 36)
         cast.setdefault(w, {"character": atores[w].get("personagem", w)})
@@ -558,7 +618,7 @@ def _plano_scene(p: dict, occ: int, dur: float, plines: list, t0: float, cantam_
     sc["camera"] = _camera(p.get("camera"), bg, atores, dur)
     if p.get("tremor"):                                       # 19/11: a tela treme (pisada do Dino) — shake nativo do render
         sc["camera"]["shake"] = [{"t": round(float(t), 3), "dur": 0.35, "amp": 14.0} for t in p["tremor"] if 0 <= float(t) < dur - 0.1]
-    sc["characters"] = {w: _performance(a, dur, graphic) for w, a in atores.items()}
+    sc["characters"] = {w: _performance(a, dur, graphic, w) for w, a in atores.items()}
     props = _objetos(p.get("objetos"), cast, dur)
     if props:
         sc["props"] = props

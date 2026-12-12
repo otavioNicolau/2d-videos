@@ -41,7 +41,7 @@ Já publicadas: 01 Zum Zum, Cheguei!, 02 Bate Palminha, 03 Sorriso Brilhante, 04
 | 06/07/2027 | 39 | Dança do Peixinho! | Reggae infantil | E | Luisinho |  |
 | 13/07/2027 | 40 | Quente ou Frio? | Samba infantil | D | Laurinha |  |
 | 20/07/2027 | 41 | Isso é Flor? | Forró pé de serra | A | Luisinho |  |
-| 26/07/2027 | 42 | Meu Papai | Rock infantil | R | Luisinho | **Dia dos Pais (08/08/2027)** |
+| 26/07/2027 | 42 | Segura, Papai! | Batida nova (suingueira) | R | Luisinho | **Dia dos Pais (08/08/2027)** |
 | 03/08/2027 | 43 | Dança da Minhoca | Forró piseiro | A | Luisinho |  |
 | 10/08/2027 | 44 | Vovó Patinete | Latino infantil (reggaeton/suingueira) | R | Laurinha |  |
 | 17/08/2027 | 45 | Ovinho no Ninho | Sertanejo infantil (country) | F | Laurinha |  |

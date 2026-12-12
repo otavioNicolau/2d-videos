@@ -43,7 +43,7 @@ OFENSAS = ["burro", "burra", "idiota", "chato", "chata", "feio", "feia", "gordo"
 # 02/12/2026, usuário: "o suno não consegue reproduzir de forma bonita esses barulhos — evite usar" (ex.: "Blub, blub…
 # SPLASH!"). Onomatopeia/efeito sonoro na letra sai feio no take. Só os bordões dos canais ficam (zum, zum / rawr).
 BARULHOS = ["splash", "blub", "ploc", "ploft", "plim", "plec", "tec", "tchibum", "boing", "pof", "puf", "vrum", "nhac",
-            "crec", "crac", "toc", "tum", "bum", "pow", "bip", "fiu", "buuu*", "hum", "bi-bi", "fom-fom", "atchim", "smack"]
+            "crec", "crac", "toc", "tum", "bum", "pow", "bip", "fiu", "buuu*", "hum", "bi-bi", "fom-fom", "atchim", "smack", "slurp", "ronc"]
 MOVIMENTO = ["pula", "gira", "roda", "bate", "mexe", "abaixa", "levanta", "agacha", "balança", "arrasta", "pro lado",
              "pro outro", "mão pra cima", "parou", "voa", "voei", "dança", "sacode", "pisa", "estica", "aponta",
              "palminha", "pezinho", "escova", "mostra", "conta", "tchau", "abraça", "boceja", "espreguiça", "deita"]

@@ -141,6 +141,30 @@ def lyrics_words(vocals: Path, spans: list[list[float]] | None = None) -> list[d
     return words
 
 
+def lyrics_words_janelas(vocals: Path, spans: list[list[float]], janela: float = 28.0) -> list[dict]:
+    """Transcrição em janelas curtas cortadas nos silêncios entre trechos cantados. 11/12/2026 (Fofolucos 17): na música
+    inteira o Whisper entrou em loop (repetiu verso/ponte no lugar do refrão 2) e o alinhamento ficou com 67%;
+    em janelas de ≤28 s ele não se perde."""
+    a, sr = sf.read(vocals, dtype="float32")
+    dur = len(a) / sr
+    grupos, cur = [], []
+    for s, e in spans:
+        if cur and e - cur[0][0] > janela:
+            grupos.append(cur)
+            cur = []
+        cur.append((s, e))
+    if cur:
+        grupos.append(cur)
+    words = []
+    for g in grupos:
+        t0, t1 = max(0.0, g[0][0] - 0.3), min(dur, g[-1][1] + 0.3)
+        with tempfile.TemporaryDirectory() as td:
+            pedaco = Path(td) / "pedaco.wav"
+            sf.write(pedaco, a[int(t0 * sr):int(t1 * sr)], sr)
+            words += [w for w in _asr_words(pedaco, t0) if t0 <= w["s"] < t1]
+    return sorted(words, key=lambda w: w["s"])
+
+
 def lines_from_words(words: list[dict], gap: float = 0.55, max_words: int = 7) -> list[dict]:
     """Agrupa palavras em versos (para legenda e cenas): quebra em pausa ou pontuação."""
     lines, cur = [], []
@@ -194,6 +218,12 @@ def analyze(project_dir: Path, log=print, musica: Path | None = None) -> Path:
         from . import composer
         log("alinhando a letra conhecida…")
         al = align_known_lyrics(words, composer.secoes(musica), va)
+        if al["coverage"] < 0.8:
+            log(f"  só {round(100 * al['coverage'])}% alinhado — transcrevendo de novo em janelas curtas…")
+            w2 = lyrics_words_janelas(vocals, va)
+            al2 = align_known_lyrics(w2, composer.secoes(musica), va)
+            if al2["coverage"] > al["coverage"]:
+                words, al = w2, al2
         lines, sections, coverage = al["lines"], al["sections"], al["coverage"]
         log(f"  {round(100 * coverage)}% das palavras da letra com tempo reconhecido; o resto interpolado")
         (adir / "letra.json").write_text(json.dumps({"source": f"letra conhecida: {musica.name}", "words": words,

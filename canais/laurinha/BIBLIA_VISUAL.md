@@ -93,6 +93,16 @@ Proporções: cabeça ≈ 50 % da altura total; olhos grandes (elipse branca + p
 em forma escura com língua; braços e pernas **em traço**, com mãos de 3 dedos; corpo em gota. Silhueta reconhecível
 pelas antenas + asas + abdômen listrado.
 
+**Tamanho adulto × criança (11/12/2026, aprovado pelo usuário):** crianças (Laurinha, Luisinho, Joaninha, Formiguinha…)
+= 1,0; adultos (Mamãe, Vovó, Vovô, Vovô Ciço, Mamãe Formiga, Papai) = **1,3×** — mesma proporção em TODO plano. Todos do
+mesmo plano partem do mesmo tamanho-base (nada de encolher um personagem solto no roteiro); close de adulto usa menos
+zoom para o mesmo enquadramento; entre dois adultos, ~800 de x. Exceção (alguém minúsculo numa piada) só com
+`"escala_livre": true` e combinada com o usuário. Tabela em `canais/laurinha/canal.json` → `tamanho_personagens`.
+
+**Papai (11/12/2026, aprovado pelo usuário — Laurinha 42):** mesmo modelo de muriçoca, corpo verde `#9BD46E`,
+abdômen listrado verde `#4E9E3A`/amarelo, tênis verde com sola amarela, topetinho em espiral e sobrancelha marcada
+(puxou o Luisinho) e **bigode castanho** `#8A5A34` pequeno e alto — a boca sempre aparece. Adulto = 1,3×.
+
 Partes separadas para animação: cabeça, olhos, pálpebras, boca (bocas de fala), antenas, asas (2 poses + batida),
 corpo, abdômen, braços, pernas, tênis.
 

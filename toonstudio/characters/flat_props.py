@@ -63,7 +63,7 @@ def ln(k: Ink, pts, col: str, w: float = LINE, alpha: float = 1.0):
 ITEMS = ("copo_leite", "copo_vazio", "banana", "banana_mordida", "pente", "garrafinha", "carrinho", "sombrinha", "escova",
          "suco", "fatia_bolo", "fatia_grande", "escova_pasta", "escova_guitarra", "apito", "sapato", "estrela_natal", "sorvete",
          "baqueta", "saxofone", "pao_queijo", "pao_queijo_mordido", "baqueta_a4", "limao", "limao_mordido", "limonada",
-         "biscoito", "biscoito_mordido", "lupa", "brigadeiro", "brigadeiro_mordido")
+         "biscoito", "biscoito_mordido", "lupa", "brigadeiro", "brigadeiro_mordido", "copo_agua", "ursinho", "livrinho")
 
 
 ITEM_SCALE = 1.6
@@ -86,6 +86,46 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         if name == "copo_leite":
             shape(k, Q([(-21, -48), (21, -48), (17, 14), (-17, 14)]), PAL["leite"], line="#C9D6E0", smooth=False)
         ln(k, Q([(-12, -54), (-9, 6)]), "#FFFFFF", w=LINE * 0.8)
+    elif name == "copo_agua":                                          # Fofolucos 17: "eu quero um copo d'água!"
+        shape(k, Q([(-24, -64), (24, -64), (18, 18), (-18, 18)]), PAL["vidro"], line="#7FB6DB", alpha=0.9, smooth=False)
+        shape(k, Q([(-21, -40), (21, -40), (17, 14), (-17, 14)]), "#7CC8FF", line="#4FA3E0", alpha=0.9, smooth=False)
+        ln(k, Q([(-12, -54), (-9, 6)]), "#FFFFFF", w=LINE * 0.8)
+    elif name == "chave_inglesa":                                      # Laurinha 42: o papai conserta a bicicleta
+        u = S * 0.6
+        hx0, hy0 = q(0, 0)
+        _capsula(k, (hx0, hy0 + 8 * u), (hx0, hy0 - 70 * u), 9 * u, "#A9B4BF", "#5E6A76")          # cabo
+        cx, cy = hx0, hy0 - 86 * u
+        shape(k, [(cx - 22 * u, cy + 14 * u), (cx - 22 * u, cy - 30 * u), (cx - 6 * u, cy - 30 * u), (cx - 6 * u, cy - 8 * u),
+                  (cx + 6 * u, cy - 8 * u), (cx + 6 * u, cy - 30 * u), (cx + 22 * u, cy - 30 * u), (cx + 22 * u, cy + 14 * u)],
+              "#A9B4BF", line="#5E6A76", smooth=False)                                    # boca aberta da chave
+    elif name == "livrinho":                                           # Fofolucos 17: "só mais uma historinha!"
+        x, y = q(0, -44)
+        u = S * 1.1
+        for sx, cor in ((-1, "#FF6FB1"), (1, "#FF8FC4")):                 # livro aberto: duas capas
+            shape(k, [(x, y - 26 * u), (x + sx * 46 * u, y - 34 * u), (x + sx * 46 * u, y + 24 * u), (x, y + 30 * u)], cor, smooth=False)
+            shape(k, [(x + sx * 3 * u, y - 22 * u), (x + sx * 41 * u, y - 29 * u), (x + sx * 41 * u, y + 19 * u), (x + sx * 3 * u, y + 25 * u)],
+                  "#FFFDF4", smooth=False)
+        shape(k, ellipse_pts(x - 22 * u, y - 4 * u, 9 * u, 9 * u, 0, 14), "#FFD23F", line=None)        # desenho: estrelinha/lua
+        shape(k, ellipse_pts(x + 22 * u, y - 4 * u, 10 * u, 10 * u, 0, 14), "#FFE88A", line=None)
+        shape(k, ellipse_pts(x + 26 * u, y - 7 * u, 8 * u, 8 * u, 0, 14), "#FFFDF4", line=None)
+    elif name == "ursinho":                                            # Fofolucos 17: o ursinho de pelúcia do Zuzu
+        x, y = q(0, -40)
+        u = S * 1.15
+        mar, mar2, foc = "#B9824F", "#9C6A3C", "#F1D3AE"
+        for sx in (-1, 1):                                             # perninhas e bracinhos
+            shape(k, ellipse_pts(x + sx * 15 * u, y + 30 * u, 11 * u, 9 * u, 0, 16), mar2)
+            shape(k, ellipse_pts(x + sx * 24 * u, y + 4 * u, 8 * u, 12 * u, sx * 0.5, 16), mar2)
+        shape(k, ellipse_pts(x, y + 12 * u, 22 * u, 24 * u, 0, 24), mar)                       # barriga
+        shape(k, ellipse_pts(x, y + 15 * u, 12 * u, 13 * u, 0, 20), foc)
+        for sx in (-1, 1):                                             # orelhas
+            shape(k, ellipse_pts(x + sx * 17 * u, y - 34 * u, 9 * u, 9 * u, 0, 16), mar)
+            shape(k, ellipse_pts(x + sx * 17 * u, y - 34 * u, 5 * u, 5 * u, 0, 12), foc)
+        shape(k, ellipse_pts(x, y - 20 * u, 22 * u, 19 * u, 0, 24), mar)                       # cabeça
+        shape(k, ellipse_pts(x, y - 14 * u, 10 * u, 7 * u, 0, 16), foc)                        # focinho
+        shape(k, ellipse_pts(x, y - 17 * u, 3.6 * u, 2.6 * u, 0, 10), "#3A2418", line=None)
+        for sx in (-1, 1):
+            shape(k, ellipse_pts(x + sx * 8 * u, y - 25 * u, 2.8 * u, 3.2 * u, 0, 10), "#3A2418", line=None)
+        ln(k, [(x - 7 * u, y + 2 * u), (x, y + 5 * u), (x + 7 * u, y + 2 * u)], "#E85A7A", w=LINE * 1.6)   # lacinho
     elif name in ("banana", "banana_mordida"):
         _banana(k, Q, q, name == "banana_mordida")
     elif name in ("pao_queijo", "pao_queijo_mordido"):                 # pãozinho de queijo na mão (24)
@@ -434,13 +474,14 @@ class Cama(_Prop):
     """Cama vista de frente: cabeceira, colchão e travesseiro (fica ATRÁS do personagem; o lençol vem na frente)."""
 
     def __init__(self):
-        super().__init__("cama", "Cama", (900, 560), (450, 520), 420, {})
+        super().__init__("cama", "Cama", (900, 560), (450, 520), 420, {"pula": 0.0})
 
     def paint(self, k, P):
         cor = P.get("cor", PAL["madeira"])
+        pula = max(-0.5, min(1.0, P.get("pula", 0.0)))           # Fofolucos 17: o colchão AFUNDA quando o Zuzu pula (−: estufa)
         shape(k, [(-300, 0), (-300, -330), (-220, -400), (220, -400), (300, -330), (300, 0)], cor)
-        box(k, -320, -150, 320, -40, PAL["colchao"], line="#C9D6E0", r=24)
-        box(k, -200, -230, 40, -140, PAL["travesseiro"], line="#E2D3A6", r=40)
+        box(k, -320, -150 + 24 * pula, 320, -40, PAL["colchao"], line="#C9D6E0", r=24)
+        box(k, -200, -230 + 30 * pula, 40, -140 + 24 * pula, PAL["travesseiro"], line="#E2D3A6", r=40)
         for x in (-280, 280):
             box(k, x - 18, -40, x + 18, 0, cor, r=6)
 
@@ -4854,11 +4895,13 @@ class Panelao(_Prop):
     """PANELÃO de pipoca do vovô Ciço (Laurinha 34 "Pula Pipoca!"): panela grande de alumínio com alças, TAMPA e foguinho
     embaixo. `tampa` 0 fechada → 1 levantada (o vovô olha dentro), `ploc` fase das pipocas que pulam pra fora (0 = nenhuma),
     `cheio` 0→1 pipoca aparecendo na boca da panela, `fogo` 1 chamas embaixo (fase em `chama`), `treme` fase do tremor
-    (o milho esquentando). Origem = meio de baixo (o fogareiro)."""
+    (o milho esquentando). `queimada` 0→1 (Laurinha 42, o papai queima a pipoca): as pipocas ficam pretinhas e sai
+    fumaça cinza-escura da boca da panela (fase em `fumaca`). Origem = meio de baixo (o fogareiro)."""
 
     def __init__(self):
         super().__init__("panelao", "Panelão de pipoca", (1000, 900), (500, 840), 420,
-                         {"tampa": 0.0, "ploc": 0.0, "cheio": 0.0, "fogo": 1.0, "chama": 0.0, "treme": 0.0})
+                         {"tampa": 0.0, "ploc": 0.0, "cheio": 0.0, "fogo": 1.0, "chama": 0.0, "treme": 0.0,
+                          "queimada": 0.0, "fumaca": 0.0})
 
     def paint(self, k, P):
         c01 = lambda v: max(0.0, min(1.0, v))
@@ -4880,7 +4923,7 @@ class Panelao(_Prop):
         if ch > 0.02:                                                   # pipoca aparecendo na boca
             for j in range(9):
                 x = -180 + j * 45
-                _pipoca(k, x, -300 - 18 * ch - (j % 2) * 14 * ch, 26 + 6 * (j % 3), j)
+                _pipoca(k, x, -300 - 18 * ch - (j % 2) * 14 * ch, 26 + 6 * (j % 3), j, queimada=c01(P["queimada"]))
         ta = c01(P["tampa"])
         ang, dy = -0.5 * ta, -160 * ta
         k.c.save()
@@ -4897,17 +4940,26 @@ class Panelao(_Prop):
                 sx = (-1 if j % 2 else 1) * (60 + 40 * j)
                 x = sx * u
                 y = -330 - 380 * math.sin(math.pi * u) + 80 * u
-                _pipoca(k, x, y, 30, j)
+                _pipoca(k, x, y, 30, j, queimada=c01(P["queimada"]))
+        q = c01(P["queimada"])
+        if q > 0.02:                                                    # fumaça da pipoca queimada (cinza-escura, subindo)
+            for j in range(4):
+                fase = (P["fumaca"] + j / 4) % 1.0
+                x = -110 + j * 75 + 40 * math.sin(fase * 6 + j)
+                y = -360 - 420 * fase
+                shape(k, ellipse_pts(x, y, 55 + 60 * fase, 45 + 45 * fase, 0, 18), "#5A5560", line=None,
+                      alpha=0.75 * q * (1 - fase))
 
 
-def _pipoca(k, x, y, r, semente=0, miolo=True):
+def _pipoca(k, x, y, r, semente=0, miolo=True, queimada=0.0):
     """uma pipoca estourada: nuvenzinha branca-creme de 4 bolinhas com o miolo amarelinho (sem miolo quando tem carinha)."""
     for i, (dx, dy, rr) in enumerate(((-0.45, 0.1, 0.62), (0.45, 0.05, 0.6), (0.0, -0.45, 0.66), (0.0, 0.35, 0.58))):
         a = (semente * 1.3) % 6.28
         rx = dx * math.cos(a) - dy * math.sin(a)
         ry = dx * math.sin(a) + dy * math.cos(a)
-        shape(k, ellipse_pts(x + rx * r, y + ry * r, rr * r, rr * r, 0, 14), "#FFF8E1", line="#D9C49A")
-    if miolo:
+        cor, lin = ("#FFF8E1", "#D9C49A") if queimada < 0.5 else ("#4A3A30", "#2A201A")
+        shape(k, ellipse_pts(x + rx * r, y + ry * r, rr * r, rr * r, 0, 14), cor, line=lin)
+    if miolo and queimada < 0.5:
         shape(k, ellipse_pts(x + 0.1 * r, y + 0.1 * r, 0.25 * r, 0.2 * r, 0, 10), "#FFD86B", line=None)
 
 
@@ -5358,3 +5410,66 @@ class Caracol(_Prop):
 
 
 PROPS.update({"guarda_chuva": GuardaChuva, "caracol": Caracol})
+
+
+class Zzz(_Prop):
+    """Fofolucos 17: o "Zzz" de quem dorme — três Z (pequeno → grande) subindo em diagonal e sumindo, em ciclo.
+    `fase` 0→1 anda o ciclo (no roteiro: linear do começo ao fim do plano, ex.: 0 → 2,5 voltas); `lado` 1/-1."""
+
+    def __init__(self):
+        super().__init__("zzz", "Zzz", (420, 520), (60, 500), 300, {"fase": 0.0, "lado": 1.0})
+
+    def paint(self, k, P):
+        lado = 1.0 if P.get("lado", 1.0) >= 0 else -1.0
+        for j in range(3):
+            u = (P["fase"] + j / 3.0) % 1.0                      # cada Z nasce embaixo, sobe e some
+            a = max(0.0, min(1.0, u * 5.0, (1.0 - u) * 3.0))
+            if a <= 0.01:
+                continue
+            size = 70 + 90 * u
+            x, y = lado * (40 + 200 * u), -40 - 380 * u
+            cor = _rgba("#FFFFFF", a)
+            _texto(k, "Z", x, y, size, cor, contorno=_rgba("#5A4FCF", a), borda=0.14)
+
+
+PROPS.update({"zzz": Zzz})
+
+
+class Abajur(_Prop):
+    """Fofolucos 17 ("Deixa a luz acesa!"): criado-mudo com ABAJUR de cúpula amarela. `liga` 0 = apagado → 1 = aceso
+    (cúpula clara e halo de luz em volta)."""
+
+    def __init__(self):
+        super().__init__("abajur", "Abajur", (700, 760), (350, 720), 380, {"liga": 1.0})
+
+    def paint(self, k, P):
+        lg = max(0.0, min(1.0, P["liga"]))
+        if lg > 0.02:
+            shape(k, ellipse_pts(0, -330, 230, 210, 0, 36), "#FFF3B0", line=None, alpha=0.38 * lg)
+            shape(k, ellipse_pts(0, -330, 140, 125, 0, 30), "#FFF6C9", line=None, alpha=0.4 * lg)
+        box(k, -150, -190, 150, 0, "#8E6BD8", r=14)                     # criado-mudo lilás com gavetinha
+        box(k, -120, -150, 120, -80, "#A98BEA", r=10)
+        shape(k, ellipse_pts(0, -115, 12, 12, 0, 12), "#FFD23F")
+        shape(k, ellipse_pts(0, -200, 60, 16, 0, 20), "#5B4AA0")         # pé do abajur
+        box(k, -10, -300, 10, -200, "#5B4AA0", r=5)
+        off, on = "#C9A93A", "#FFE066"
+        cor = "#%02X%02X%02X" % tuple(round(int(off[i:i + 2], 16) + (int(on[i:i + 2], 16) - int(off[i:i + 2], 16)) * lg) for i in (1, 3, 5))
+        shape(k, [(-110, -290), (110, -290), (70, -410), (-70, -410)], cor, smooth=False)     # cúpula
+        shape(k, [(-110, -290), (110, -290), (106, -278), (-106, -278)], dark(cor, 0.85), smooth=False)
+
+
+PROPS.update({"abajur": Abajur})
+
+
+class Pelucia(_Prop):
+    """Fofolucos 17: o URSINHO do Zuzu solto, sentadinho na cama. `pulo` 0→1 = sobe (quando o Zuzu pula na cama o colchão
+    afunda e o ursinho quica junto)."""
+
+    def __init__(self):
+        super().__init__("pelucia", "Ursinho solto", (420, 560), (210, 520), 300, {"pulo": 0.0})
+
+    def paint(self, k, P):
+        draw_item(k, "ursinho", (0.0, -60.0 - 170.0 * max(-0.2, min(1.2, P["pulo"]))), f=1.0)
+
+
+PROPS.update({"pelucia": Pelucia})

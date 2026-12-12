@@ -1,0 +1,9526 @@
+{
+ "schema": "roteiro-1.0",
+ "escala_personagens": 1.45,
+ "nota": "Roteiro do canal Fofolucos — 17 'Monstrinho Não Quer Dormir!' (take inteiro, 2:32, batida nova de suingueira, nota 4,9; não-Dança): hora de dormir no QUARTO DO ZUZU (cenário novo `mon_quarto_zuzu`, sempre igual: cama em 1850, abajur em 2330) com a CAMA que afunda (canal novo `pula`) e o ABAJUR (prop novo); PIJAMA (canal novo), copo d'água, URSINHO e LIVRINHO (itens novos); a LUA de carinha no céu sem lua pintada (`mon_noite_lua`); bocejar/dormir (ações novas) e o Zzz (prop novo); a virada: a turma vem ajudar, conta carneirinho e quem dorme no chão é ela — o Zuzu cobre todo mundo e dorme juntinho; refrão 2 = o sonho; no fim a lua fecha os olhinhos. Gerado por scripts/roteiros/fo17_monstrinho_nao_quer_dormir.py.",
+ "partes": {
+  "intro#1": [
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 420,
+        "zoom": 1.5,
+        "zoom_fim": 1.6
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "lu": {
+         "id": "lua",
+         "x": 1300,
+         "y": 760,
+         "z": 0,
+         "depth": 0.55,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lid": 1.0,
+            "brilho": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.4,
+           "pose": {
+            "boca": 0.8
+           },
+           "ease": "out"
+          },
+          {
+           "t": 0.9,
+           "pose": {
+            "boca": 0.1
+           },
+           "ease": "out",
+           "in": 0.47
+          },
+          {
+           "t": 1.4,
+           "pose": {
+            "boca": 0.7
+           },
+           "ease": "out",
+           "in": 0.47
+          },
+          {
+           "t": 1.9,
+           "pose": {
+            "boca": 0.0
+           },
+           "ease": "out",
+           "in": 0.47
+          },
+          {
+           "t": 5.11,
+           "pose": {
+            "lid": 0.0
+           },
+           "ease": "linear",
+           "in": 5.08
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 300,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 300.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 5.11,
+           "pose": {
+            "x": 520.0
+           },
+           "ease": "linear",
+           "in": 5.08
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1250,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1250,
+         "turn": -0.2,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "look_around",
+           "dur": "resto"
+          },
+          {
+           "t": 2.93,
+           "do": "rawr",
+           "dur": 0.9
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "cm_a": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8
+        },
+        "lc_a": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "HORA DE DORMIR?",
+      "color": "azul"
+     },
+     {
+      "t": 2.93,
+      "text": "RAWR!",
+      "color": "vermelho"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1700,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "NÃO QUERO, NÃO!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.47,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 1.44
+       },
+       {
+        "t": 1.82,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.47,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 1.44
+       },
+       {
+        "t": 1.97,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.57,
+        "pose": {
+         "pulo": 0.25
+        },
+        "ease": "out",
+        "in": 1.54
+       },
+       {
+        "t": 1.82,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.22
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1900,
+      "turn": 0.15,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "careta",
+        "dur": "resto"
+       },
+       {
+        "t": 1.47,
+        "do": "lingua",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_xadrez_verde",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 330,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "mimi": {
+      "x": 770,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.38,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "teco": {
+      "x": 1210,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.46,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     },
+     "bilu": {
+      "x": 1650,
+      "turn": -0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.54,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "seg": 2.6,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "de noite, no quarto do Zuzu: ele pula na cama e não quer saber de dormir",
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.15,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.12
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.86,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.96,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.03,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.28,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 1.84,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.15,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.12
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.86,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.96,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.03,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.38,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 1.84,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.28,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.25
+       },
+       {
+        "t": 0.52,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.16,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.4,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 0.98,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1250,
+     "y": 470,
+     "zoom": 1.25,
+     "zoom_fim": 1.4
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "lá fora a lua já está no céu… e de olho na janela do Zuzu",
+    "objetos": {
+     "lu": {
+      "id": "lua",
+      "x": 1250,
+      "y": 820,
+      "z": 0,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lid": 0.0,
+         "brilho": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "lid": 0.45
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     },
+     "na": {
+      "id": "nuvem",
+      "x": 500,
+      "y": 340,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "x": 760.0
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     },
+     "nb": {
+      "id": "nuvem",
+      "x": 1900,
+      "y": 400,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 1900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "x": 1680.0
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     },
+     "nc": {
+      "id": "nuvem",
+      "x": 2350,
+      "y": 330,
+      "z": 0,
+      "depth": 0.25,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 2350.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.44,
+        "pose": {
+         "x": 2150.0
+        },
+        "ease": "linear",
+        "in": 2.41
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "verso#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1250,
+     "y": 520,
+     "zoom": 1.0,
+     "zoom_fim": 1.12
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "A LUA JÁ SUBIU NO CÉU…",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "lu": {
+      "id": "lua",
+      "x": 1250,
+      "y": 704,
+      "z": 0,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lid": 0.0,
+         "brilho": 0.0,
+         "y": 704.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.46,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.58,
+        "pose": {
+         "lid": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.87,
+        "pose": {
+         "y": 534.0
+        },
+        "ease": "linear",
+        "in": 4.84
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 300,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.87,
+        "pose": {
+         "x": 520.0
+        },
+        "ease": "linear",
+        "in": 4.84
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "O ZUZU VESTIU O PIJAMA!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1150,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 1.54,
+        "do": "turn",
+        "dur": 0.5,
+        "to": -0.35
+       },
+       {
+        "t": 2.09,
+        "do": "cheguei",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.89,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_banheiro",
+    "camera": {
+     "x": 700,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "ESCOVOU OS SEUS DENTINHOS",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 700,
+      "turn": -0.25,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "escovar_dentes",
+        "dur": "resto",
+        "lado": "frente"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E PULOU EM CIMA DA CAMA!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.66,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.63
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.37,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 1.47,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.54,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.79,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 2.25,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 2.35,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.66,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.63
+       },
+       {
+        "t": 1.01,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.37,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 1.47,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.54,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.89,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 2.25,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 2.35,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.79,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.76
+       },
+       {
+        "t": 1.03,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.91,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.61,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 170
+       },
+       {
+        "t": 1.49,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 170
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1850,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "EU QUERO UM COPO D'ÁGUA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.2,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.17
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.2,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.17
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "pulo": 0.25
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.55,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.22
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1965,
+      "turn": -0.15,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "beber",
+        "dur": "resto",
+        "item": "copo_agua"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1980,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "EU QUERO O MEU URSINHO!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.0,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.97
+       },
+       {
+        "t": 1.35,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.0,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.97
+       },
+       {
+        "t": 1.5,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.15,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "segurar",
+        "dur": "resto",
+        "item": "ursinho"
+       },
+       {
+        "t": 1.0,
+        "do": "abraco",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DEIXA A LUZ ACESA!",
+      "color": "amarelo"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.39,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.36
+       },
+       {
+        "t": 0.74,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.39,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.36
+       },
+       {
+        "t": 0.89,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.49,
+        "pose": {
+         "pulo": 0.25
+        },
+        "ease": "out",
+        "in": 0.46
+       },
+       {
+        "t": 0.74,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.22
+       }
+      ]
+     },
+     "ab": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "liga": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.1,
+        "pose": {
+         "liga": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1965,
+      "turn": 0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.39,
+        "do": "shock_reaction",
+        "dur": 0.6
+       },
+       {
+        "t": 0.89,
+        "do": "point",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1850,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "SÓ MAIS UM POUQUINHO!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.15,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.12
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.15,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.12
+       },
+       {
+        "t": 0.65,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.25,
+        "pose": {
+         "pulo": 0.25
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.5,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.22
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "fofinho",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.33,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.23,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.2
+       },
+       {
+        "t": 0.47,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.11,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.35,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1965,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 0.93,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1560,
+     "y": 520,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.23,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.2
+       },
+       {
+        "t": 0.47,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 420,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "objetos": {
+        "lu": {
+         "id": "lua",
+         "x": 1300,
+         "y": 760,
+         "z": 0,
+         "depth": 0.55,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lid": 0.0,
+            "brilho": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.3,
+           "pose": {
+            "boca": 0.6
+           },
+           "ease": "out"
+          },
+          {
+           "t": 0.8,
+           "pose": {
+            "boca": 0.0
+           },
+           "ease": "out",
+           "in": 0.47
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "lid": 0.5
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.14,
+           "pose": {
+            "x": 1120.0
+           },
+           "ease": "linear",
+           "in": 2.11
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1850,
+        "y": 560,
+        "zoom": 1.3,
+        "zoom_fim": 1.38
+       },
+       "objetos": {
+        "cmd": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.35,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.23,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 1.79,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.07
+          }
+         ]
+        },
+        "lcd": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.45,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.33,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 1.79,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.07
+          }
+         ]
+        },
+        "urd": {
+         "id": "pelucia",
+         "x": 1660,
+         "y": 840,
+         "z": 4,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.23,
+           "pose": {
+            "pulo": 0.6
+           },
+           "ease": "out",
+           "in": 0.2
+          },
+          {
+           "t": 0.47,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "out",
+           "in": 0.21
+          },
+          {
+           "t": 1.11,
+           "pose": {
+            "pulo": 0.6
+           },
+           "ease": "out",
+           "in": 0.61
+          },
+          {
+           "t": 1.35,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "out",
+           "in": 0.21
+          }
+         ]
+        },
+        "ab_a": {
+         "id": "abajur",
+         "x": 2330,
+         "y": 935,
+         "z": 2,
+         "depth": 0.72,
+         "pose": {
+          "liga": 1.0
+         }
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1850,
+         "turn": -0.2,
+         "z": 3,
+         "acoes": [
+          {
+           "t": 0.05,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          },
+          {
+           "t": 0.93,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          }
+         ],
+         "y": 930,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1700,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "tremor": [
+     0.01
+    ],
+    "callout": [
+     {
+      "t": 0.01,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.01,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.0
+       },
+       {
+        "t": 0.36,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.01,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.0
+       },
+       {
+        "t": 0.51,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.25,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.01,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.61,
+        "do": "segurar",
+        "dur": "resto",
+        "item": "livrinho",
+        "pose": "alto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1000,
+      "turn": 0.25,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ],
+      "segura": "ursinho",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1500
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.23,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.2
+       },
+       {
+        "t": 0.47,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": -0.25,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": -0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "cabeca"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1640,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "tremor": [
+     0.3
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.65,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.27
+       },
+       {
+        "t": 0.8,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "pulo": 0.25
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 0.65,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.22
+       }
+      ]
+     },
+     "ab": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.3,
+        "pose": {
+         "liga": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 1.0,
+        "do": "bounce",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#2": [
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1150,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "objetos": {
+        "zd": {
+         "id": "zzz",
+         "x": 1240,
+         "y": 600,
+         "z": 8,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": 1.0,
+            "fase": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "fase": 1.06
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        },
+        "cb": {
+         "id": "lencol",
+         "x": 1150,
+         "y": 985,
+         "z": 5,
+         "depth": 0.9
+        },
+        "cm_a": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8
+        },
+        "lc_a": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1150,
+         "turn": 0.1,
+         "z": 3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dormir",
+           "dur": "resto",
+           "sentado": 1
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1150,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "objetos": {
+        "c0": {
+         "id": "carneirinho",
+         "x": 500,
+         "y": 880,
+         "z": 1,
+         "depth": 0.4,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": 1.0,
+            "pulo": 0.0,
+            "altura": 1.4,
+            "x": 500.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.58,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "linear",
+           "in": 0.55
+          },
+          {
+           "t": 0.9,
+           "pose": {
+            "pulo": 0.5
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 1.22,
+           "pose": {
+            "pulo": 1.0
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 1.24,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "x": 1800.0
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 300,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 300.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "x": 520.0
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1150,
+         "turn": 0.2,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "dance",
+           "dur": "resto",
+           "style": "pulinho"
+          }
+         ],
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "ce": {
+      "id": "cerquinha",
+      "x": 1250,
+      "y": 930,
+      "z": 3,
+      "depth": 0.6
+     },
+     "c1": {
+      "id": "carneirinho",
+      "x": 650,
+      "y": 930,
+      "z": 5,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 650.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.58,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.55
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.22,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1850.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1920.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 500,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 2000,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "ce2": {
+      "id": "cerquinha",
+      "x": 1300,
+      "y": 930,
+      "z": 3,
+      "depth": 0.6
+     },
+     "c2": {
+      "id": "carneirinho",
+      "x": 1950,
+      "y": 930,
+      "z": 5,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 1950.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.54,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.51
+       },
+       {
+        "t": 0.86,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.19,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.3
+       },
+       {
+        "t": 1.21,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 650.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.67,
+        "pose": {
+         "x": 1120.0
+        },
+        "ease": "linear",
+        "in": 1.64
+       }
+      ]
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 550,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 2050,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "bilu"
+    ],
+    "tremor": [
+     0.01
+    ],
+    "callout": [
+     {
+      "t": 0.01,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "c3": {
+      "id": "carneirinho",
+      "x": 500,
+      "y": 860,
+      "z": 1,
+      "depth": 0.35,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.58,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.55
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.22,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2100.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2320.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 1300,
+      "turn": 0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.01,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.71,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1300,
+     "y": 480,
+     "zoom": 1.3,
+     "zoom_fim": 1.42
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "lu": {
+      "id": "lua",
+      "x": 1000,
+      "y": 700,
+      "z": 0,
+      "depth": 0.45,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lid": 0.0,
+         "brilho": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.2,
+        "pose": {
+         "boca": 0.7
+        },
+        "ease": "out"
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "boca": 0.0
+        },
+        "ease": "out",
+        "in": 0.47
+       },
+       {
+        "t": 0.89,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.0,
+        "pose": {
+         "lid": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "c4": {
+      "id": "carneirinho",
+      "x": 700,
+      "y": 900,
+      "z": 1,
+      "depth": 0.4,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.56,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.53
+       },
+       {
+        "t": 0.89,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.3
+       },
+       {
+        "t": 1.21,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 2000.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 1700,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "ce5": {
+      "id": "cerquinha",
+      "x": 1450,
+      "y": 930,
+      "z": 3,
+      "depth": 0.6
+     },
+     "c5": {
+      "id": "carneirinho",
+      "x": 900,
+      "y": 930,
+      "z": 5,
+      "depth": 0.5,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.58,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.55
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.22,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.24,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 2000.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 1700,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 1700.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.74,
+        "pose": {
+         "x": 1920.0
+        },
+        "ease": "linear",
+        "in": 1.71
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 650,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 180
+       },
+       {
+        "t": 0.9,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 2250,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "c6": {
+      "id": "carneirinho",
+      "x": 300,
+      "y": 900,
+      "z": 1,
+      "depth": 0.4,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 300.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.56,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.53
+       },
+       {
+        "t": 0.89,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.3
+       },
+       {
+        "t": 1.21,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 1100.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "c7": {
+      "id": "carneirinho",
+      "x": 1500,
+      "y": 900,
+      "z": 1,
+      "depth": 0.4,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "pulo": 0.0,
+         "altura": 1.4,
+         "x": 1500.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.56,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "linear",
+        "in": 0.53
+       },
+       {
+        "t": 0.89,
+        "pose": {
+         "pulo": 0.5
+        },
+        "ease": "linear",
+        "in": 0.3
+       },
+       {
+        "t": 1.21,
+        "pose": {
+         "pulo": 1.0
+        },
+        "ease": "linear",
+        "in": 0.29
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "x": 2300.0
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 900,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "roda"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1700,
+      "turn": -0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dance",
+        "dur": "resto",
+        "style": "roda"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "tremor": [
+     0.0
+    ],
+    "callout": [
+     {
+      "t": 0.0,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "l7": {
+      "id": "lua",
+      "x": 1700,
+      "y": 640,
+      "z": 0,
+      "depth": 0.35,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lid": 0.0,
+         "brilho": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "lid": 0.4
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 2100,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 2100.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.27,
+        "pose": {
+         "x": 2320.0
+        },
+        "ease": "linear",
+        "in": 1.24
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1150,
+      "turn": -0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.6,
+        "do": "segurar",
+        "dur": "resto",
+        "item": "livrinho",
+        "pose": "alto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "refrao#3": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1400,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.33,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 0.93,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 600,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.06,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1200,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.12,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1350,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "nhoque"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "nhoque": {
+      "x": 950,
+      "turn": 0.25,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1750,
+      "turn": -0.25,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.12,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1850,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "objetos": {
+        "cmd": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.35,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.23,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 1.76,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.04
+          }
+         ]
+        },
+        "lcd": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.45,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.33,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 1.76,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.04
+          }
+         ]
+        },
+        "ab_a": {
+         "id": "abajur",
+         "x": 2330,
+         "y": 935,
+         "z": 2,
+         "depth": 0.72,
+         "pose": {
+          "liga": 1.0
+         }
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1850,
+         "turn": 0.0,
+         "z": 3,
+         "acoes": [
+          {
+           "t": 0.05,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          },
+          {
+           "t": 0.93,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          }
+         ],
+         "y": 930,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 420,
+        "zoom": 1.5,
+        "zoom_fim": 1.58
+       },
+       "objetos": {
+        "lu": {
+         "id": "lua",
+         "x": 1300,
+         "y": 760,
+         "z": 0,
+         "depth": 0.55,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lid": 0.0,
+            "brilho": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.2,
+           "pose": {
+            "boca": 1.0
+           },
+           "ease": "out"
+          },
+          {
+           "t": 0.9,
+           "pose": {
+            "boca": 0.2
+           },
+           "ease": "out",
+           "in": 0.67
+          },
+          {
+           "t": 0.9,
+           "pose": {
+            "lid": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.02,
+           "pose": {
+            "lid": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.74,
+           "pose": {
+            "x": 1120.0
+           },
+           "ease": "linear",
+           "in": 1.71
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "tremor": [
+     0.03
+    ],
+    "callout": [
+     {
+      "t": 0.03,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.13,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.1
+       },
+       {
+        "t": 0.48,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.13,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.1
+       },
+       {
+        "t": 0.63,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 550,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.03,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.73,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1200,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.08,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.73,
+        "do": "bounce",
+        "dur": "resto"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1850,
+      "turn": -0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.13,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.78,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1450,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.33,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.23,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.2
+       },
+       {
+        "t": 0.47,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.11,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.35,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 0.93,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     },
+     "zuzu": {
+      "x": 800,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.06,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1400,
+      "turn": 0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.12,
+        "do": "dance",
+        "dur": "resto",
+        "style": "pulinho"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1850,
+     "y": 520,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "teco"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "PULA, PULA NA CAMINHA!",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 1.76,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.04
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.1,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.45,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.81,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 0.98,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.33,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.69,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 1.76,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.04
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.23,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.2
+       },
+       {
+        "t": 0.47,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.11,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.35,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "teco": {
+      "x": 1850,
+      "turn": 0.15,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.05,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       },
+       {
+        "t": 0.93,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "MONSTRINHO NÃO QUER DORMIR!",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.16,
+        "pose": {
+         "pula": 0.3
+        },
+        "ease": "out",
+        "in": 0.13
+       },
+       {
+        "t": 0.38,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.19
+       },
+       {
+        "t": 0.6,
+        "pose": {
+         "pula": 0.3
+        },
+        "ease": "out",
+        "in": 0.19
+       },
+       {
+        "t": 0.82,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.19
+       },
+       {
+        "t": 1.04,
+        "pose": {
+         "pula": 0.3
+        },
+        "ease": "out",
+        "in": 0.19
+       },
+       {
+        "t": 1.26,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.19
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.16,
+        "pose": {
+         "arrumado": 0.75
+        },
+        "ease": "out",
+        "in": 0.13
+       },
+       {
+        "t": 0.6,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.41
+       },
+       {
+        "t": 1.04,
+        "pose": {
+         "arrumado": 0.75
+        },
+        "ease": "out",
+        "in": 0.41
+       },
+       {
+        "t": 1.48,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.41
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 500,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1150,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.08,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 1850,
+      "turn": -0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.16,
+        "do": "dance",
+        "dur": "resto",
+        "style": "festa"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1350,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "tremor": [
+     0.03
+    ],
+    "callout": [
+     {
+      "t": 0.03,
+      "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+      "color": "vermelho"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 1300,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.03,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.63,
+        "do": "segurar",
+        "dur": "resto",
+        "item": "livrinho",
+        "pose": "alto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 650,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.11,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.83,
+        "do": "bocejar",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1950,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "rawr",
+        "dur": 0.6
+       },
+       {
+        "t": 0.93,
+        "do": "bocejar",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    }
+   }
+  ],
+  "intervalo#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_roxo",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "flash": true,
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! RAWR!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 560,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1360,
+      "turn": -0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 0.85
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1850,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "cmd": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.35,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "pula": 0.6
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.23,
+           "pose": {
+            "pula": -0.1
+           },
+           "ease": "out",
+           "in": 0.22
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "pula": 1.0
+           },
+           "ease": "out",
+           "in": 0.43
+          },
+          {
+           "t": 1.79,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.07
+          }
+         ]
+        },
+        "lcd": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.1,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.45,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 0.81,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 0.91,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.07
+          },
+          {
+           "t": 0.98,
+           "pose": {
+            "arrumado": 0.55
+           },
+           "ease": "out",
+           "in": 0.04
+          },
+          {
+           "t": 1.33,
+           "pose": {
+            "arrumado": 0.85
+           },
+           "ease": "out",
+           "in": 0.32
+          },
+          {
+           "t": 1.69,
+           "pose": {
+            "arrumado": 0.35
+           },
+           "ease": "out",
+           "in": 0.33
+          },
+          {
+           "t": 1.79,
+           "pose": {
+            "arrumado": 0.9
+           },
+           "ease": "out",
+           "in": 0.07
+          }
+         ]
+        },
+        "urd": {
+         "id": "pelucia",
+         "x": 1660,
+         "y": 840,
+         "z": 4,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.23,
+           "pose": {
+            "pulo": 0.6
+           },
+           "ease": "out",
+           "in": 0.2
+          },
+          {
+           "t": 0.47,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "out",
+           "in": 0.21
+          },
+          {
+           "t": 1.11,
+           "pose": {
+            "pulo": 0.6
+           },
+           "ease": "out",
+           "in": 0.61
+          },
+          {
+           "t": 1.35,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "out",
+           "in": 0.21
+          }
+         ]
+        },
+        "ab_a": {
+         "id": "abajur",
+         "x": 2330,
+         "y": 935,
+         "z": 2,
+         "depth": 0.72,
+         "pose": {
+          "liga": 1.0
+         }
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1850,
+         "turn": 0.0,
+         "z": 3,
+         "acoes": [
+          {
+           "t": 0.05,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          },
+          {
+           "t": 0.93,
+           "do": "jump",
+           "dur": 0.8,
+           "height": 150
+          }
+         ],
+         "y": 930,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.4,
+        "zoom_fim": 1.48
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.2,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "look_around",
+           "dur": "resto"
+          },
+          {
+           "t": 1.06,
+           "do": "tocar",
+           "dur": "resto",
+           "parte": "cabeca"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 1700,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 1700.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.87,
+           "pose": {
+            "x": 1920.0
+           },
+           "ease": "linear",
+           "in": 1.84
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 600,
+         "y": 390,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.87,
+           "pose": {
+            "x": 820.0
+           },
+           "ease": "linear",
+           "in": 1.84
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "seg": 4.2,
+    "cenario": "mon_noite_lua",
+    "camera": {
+     "x": 1000,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1500
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "titulo": "a turma ouve o pula-pula no quarto do Zuzu e vem ajudar, de mansinho, pela noite",
+    "objetos": {
+     "lt": {
+      "id": "lua",
+      "x": 2050,
+      "y": 600,
+      "z": 0,
+      "depth": 0.35,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lid": 0.0,
+         "brilho": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.12,
+        "pose": {
+         "lid": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.24,
+        "pose": {
+         "lid": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nv0": {
+      "id": "nuvem",
+      "x": 900,
+      "y": 330,
+      "z": 0,
+      "depth": 0.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "cara": 0.0,
+         "x": 900.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 4.17,
+        "pose": {
+         "x": 1120.0
+        },
+        "ease": "linear",
+        "in": 4.14
+       }
+      ]
+     }
+    },
+    "atores": {
+     "gogo": {
+      "x": 500,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "dur": 4.03,
+        "to_x": 1650.0
+       }
+      ]
+     },
+     "bilu": {
+      "x": -100,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.25,
+        "do": "sneak",
+        "dur": 3.78,
+        "to_x": 1000.0
+       }
+      ]
+     },
+     "teco": {
+      "x": -700,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.5,
+        "do": "sneak",
+        "dur": 3.53,
+        "to_x": 350.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1400,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "titulo": "chegaram! o Zuzu leva um susto na cama — e a Mimi e o Nhoque entram rindo",
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 0.75,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.37
+       },
+       {
+        "t": 0.9,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": -0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "shock_reaction",
+        "dur": 0.8
+       },
+       {
+        "t": 2.25,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 300,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "walk",
+        "dur": 2.46,
+        "to_x": 1150.0
+       },
+       {
+        "t": 2.87,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     },
+     "mimi": {
+      "x": -400,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "walk",
+        "dur": 2.46,
+        "to_x": 500.0
+       },
+       {
+        "t": 2.67,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "ponte#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "BOCEJA BEM GRANDE!",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "bocejar",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "ESPREGUIÇA PRO ALTO!",
+      "color": "verde"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 600,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "espreguicar",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1250,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "espreguicar",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1900,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "espreguicar",
+        "dur": "resto"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "DEITA DE LADINHO…",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "zp": {
+      "id": "zzz",
+      "x": 960,
+      "y": 610,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "fase": 1.04
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "zq": {
+      "id": "zzz",
+      "x": 1530,
+      "y": 610,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.71,
+        "pose": {
+         "fase": 1.04
+        },
+        "ease": "linear",
+        "in": 1.68
+       }
+      ]
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 850,
+      "turn": 0.15,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1650,
+      "turn": -0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": -1.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "flash": true,
+    "fx": [
+     "estrelas"
+    ],
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "E PULA DE UM SALTO!",
+      "color": "laranja"
+     }
+    ],
+    "atores": {
+     "gogo": {
+      "x": 600,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 190
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1250,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.15,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 210
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1900,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 190
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   }
+  ],
+  "verso#2": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "gogo"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "A TURMA VEIO PRA AJUDAR,",
+      "color": "verde"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.78,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 1.75
+       },
+       {
+        "t": 2.13,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.78,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 1.75
+       },
+       {
+        "t": 2.28,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": -0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 1.78,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 500,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1150,
+      "turn": 0.25,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "wave",
+        "dur": "resto"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1150,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "mimi"
+    ],
+    "fx": [
+     "notas"
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CANTOU UMA CANÇÃO BAIXINHA,",
+      "color": "rosa"
+     }
+    ],
+    "atores": {
+     "mimi": {
+      "x": 500,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1150,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ]
+     },
+     "teco": {
+      "x": 1800,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "dance",
+        "dur": "resto",
+        "style": "balanco"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "cantam": [
+        "teco"
+       ],
+       "atores": {
+        "teco": {
+         "x": 950,
+         "turn": 0.25,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "pensar",
+           "dur": "resto"
+          },
+          {
+           "t": 1.59,
+           "do": "point",
+           "dur": "resto"
+          }
+         ]
+        },
+        "bilu": {
+         "x": 1700,
+         "turn": -0.25,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.3,
+           "do": "pensar",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "cm_a": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8
+        },
+        "lc_a": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "objetos": {
+        "cv": {
+         "id": "cerquinha",
+         "x": 1300,
+         "y": 930,
+         "z": 3,
+         "depth": 0.6
+        },
+        "v1": {
+         "id": "carneirinho",
+         "x": 600,
+         "y": 930,
+         "z": 5,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": 1.0,
+            "pulo": 0.0,
+            "altura": 1.4,
+            "x": 600.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.65,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "linear",
+           "in": 0.62
+          },
+          {
+           "t": 0.97,
+           "pose": {
+            "pulo": 0.5
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 1.29,
+           "pose": {
+            "pulo": 1.0
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 1.31,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.88,
+           "pose": {
+            "x": 2000.0
+           },
+           "ease": "linear",
+           "in": 1.85
+          }
+         ]
+        },
+        "v2": {
+         "id": "carneirinho",
+         "x": 300,
+         "y": 930,
+         "z": 5,
+         "depth": 0.5,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": 1.0,
+            "pulo": 0.0,
+            "altura": 1.4,
+            "x": 300.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 1.76,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "linear",
+           "in": 1.73
+          },
+          {
+           "t": 2.08,
+           "pose": {
+            "pulo": 0.5
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 2.4,
+           "pose": {
+            "pulo": 1.0
+           },
+           "ease": "linear",
+           "in": 0.29
+          },
+          {
+           "t": 2.42,
+           "pose": {
+            "pulo": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.47,
+           "pose": {
+            "x": 2000.0
+           },
+           "ease": "linear",
+           "in": 3.44
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CONTOU CADA CARNEIRINHO…",
+      "color": "azul"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.0,
+     0.2
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E DORMIU NO CHÃO A TURMINHA!",
+      "color": "roxo"
+     }
+    ],
+    "objetos": {
+     "za": {
+      "id": "zzz",
+      "x": 640,
+      "y": 640,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "fase": 2.12
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     },
+     "zb": {
+      "id": "zzz",
+      "x": 1820,
+      "y": 640,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 3.54,
+        "pose": {
+         "fase": 2.12
+        },
+        "ease": "linear",
+        "in": 3.51
+       }
+      ]
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    },
+    "atores": {
+     "bilu": {
+      "x": 600,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     },
+     "teco": {
+      "x": 1200,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": -1.0
+       }
+      ]
+     },
+     "mimi": {
+      "x": 1800,
+      "turn": -0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.4,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1850,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.2,
+     0.2
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "O ZUZU ACHOU GRAÇA,",
+      "color": "laranja"
+     }
+    ],
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.62,
+        "pose": {
+         "pula": 0.25
+        },
+        "ease": "out",
+        "in": 0.59
+       },
+       {
+        "t": 0.97,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.32
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.62,
+        "pose": {
+         "arrumado": 0.7
+        },
+        "ease": "out",
+        "in": 0.59
+       },
+       {
+        "t": 1.12,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.47
+       }
+      ]
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": -0.3,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "look_around",
+        "dur": "resto"
+       },
+       {
+        "t": 0.62,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1200,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.2,
+     0.25
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "COBRIU CADA AMIGUINHO,",
+      "color": "azul"
+     }
+    ],
+    "objetos": {
+     "cb1": {
+      "id": "lencol",
+      "x": 875,
+      "y": 985,
+      "z": 5,
+      "depth": 0.9,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.91,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "out",
+        "in": 0.88
+       }
+      ]
+     },
+     "zc": {
+      "id": "zzz",
+      "x": 600,
+      "y": 640,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.14,
+        "pose": {
+         "fase": 1.29
+        },
+        "ease": "linear",
+        "in": 2.11
+       }
+      ]
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1800,
+      "turn": -0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.31,
+        "do": "puxar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.21,
+        "do": "sorriso",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 600,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1150,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": -1.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.25,
+     0.3
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "BOCEJOU BEM GRANDE…",
+      "color": "roxo"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.1,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "bocejar",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1400,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.3,
+     0.42
+    ],
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "E DORMIU JUNTINHO!",
+      "color": "rosa"
+     }
+    ],
+    "objetos": {
+     "cb1": {
+      "id": "lencol",
+      "x": 760,
+      "y": 985,
+      "z": 5,
+      "depth": 0.9
+     },
+     "cb2": {
+      "id": "lencol",
+      "x": 1800,
+      "y": 985,
+      "z": 5,
+      "depth": 0.9
+     },
+     "zj": {
+      "id": "zzz",
+      "x": 1300,
+      "y": 600,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": 1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.17,
+        "pose": {
+         "fase": 1.31
+        },
+        "ease": "linear",
+        "in": 2.14
+       }
+      ]
+     },
+     "ab": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "liga": 0.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 500,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1020,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1540,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": -1.0
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "teco": {
+      "x": 2060,
+      "turn": -0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": -1.0
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "intervalo#2": [
+   {
+    "seg": 2.87,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1325,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.42,
+     0.42
+    ],
+    "titulo": "no meio da noite o Zuzu abre um olhinho… e olha pra cama",
+    "objetos": {
+     "zi": {
+      "id": "zzz",
+      "x": 1040,
+      "y": 600,
+      "z": 8,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "lado": -1.0,
+         "fase": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 2.81,
+        "pose": {
+         "fase": 1.69
+        },
+        "ease": "linear",
+        "in": 2.78
+       }
+      ]
+     },
+     "cb": {
+      "id": "lencol",
+      "x": 1325,
+      "y": 985,
+      "z": 5,
+      "depth": 0.9
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1700,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": 0.4,
+        "sentado": 1
+       },
+       {
+        "t": 0.4,
+        "do": "acordar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.72,
+        "do": "look_around",
+        "dur": "resto"
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 950,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "dormir",
+        "dur": "resto",
+        "sentado": 1,
+        "lado": 1.0
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 2.54,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1500,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1640
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.42,
+     0.4
+    ],
+    "titulo": "vai de mansinho até a cama, na ponta do pé",
+    "atores": {
+     "zuzu": {
+      "x": 1000,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.0,
+        "do": "sneak",
+        "dur": 2.34,
+        "to_x": 1550.0
+       }
+      ],
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 0.0
+      }
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1500,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.4,
+     0.0
+    ],
+    "titulo": "e PULA na cama! a turma acorda, acende a luz e ri",
+    "objetos": {
+     "cm": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.6,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.06,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 1.16,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.48,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 2.04,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "pula": 0.6
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 2.36,
+        "pose": {
+         "pula": -0.1
+        },
+        "ease": "out",
+        "in": 0.22
+       },
+       {
+        "t": 2.82,
+        "pose": {
+         "pula": 1.0
+        },
+        "ease": "out",
+        "in": 0.43
+       },
+       {
+        "t": 2.92,
+        "pose": {
+         "pula": 0.0
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "lc": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "arrumado": 1.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.35,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 0.7,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.06,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 1.16,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 1.23,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 1.58,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 1.94,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 2.04,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       },
+       {
+        "t": 2.11,
+        "pose": {
+         "arrumado": 0.55
+        },
+        "ease": "out",
+        "in": 0.04
+       },
+       {
+        "t": 2.46,
+        "pose": {
+         "arrumado": 0.85
+        },
+        "ease": "out",
+        "in": 0.32
+       },
+       {
+        "t": 2.82,
+        "pose": {
+         "arrumado": 0.35
+        },
+        "ease": "out",
+        "in": 0.33
+       },
+       {
+        "t": 2.92,
+        "pose": {
+         "arrumado": 0.9
+        },
+        "ease": "out",
+        "in": 0.07
+       }
+      ]
+     },
+     "ur": {
+      "id": "pelucia",
+      "x": 1660,
+      "y": 840,
+      "z": 4,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 0.48,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.45
+       },
+       {
+        "t": 0.72,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 1.36,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       },
+       {
+        "t": 2.24,
+        "pose": {
+         "pulo": 0.6
+        },
+        "ease": "out",
+        "in": 0.61
+       },
+       {
+        "t": 2.48,
+        "pose": {
+         "pulo": 0.0
+        },
+        "ease": "out",
+        "in": 0.21
+       }
+      ]
+     },
+     "ab": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "liga": 0.0
+        },
+        "ease": "step"
+       },
+       {
+        "t": 1.37,
+        "pose": {
+         "liga": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 1850,
+      "turn": 0.0,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 170
+       },
+       {
+        "t": 1.18,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 170
+       },
+       {
+        "t": 2.06,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 170
+       }
+      ],
+      "y": 930,
+      "depth": 0.8,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     },
+     "gogo": {
+      "x": 550,
+      "turn": 0.3,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "acordar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.67,
+        "do": "laugh",
+        "dur": "resto"
+       }
+      ]
+     },
+     "nhoque": {
+      "x": 1200,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.45,
+        "do": "acordar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.82,
+        "do": "jump",
+        "dur": 0.8,
+        "height": 150
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "final#1": [
+   {
+    "linhas": 1,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1300,
+     "y": 560,
+     "zoom": 1.55,
+     "zoom_fim": 1.62
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "E VOCÊ? DORME CEDINHO?",
+      "color": "azul"
+     }
+    ],
+    "atores": {
+     "zuzu": {
+      "x": 1300,
+      "turn": 0.0,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "apontar_camera",
+        "dur": "resto"
+       },
+       {
+        "t": 1.72,
+        "do": "bocejar",
+        "dur": "resto"
+       }
+      ],
+      "expr": "joy",
+      "segura": "ursinho",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    },
+    "objetos": {
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     }
+    }
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_brilho_rosa",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.2,
+      "text": "DÁ UM JOINHA!",
+      "color": "azul"
+     }
+    ],
+    "fx": [
+     "estrelas"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "objetos": {
+     "joinha": {
+      "x": 1380,
+      "y": 900,
+      "z": 3,
+      "depth": 1.3,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 640,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "bacana",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "tela_dividida": {
+     "layout": "vertical",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "cantam": [
+        "mimi"
+       ],
+       "atores": {
+        "mimi": {
+         "x": 1300,
+         "turn": 0.2,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.1,
+           "do": "point",
+           "dur": "resto"
+          }
+         ],
+         "segura": "livrinho"
+        }
+       },
+       "objetos": {
+        "cm_a": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8
+        },
+        "lc_a": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 600,
+        "zoom": 1.35,
+        "zoom_fim": 1.42
+       },
+       "atores": {
+        "gogo": {
+         "x": 1300,
+         "turn": -0.2,
+         "z": 6,
+         "acoes": [
+          {
+           "t": 0.2,
+           "do": "wave",
+           "dur": "resto"
+          }
+         ]
+        }
+       },
+       "objetos": {
+        "nv0": {
+         "id": "nuvem",
+         "x": 900,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 900.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.17,
+           "pose": {
+            "x": 1120.0
+           },
+           "ease": "linear",
+           "in": 2.14
+          }
+         ]
+        },
+        "nv1": {
+         "id": "nuvem",
+         "x": 2000,
+         "y": 390,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 2000.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 2.17,
+           "pose": {
+            "x": 2220.0
+           },
+           "ease": "linear",
+           "in": 2.14
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.3,
+      "text": "CHAMA O PAPAI E A MAMÃE!",
+      "color": "verde"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   },
+   {
+    "linhas": 1,
+    "cenario": "mon_raios_azul",
+    "camera": {
+     "x": 960,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.06
+    },
+    "callout": [
+     {
+      "t": 0.5,
+      "text": "INSCREVA-SE!",
+      "color": "vermelho"
+     }
+    ],
+    "fx": [
+     "coracoes"
+    ],
+    "cantam": [
+     "zuzu"
+    ],
+    "objetos": {
+     "botao": {
+      "id": "botao_inscrever",
+      "x": 1260,
+      "y": 760,
+      "z": 3,
+      "depth": 1.2,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "escala": 0.0,
+         "aperta": 0.0
+        }
+       },
+       {
+        "t": 0.4,
+        "pose": {
+         "escala": 1.0
+        },
+        "ease": "back",
+        "in": 0.37
+       },
+       {
+        "t": 1.6,
+        "pose": {
+         "aperta": 1.0
+        },
+        "ease": "out",
+        "in": 1.57
+       },
+       {
+        "t": 1.9,
+        "pose": {
+         "aperta": 0.0
+        },
+        "ease": "in",
+        "in": 0.27
+       }
+      ]
+     }
+    },
+    "atores": {
+     "zuzu": {
+      "x": 560,
+      "turn": 0.2,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "point",
+        "dur": "resto"
+       },
+       {
+        "t": 1.6,
+        "do": "rawr",
+        "dur": "resto"
+       }
+      ],
+      "y": 1010,
+      "depth": 1.0,
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   },
+   {
+    "seg": 0.0,
+    "cenario": "mon_quarto_zuzu",
+    "camera": {
+     "x": 1250,
+     "y": 560,
+     "zoom": 1.0,
+     "zoom_fim": 1.08,
+     "x_fim": 1450
+    },
+    "cantam": [
+     "zuzu"
+    ],
+    "escurece": [
+     0.0,
+     0.15
+    ],
+    "titulo": "agora sim: a turma boceja e senta no cobertor; o Zuzu vai pra cama com o ursinho",
+    "objetos": {
+     "cb1": {
+      "id": "lencol",
+      "x": 850,
+      "y": 985,
+      "z": 5,
+      "depth": 0.9
+     },
+     "cm_a": {
+      "id": "cama",
+      "x": 1850,
+      "y": 930,
+      "z": 1,
+      "depth": 0.8
+     },
+     "lc_a": {
+      "id": "lencol",
+      "x": 1850,
+      "y": 935,
+      "z": 5,
+      "depth": 0.76
+     },
+     "ab_a": {
+      "id": "abajur",
+      "x": 2330,
+      "y": 935,
+      "z": 2,
+      "depth": 0.72,
+      "pose": {
+       "liga": 1.0
+      }
+     }
+    },
+    "atores": {
+     "mimi": {
+      "x": 600,
+      "turn": 0.2,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.1,
+        "do": "bocejar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.54,
+        "do": "sit",
+        "dur": "resto"
+       }
+      ]
+     },
+     "bilu": {
+      "x": 1100,
+      "turn": 0.1,
+      "z": 3,
+      "acoes": [
+       {
+        "t": 0.3,
+        "do": "bocejar",
+        "dur": "resto"
+       },
+       {
+        "t": 1.8,
+        "do": "sit",
+        "dur": "resto"
+       }
+      ]
+     },
+     "zuzu": {
+      "x": 1700,
+      "turn": 0.4,
+      "z": 6,
+      "acoes": [
+       {
+        "t": 0.2,
+        "do": "walk",
+        "dur": 1.8,
+        "to_x": 2050.0
+       }
+      ],
+      "segura": "ursinho",
+      "keys": [
+       {
+        "t": 0.0,
+        "pose": {
+         "pijama": 1.0
+        },
+        "ease": "step"
+       }
+      ]
+     }
+    }
+   }
+  ],
+  "final#2": [
+   {
+    "tela_dividida": {
+     "layout": "diagonal",
+     "paineis": [
+      {
+       "cenario": "mon_quarto_zuzu",
+       "camera": {
+        "x": 1850,
+        "y": 600,
+        "zoom": 1.3,
+        "zoom_fim": 1.4
+       },
+       "cantam": [
+        "zuzu"
+       ],
+       "objetos": {
+        "cmf": {
+         "id": "cama",
+         "x": 1850,
+         "y": 930,
+         "z": 1,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.35,
+           "pose": {
+            "pula": 0.0
+           },
+           "ease": "out",
+           "in": 0.32
+          }
+         ]
+        },
+        "lcf": {
+         "id": "lencol",
+         "x": 1850,
+         "y": 935,
+         "z": 5,
+         "depth": 0.76,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 0.5,
+           "pose": {
+            "arrumado": 1.0
+           },
+           "ease": "out",
+           "in": 0.47
+          }
+         ]
+        },
+        "abf": {
+         "id": "abajur",
+         "x": 2330,
+         "y": 935,
+         "z": 2,
+         "depth": 0.72,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "liga": 1.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 3.15,
+           "pose": {
+            "liga": 0.0
+           },
+           "ease": "step"
+          }
+         ]
+        },
+        "zf": {
+         "id": "zzz",
+         "x": 1950,
+         "y": 520,
+         "z": 8,
+         "depth": 0.8,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lado": 1.0,
+            "fase": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 5.67,
+           "pose": {
+            "fase": 3.37
+           },
+           "ease": "linear",
+           "in": 5.64
+          }
+         ]
+        }
+       },
+       "atores": {
+        "zuzu": {
+         "x": 1850,
+         "turn": 0.0,
+         "z": 3,
+         "acoes": [
+          {
+           "t": 0.0,
+           "do": "wave",
+           "dur": "resto"
+          },
+          {
+           "t": 1.72,
+           "do": "rawr",
+           "dur": 0.6
+          },
+          {
+           "t": 2.87,
+           "do": "dormir",
+           "dur": "resto",
+           "lado": 1.0
+          }
+         ],
+         "y": 930,
+         "depth": 0.8,
+         "segura": "ursinho",
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "pijama": 1.0
+           },
+           "ease": "step"
+          }
+         ]
+        }
+       }
+      },
+      {
+       "cenario": "mon_noite_lua",
+       "camera": {
+        "x": 1300,
+        "y": 420,
+        "zoom": 1.5,
+        "zoom_fim": 1.6
+       },
+       "objetos": {
+        "lu": {
+         "id": "lua",
+         "x": 1300,
+         "y": 760,
+         "z": 0,
+         "depth": 0.55,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "lid": 0.0,
+            "brilho": 0.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 5.67,
+           "pose": {
+            "lid": 1.0
+           },
+           "ease": "linear",
+           "in": 5.64
+          }
+         ]
+        },
+        "nv0": {
+         "id": "nuvem",
+         "x": 300,
+         "y": 330,
+         "z": 0,
+         "depth": 0.3,
+         "keys": [
+          {
+           "t": 0.0,
+           "pose": {
+            "cara": 0.0,
+            "x": 300.0
+           },
+           "ease": "step"
+          },
+          {
+           "t": 5.67,
+           "pose": {
+            "x": 520.0
+           },
+           "ease": "linear",
+           "in": 5.64
+          }
+         ]
+        }
+       }
+      }
+     ]
+    },
+    "linhas": 1,
+    "callout": [
+     {
+      "t": 0.1,
+      "text": "FOFOLUCOS! BOA NOITE! RAWR!",
+      "color": "roxo"
+     }
+    ],
+    "cantam": [
+     "zuzu"
+    ]
+   }
+  ]
+ }
+}

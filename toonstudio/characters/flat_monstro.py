@@ -51,6 +51,7 @@ class FlatMonstro(FlatMuri):
         return k.shape(ellipse_pts(x, y, rx, ry, ang, 28), fill=_rgba(cor, alpha), line=0)
 
     PIJAMA = "#2E2B55"                                       # Fofolucos 14: pijama azul-noite com OSSINHOS brancos
+    PIJAMA_LISTRA = ("#7FB2FF", "#EAF3FF")                  # Fofolucos 17: pijama azul-céu de listras (contrasta com o laranja do Zuzu)
 
     def _osso(self, k: Ink, a, b, P, w=9.0):
         """um ossinho branco de a até b (pontas arredondadas em dupla, como osso de desenho); brilha no escuro (`brilho_osso`)."""
@@ -123,6 +124,15 @@ class FlatMonstro(FlatMuri):
                     for sd in (-1, 1):
                         self._osso(ink, c0, T((f * s * 8 + sd * lg * (1 - 0.35 * s), dy + 10)), P, w=10)
                 self._osso(ink, T((f * s * 8 - 26, 0)), T((f * s * 8 + 26, 0)), P, w=10)     # bacia
+        pj = P.get("pijama", 0.0) >= 0.5
+        if pj:                                                  # Fofolucos 17: PIJAMA azul-céu de listras brancas
+            self._shape(ink, corpo, self.PIJAMA_LISTRA[0])
+            for dy, hw in ((-70, 40), (-50, 52), (-30, 56), (-10, 52)):
+                self._line(ink, [T((-hw * 0.96, dy)), T((hw * 0.96, dy))], self.PIJAMA_LISTRA[1], w=7)
+            if not v.back:
+                for dy in (-62, -40, -18):                        # botõezinhos
+                    q = T((f * s * 10, dy + 9))
+                    self._blob(ink, q[0], q[1], 5, 5, "#FFD23F")
         est = P.get("estufa", 0.0)
         if est > 0.01 and L.extra.get("pelagem"):          # Fofolucos 10: o pelo SECA e ESTUFA — vira uma nuvem fofa redondinha
             cc = T((0, -122))
@@ -245,6 +255,12 @@ class FlatMonstro(FlatMuri):
             self._line(k, [S, E, H], dark(self.PIJAMA, 0.85 if behind else 1.0), w=LIMB_M)
             self._osso(k, S, E, P, w=7)
             self._osso(k, E, H, P, w=7)
+        elif P.get("pijama", 0.0) >= 0.5:                      # manga do pijama até o punho; a mãozinha continua do monstrinho
+            manga = dark(self.PIJAMA_LISTRA[0], 0.85 if behind else 1.0)
+            pu = (lerp(E[0], H[0], 0.78), lerp(E[1], H[1], 0.78))
+            self._line(k, [S, E, H], col, w=LIMB_M)
+            self._line(k, [S, E, pu], manga, w=LIMB_M + 2)
+            self._blob(k, pu[0], pu[1], LIMB_M * 0.62, LIMB_M * 0.62, self.PIJAMA_LISTRA[1])
         else:
             self._line(k, [S, E, H], col, w=LIMB_M)
         item = P.get("holding", "") if which == "n" else P.get("holding_f", "")
@@ -276,6 +292,9 @@ class FlatMonstro(FlatMuri):
             self._line(k, [Hp, K, A], dark(self.PIJAMA, 0.85 if behind else 1.0), w=LIMB_M)
             self._osso(k, Hp, K, P, w=7)
             self._osso(k, K, A, P, w=7)
+        elif P.get("pijama", 0.0) >= 0.5:                      # calça do pijama
+            self._line(k, [Hp, K, A], dark(self.PIJAMA_LISTRA[0], 0.85 if behind else 1.0), w=LIMB_M + 2)
+            self._blob(k, A[0], A[1], LIMB_M * 0.6, LIMB_M * 0.45, self.PIJAMA_LISTRA[1])
         else:
             self._line(k, [Hp, K, A], dark(L.body, 0.8 if behind else 0.9), w=LIMB_M)
         cx, cy = A[0] + f * 8, A[1] + 6

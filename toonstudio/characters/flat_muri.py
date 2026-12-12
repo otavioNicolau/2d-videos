@@ -111,7 +111,7 @@ class FlatMuri(Character):
                 "foot_f_x": 16.0, "foot_f_y": 0.0, "foot_f_bend": 0.0, "foot_f_rot": 0.0,
                 "mouth": "X", "smile": 0.8, "brow_y": 0.2, "blush": 1.0, "stars": 0.0, "speed": 0.0,
                 "holding": "", "holding_f": "", "wing_phase": 0.0, "bank": 0.0, "dangle": 0.0, "hair_bounce": 0.0,
-                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "cozinheiro": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
+                "fly": 0.0, "rot_pivot": 0.55, "bigode": 0.0, "chocolate": 0.0, "lama": 0.0, "estufa": 0.0, "mumia": 0.0, "lingua": 0.0, "estrela": 0.0, "pisca": 0.0, "mochila_frente": 0.0, "mochila_mexe": 0.0, "gosma": 0.0, "cozinheiro": 0.0, "bochecha": 0.0, "ossinhos": 0.0, "brilho_osso": 0.0, "pijama": 0.0, "mochila": 0.0, "buzz": 0.0, "suor": 0.0,
                 "despenteado": 0.0, "melado": 0.0, "frio": 0.0, "bafinho": 0.0, "espuma": 0.0, "brilho": 0.0, "cuspe": 0.0, "blusa": 0.0, "juba": 0.0, "tubarao": 0.0, "coroa": 0.0, "tutu": 0.0,
                 "boca_o": 0.0, "oculos_grau": 0.0, "oculos_sol": 0.0, "nariz_vermelho": 0.0, "vestido": 0.0,
             })
@@ -497,10 +497,11 @@ class FlatMuri(Character):
                 pc = rot((nx_ + side * 90, C[1] + 24), ht, C)               # pontinha virada pra cima (enrolada)
                 self._shape(k, ellipse_pts(pc[0], pc[1], 24, 11, -side * 0.95, 14), cor, line="#A9A9B8")
                 self._line(k, [rot((nx_ + side * 20, C[1] + 44), ht, C), rot((nx_ + side * 62, C[1] + 38), ht, C)], "#C4C4D2", w=LINE * 0.7)
-        elif L.extra.get("bigodao") and not v.back:   # bigodão do vovô
+        elif L.extra.get("bigodao") and not v.back:   # bigodão do vovô (papai: menor e mais alto, a boca aparece)
+            bw, bh, bdy = L.extra.get("bigodao_tam", (30, 14, 34))
             for side in (-1, 1):
-                q = rot((nx_ + side * 26, C[1] + 34), ht, C)
-                self._shape(k, ellipse_pts(q[0], q[1], 30, 14, side * 0.35, 14), L.extra["bigodao"], line="#B8B8C8")
+                q = rot((nx_ + side * (bw - 4), C[1] + bdy), ht, C)
+                self._shape(k, ellipse_pts(q[0], q[1], bw, bh, side * 0.35, 14), L.extra["bigodao"], line=L.extra.get("bigodao_linha", "#B8B8C8"))
         if P.get("nariz_vermelho", 0) > 0.05 and not v.back:   # Laurinha 41: o NARIZ VERMELHO do vovô ("vermelho que nem flor!") — por cima do bigode
             q = rot((nx_, C[1] + 16), ht, C)
             a_ = min(1.0, P["nariz_vermelho"])
@@ -816,6 +817,11 @@ VOVO = FlatLook(body="#8FD9C4", belly_a="#FFE066", belly_b="#3FA98C", shoe="#E95
                 pom="#3FA98C", cheek="#FF9AAE", lashes=True, extra={"oculos": True, "coque": "#E4E4EE", "cabelo": "#E4E4EE"})
 VOVOZINHO = FlatLook(body="#9CC3E6", belly_a="#FFE066", belly_b="#4F7FB0", shoe="#4F7FB0", sole="#FFFFFF",
                      pom="#4F7FB0", cheek="#FF9AAE", extra={"oculos": True, "bigodao": "#E4E4EE", "cabelo": "#E4E4EE"})
+# papai (Laurinha 42, aprovado pelo usuário 11/12 — opção A): verde, topete do Luisinho e bigode castanho pequeno e alto
+# (a boca aparece); adulto = 1,3× (canal.json tamanho_personagens)
+PAPAI = FlatLook(body="#9BD46E", belly_a="#FFE066", belly_b="#4E9E3A", shoe="#4E9E3A", sole="#FFD23F",
+                 pom="#4E9E3A", cheek="#FF9AAE", curl=True,
+                 extra={"sobrancelha": True, "bigodao": "#8A5A34", "bigodao_linha": "#6A4222", "bigodao_tam": (24, 11, 20)})
 # vovô Ciço (Laurinha 32, usuário 23/11): o mesmo vovô do canal com BIGODÃO enrolado e sobrancelhas grossas — cara de
 # bravo, mas é um amor (sorrindo, as sobrancelhas sobem)
 VOVO_CICO = FlatLook(body="#9CC3E6", belly_a="#FFE066", belly_b="#4F7FB0", shoe="#4F7FB0", sole="#FFFFFF",

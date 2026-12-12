@@ -615,3 +615,133 @@ def enxergar_mal(char, st, a):
                      "inout"))
     keys.append((d, {"head_dx": 0, "look_x": 0.0, "head_tilt": 0.0}, "inout"))
     return ActionResult(keys=keys, dur=d, ex=1)
+
+
+# ───────────────────────── Fofolucos 17 Monstrinho Não Quer Dormir: sono ─────────────────────────
+
+@action("bocejar", "acting", "BOCEJO grande (Fofolucos 17): a cabeça vai pra trás, olhos fechados, bocão aberto com a mão na "
+        "frente, espreguiça um bracinho; volta com o olhinho pesado (meio fechado).", {"dur": "s"})
+def bocejar(char, st, a):
+    d = _d(a, 1.5)
+    return ActionResult(keys=[
+        (0.0, {}, "step"),
+        (0.3, {"head_tilt": -0.14, "lid": 1.0, "mouth": "D", "jaw": 1.0, "brow_y": 0.7, "squash": 1.05,
+               "hand_n_x": 40, "hand_n_y": -88, "hand_n_bend": 0.7, "paw_n": 3,
+               "hand_f_x": 120, "hand_f_y": -150, "hand_f_bend": -0.4, "paw_f": 3}, "inout"),
+        (d * 0.72, {"head_tilt": -0.1, "squash": 1.06}, "inout"),
+        (d, {**REST, "head_tilt": 0.06, "lid": 0.62, "mouth": "X", "jaw": 0.0, "brow_y": -0.2, "squash": 1.0, "smile": 0.1},
+         "inout")], dur=d, ex=1)
+
+
+@action("dormir", "acting", "ADORMECE e fica dormindo (Fofolucos 17): fecha os olhos devagar, a cabeça tomba de lado e o "
+        "corpinho respira devagar (sobe e desce) até o fim. `lado` 1/-1 = pra que lado a cabeça cai; `sentado` 1 = dorme "
+        "sentadinho no chão.", {"dur": "s", "lado": "n", "sentado": "n"})
+def dormir(char, st, a):
+    d = _d(a, 3.0)
+    lado = float(a.get("lado", 1.0))
+    sent = float(a.get("sentado", 0.0)) > 0.5       # dorme SENTADINHO no chão (a pose do `sit` fica o tempo todo)
+    SENT = {"body_y": 52, "foot_n_x": 45, "foot_f_x": 55, "foot_n_bend": 0.6, "foot_f_bend": 0.6} if sent else {}
+    sq = 0.88 if sent else 0.97
+    keys = [(0.0, {}, "step"),
+            (min(0.5, d * 0.3), {"lid": 0.6, "head_tilt": 0.1 * lado, **SENT, "squash": sq + 0.02}, "inout"),
+            (min(0.9, d * 0.5), {**REST, "lid": 1.0, "head_tilt": 0.24 * lado, "lean": 0.07 * lado, "squash": sq,
+                                 "mouth": "X", "smile": 0.25, "brow_y": 0.1, **SENT}, "inout")]
+    t, k = min(0.9, d * 0.5), 0
+    while t + 0.9 < d:                          # respiração lenta de quem dorme (só o squash)
+        t += 0.9
+        k += 1
+        keys.append((t, {"squash": sq + (0.025 if k % 2 else 0.0)}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
+# ───────────────────────── Laurinha 42 "Segura, Papai!": jogar pro alto e pegar ─────────────────────────
+
+@action("jogar_pro_alto", "acting", "Adulto JOGA a criança pro alto (Laurinha 42): agacha com as mãos embaixo, estica o corpo "
+        "e os braços pro céu e fica olhando pra cima, feliz. Combine com o `jump` (altura grande) da criança no mesmo `t`.",
+        {"dur": "s"})
+def jogar_pro_alto(char, st, a):
+    d = _d(a, 1.2)
+    return ActionResult(keys=[
+        (0.0, {}, "step"),
+        (0.18, {"squash": 0.88, "body_y": 20, "hand_n_x": 60, "hand_n_y": 0, "hand_n_bend": 0.4, "paw_n": 3,
+                "hand_f_x": 150, "hand_f_y": 0, "hand_f_bend": -0.4, "paw_f": 3, "brow_y": 0.5, "mouth": "B"}, "inout"),
+        (0.36, {"squash": 1.08, "body_y": -6, "hand_n_x": 40, "hand_n_y": -175, "hand_n_bend": 0.2, "hand_f_x": 150,
+                "hand_f_y": -175, "hand_f_bend": -0.2, "head_tilt": -0.12, "mouth": "D", **expression("joy")}, "out"),
+        (min(0.6, d * 0.6), {"squash": 1.0, "body_y": 0, "hand_n_y": -150, "hand_f_y": -150}, "inout"),
+        (d, {"head_tilt": -0.16, "hand_n_x": 30, "hand_f_x": 165}, "inout")], dur=d, ex=1)
+
+
+@action("pegar", "acting", "Adulto PEGA a criança no colo (Laurinha 42): braços abertos esperando e, no instante `pega` "
+        "(s, relativo à ação), fecha o abraço com um quiquezinho e olhinhos felizes. A criança fica no braço, do lado da "
+        "FRENTE do adulto (turn), nunca na frente do rosto.", {"dur": "s", "pega": "s"})
+def pegar(char, st, a):
+    d = _d(a, 1.4)
+    pg = min(max(float(a.get("pega", d * 0.45)), 0.25), d - 0.2)
+    return ActionResult(keys=[
+        (0.0, {}, "step"),
+        (min(0.2, pg * 0.6), {"hand_n_x": 30, "hand_n_y": -130, "hand_n_bend": 0.3, "paw_n": 3, "hand_f_x": 170,
+                              "hand_f_y": -130, "hand_f_bend": -0.3, "paw_f": 3, "head_tilt": -0.1, "mouth": "D",
+                              "brow_y": 0.6}, "back"),
+        # 11/12: a criança fica NO BRAÇO, do lado da frente (não na frente do rosto) → o abraço fecha para esse lado
+        (pg, {"hand_n_x": 70, "hand_n_y": -40, "hand_n_bend": 0.6, "hand_f_x": 150, "hand_f_y": -40,
+              "hand_f_bend": -0.6, "head_tilt": 0.1, "squash": 0.92, "body_y": 14}, "in"),
+        (pg + 0.18, {"squash": 1.03, "body_y": -4, "eyes_happy": 1.0, "mouth": "D", "head_tilt": 0.12}, "out"),
+        (d, {"squash": 1.0, "body_y": 0, "head_tilt": 0.08}, "inout")], dur=d, ex=1)
+
+
+@action("musculo", "acting", "Faz o MÚSCULO: braços dobrados pra cima, dá duas flexionadas com cara de forte.", {"dur": "s"})
+def musculo(char, st, a):
+    d = _d(a, 1.4)
+    up = {"hand_n_x": -92, "hand_n_y": -62, "hand_n_bend": 2.7, "paw_n": 2, "hand_f_x": 92, "hand_f_y": -62,
+          "hand_f_bend": -2.7, "paw_f": 2}        # braço curto: o "L" do músculo só aparece com dobra forte (prancha 11/12)
+    keys = [(0.0, {}, "step"), (0.25, {**up, "squash": 1.06, "brow_y": -0.4, "mouth": "D", "head_tilt": -0.06}, "back")]
+    t, k = 0.25, 0
+    while t + 0.3 < d:
+        t += 0.3
+        k += 1
+        keys.append((t, {"squash": 1.0 if k % 2 else 1.07, "hand_n_y": -52 if k % 2 else -66,
+                         "hand_f_y": -52 if k % 2 else -66, "hand_n_bend": 2.3 if k % 2 else 2.8,
+                         "hand_f_bend": -2.3 if k % 2 else -2.8}, "inout"))
+    keys.append((d, {"squash": 1.04, **expression("joy")}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
+@action("aviao", "acting", "Brinca de AVIÃO: braços abertos como asas e o corpo inclina de um lado pro outro.", {"dur": "s"})
+def aviao(char, st, a):
+    d = _d(a, 1.6)
+    asas = {"hand_n_x": -150, "hand_n_y": -20, "hand_n_bend": 0.1, "paw_n": 3, "hand_f_x": 150, "hand_f_y": -20,
+            "hand_f_bend": -0.1, "paw_f": 3}
+    keys = [(0.0, {}, "step"), (0.25, {**asas, "mouth": "D", **expression("joy")}, "back")]
+    t, k = 0.25, 0
+    while t + 0.45 < d:
+        t += 0.45
+        k += 1
+        s = 1 if k % 2 else -1
+        keys.append((t, {"lean": 0.14 * s, "head_tilt": 0.1 * s, "hand_n_y": -20 + 35 * s, "hand_f_y": -20 - 35 * s},
+                     "inout"))
+    keys.append((d, {"lean": 0.0, "head_tilt": 0.0, "hand_n_y": -20, "hand_f_y": -20}, "inout"))
+    return ActionResult(keys=keys, dur=d, ex=1)
+
+
+@action("forca", "acting", "Faz FORÇA pra levantar algo pesado (o papai!): agacha, braços pra cima tremendo, olhos "
+        "apertados, suor; no fim cai sentadinho (`cai` 1).", {"dur": "s", "cai": "n"})
+def forca(char, st, a):
+    d = _d(a, 1.8)
+    cai = float(a.get("cai", 0.0)) > 0.5
+    keys = [(0.0, {}, "step"),
+            (0.25, {"squash": 0.9, "body_y": 16, "hand_n_x": -50, "hand_n_y": -130, "hand_n_bend": 0.5, "paw_n": 3,
+                    "hand_f_x": 50, "hand_f_y": -130, "hand_f_bend": -0.5, "paw_f": 3, "lid": 0.85, "mouth": "B",
+                    "brow_y": -0.6, "suor": 1.0}, "inout")]
+    t, k = 0.25, 0
+    fim = d - (0.45 if cai else 0.1)
+    while t + 0.08 < fim:
+        t += 0.08
+        k += 1
+        keys.append((t, {"body_x": 4 if k % 2 else -4, "squash": 0.9 if k % 2 else 0.92}, "step"))
+    if cai:
+        keys += [(fim + 0.2, {"body_x": 0, "body_y": 52, "squash": 0.86, "foot_n_x": 45, "foot_f_x": 55,
+                              "foot_n_bend": 0.6, "foot_f_bend": 0.6, **REST, "lid": 0.0, "mouth": "D", "brow_y": 0.8}, "in"),
+                 (d, {"squash": 0.88}, "out")]
+    else:
+        keys.append((d, {"body_x": 0}, "step"))
+    return ActionResult(keys=keys, dur=d, ex=1)

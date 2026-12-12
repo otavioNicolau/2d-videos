@@ -23,7 +23,7 @@ from .plano import Flat, _surf
 
 W_INT, H = 2600, 1080
 CHAO_Y = 760
-CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal", "mon_pijama", "mon_pijama_escuro", "mon_quintal")
+CENAS = ("mon_festa", "mon_parque", "mon_vila", "mon_quarto", "mon_palco", "mon_noite", "mon_escola", "mon_cozinha", "mon_abertura", "mon_campinho", "mon_campinho_gol", "mon_sombras", "mon_jantar", "mon_banheiro", "mon_natal", "mon_pijama", "mon_pijama_escuro", "mon_quintal", "mon_quarto_zuzu", "mon_noite_lua")
 GRAF_KINDS = ("raios", "xadrez", "brilho")
 CORES = {"roxo": ("#4A158F", "#9B4FF0"), "azul": ("#0A4FC0", "#3AA6FF"), "verde": ("#0B8740", "#46D677"),
          "laranja": ("#E85A08", "#FFA63A"), "rosa": ("#C2166C", "#FF6AB2"), "vermelho": ("#B00D28", "#FF4A5E")}
@@ -217,13 +217,16 @@ def palco(rng):
     return s, W_INT
 
 
-def noite(rng):
+def noite(rng, lua: bool = True):
+    """noite na Vila. `lua=False` (`mon_noite_lua`, Fofolucos 17): sem a lua pintada — a lua é o objeto `lua` (de
+    carinha, sobe no céu e fecha os olhinhos), para não ficarem duas luas no céu."""
     s, c = _surf(W_INT, H, ESC_CENA)
     p = P(c)
     p.grad_v(0, 0, W_INT, CHAO_Y, "#160B4A", "#5B2A9E")
-    p.circ(2050, 230, 120, "#FFF2A8")
-    p.circ(2010, 210, 26, "#F2DE84")
-    p.circ(2090, 270, 18, "#F2DE84")
+    if lua:
+        p.circ(2050, 230, 120, "#FFF2A8")
+        p.circ(2010, 210, 26, "#F2DE84")
+        p.circ(2090, 270, 18, "#F2DE84")
     for _ in range(70):
         p.estrela(rng.uniform(0, W_INT), rng.uniform(20, CHAO_Y - 260), rng.uniform(5, 13), "#FFF6C9", rng.uniform(0, 1))
     p.poly([(-50, CHAO_Y + 10)] + [(x, CHAO_Y - 160 - 60 * math.sin(x / 380)) for x in range(0, W_INT + 60, 60)] + [(W_INT + 50, CHAO_Y + 10)], "#3B1C78")
@@ -773,8 +776,41 @@ def pijama_escuro(rng):
     return _pijama(True)
 
 
+def quarto_zuzu(rng):
+    """QUARTO DO ZUZU (Fofolucos 17, "Monstrinho Não Quer Dormir!"): parede LILÁS de bolinhas (o pijama azul e o
+    Zuzu laranja aparecem bem), janela com a lua e estrelinhas à esquerda, pôster de estrela com chifrinho, prateleira
+    de brinquedos (bloquinhos), rodapé, piso de madeira e tapete redondo azul-piscina. A CAMA e o ABAJUR são objetos
+    (`cama`, `abajur`) — a cama afunda quando ele pula; o abajur acende e apaga."""
+    s, c = _surf(W_INT, H, ESC_CENA)
+    p = P(c)
+    p.rect(0, 0, W_INT, CHAO_Y, "#C7B3FF")
+    for x in range(70, W_INT, 160):                                               # bolinhas da parede
+        for y in range(80, CHAO_Y - 80, 150):
+            p.circ(x + (80 if (y // 150) % 2 else 0), y, 14, "#B8A1F5")
+    p.rect(0, CHAO_Y - 46, W_INT, CHAO_Y, "#A88BEA")                              # rodapé
+    p.rect(230, 170, 690, 560, "#FFFFFF", r=30)                                   # janela com lua
+    p.rect(252, 192, 668, 538, "#2B2A7A", r=20)
+    p.circ(540, 300, 64, "#FFE88A")
+    p.circ(566, 284, 56, "#2B2A7A")
+    for x, y in ((320, 250), (380, 430), (600, 470), (330, 360), (470, 230)):
+        p.estrela(x, y, 12, "#FFF6C9")
+    p.rect(452, 192, 468, 538, "#FFFFFF")                                         # cruzeta da janela
+    p.rect(1020, 230, 1300, 530, "#FFD23F", r=18)                                 # pôster: estrela com chifrinho
+    p.estrela(1160, 425, 86, "#FF8A2B")
+    p.poly([(1142, 336), (1178, 336), (1160, 262)], "#FFE88A", smooth=False)
+    p.rect(1420, 330, 1760, 352, "#8A5A2B", r=8)                                  # prateleira com bloquinhos
+    for x, cor, h in ((1450, "#FF5C8A", 70), (1530, "#2ECC9A", 90), (1610, "#2E9BFF", 60), (1690, "#FF8A2B", 80)):
+        p.rect(x, 330 - h, x + 62, 330, cor, r=8)
+    p.rect(0, CHAO_Y, W_INT, H, "#E9A75F")                                        # piso de madeira
+    for x in range(0, W_INT, 220):
+        p.rect(x, CHAO_Y, x + 6, H, "#D48F48")
+    p.oval(1150, 960, 560, 86, "#3FC1C9")                                         # tapete redondo
+    p.oval(1150, 960, 440, 62, "#6ED6DC")
+    return s, W_INT
+
+
 SCENES = {"mon_parque": parque, "mon_vila": vila, "mon_quarto": quarto, "mon_palco": palco, "mon_noite": noite,
-          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal, "mon_pijama": pijama, "mon_pijama_escuro": pijama_escuro, "mon_quintal": quintal}
+          "mon_escola": escola, "mon_cozinha": cozinha, "mon_abertura": abertura, "mon_campinho": campinho, "mon_campinho_gol": campinho_gol, "mon_festa": festa, "mon_sombras": sombras, "mon_jantar": jantar, "mon_banheiro": banheiro, "mon_natal": natal, "mon_pijama": pijama, "mon_pijama_escuro": pijama_escuro, "mon_quintal": quintal, "mon_quarto_zuzu": quarto_zuzu, "mon_noite_lua": lambda rng: noite(rng, lua=False)}
 
 
 # ───────────────────────── fundos gráficos ─────────────────────────
