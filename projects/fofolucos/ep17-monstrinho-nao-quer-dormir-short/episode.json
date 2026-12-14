@@ -1,0 +1,2043 @@
+{
+  "schema": "1.1",
+  "id": "ep17-monstrinho-nao-quer-dormir-short",
+  "projeto": "fofolucos/ep17-monstrinho-nao-quer-dormir",
+  "title": "Monstrinho Não Quer Dormir! — Short",
+  "logline": "Clipe de \"Monstrinho Não Quer Dormir!\" — HORA DE DORMIR (não é 'Dança', alterna com a 16): a lua sobe na Vila Monstrinha, o ZUZU veste o pijama, escova os dentinhos… e não quer dormir — pula na caminha e pede um copo d'água, o ursinho, a luz acesa, só mais um pouquinho. Refrão-desafio: 'monstrinho não quer dormir! pula, pula na caminha! rawr! só mais uma historinha!' (a criança pula no lugar e faz o rawr). Ponte = comandos que fingem ninar e terminam no pulo (boceja, espreguiça, deita de ladinho… e pula de um salto!). Virada com piada: a turma vem ajudar, canta baixinho e conta carneirinho — e quem dorme no chão é a TURMA; o Zuzu cobre todo mundo com o cobertor, boceja e dorme também. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 33.4667,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "FOFOLUCOS",
+      ""
+    ],
+    "logo_png": "/home/otavio/2d/library/brand/fofolucos/logo.png"
+  },
+  "cast": {
+    "zuzu": {
+      "character": "zuzu"
+    },
+    "cm": {
+      "character": "cama"
+    },
+    "lc": {
+      "character": "lencol"
+    },
+    "ur": {
+      "character": "pelucia"
+    },
+    "mimi": {
+      "character": "mimi"
+    },
+    "teco": {
+      "character": "teco"
+    },
+    "bilu": {
+      "character": "bilu"
+    },
+    "ab": {
+      "character": "abajur"
+    },
+    "gogo": {
+      "character": "gogo"
+    },
+    "nhoque": {
+      "character": "nhoque"
+    },
+    "za": {
+      "character": "zzz"
+    },
+    "zb": {
+      "character": "zzz"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "zf": {
+      "character": "zzz"
+    },
+    "cm5": {
+      "character": "cama"
+    },
+    "cm7": {
+      "character": "cama"
+    },
+    "cm6": {
+      "character": "cama"
+    },
+    "ab6": {
+      "character": "abajur"
+    },
+    "cm4": {
+      "character": "cama"
+    },
+    "ab5": {
+      "character": "abajur"
+    },
+    "cm1": {
+      "character": "cama"
+    },
+    "cm14": {
+      "character": "cama"
+    },
+    "ab1": {
+      "character": "abajur"
+    },
+    "ab7": {
+      "character": "abajur"
+    },
+    "cm13": {
+      "character": "cama"
+    },
+    "lc14": {
+      "character": "lencol"
+    },
+    "lc7": {
+      "character": "lencol"
+    },
+    "lc4": {
+      "character": "lencol"
+    },
+    "ur4": {
+      "character": "pelucia"
+    },
+    "ab13": {
+      "character": "abajur"
+    },
+    "lc1": {
+      "character": "lencol"
+    },
+    "lc13": {
+      "character": "lencol"
+    },
+    "ab4": {
+      "character": "abajur"
+    },
+    "lc6": {
+      "character": "lencol"
+    },
+    "lc5": {
+      "character": "lencol"
+    },
+    "ab14": {
+      "character": "abajur"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Monstrinho não quer dormir!",
+      "duration": 1.7667,
+      "description": "Monstrinho não quer dormir!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 855,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.05,
+              "dur": 0.8,
+              "height": 150
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.1,
+              "pose": {
+                "pula": 0.6
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.35,
+              "pose": {
+                "pula": -0.1
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.81,
+              "pose": {
+                "pula": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.91,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "lc": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.1,
+              "pose": {
+                "arrumado": 0.55
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.45,
+              "pose": {
+                "arrumado": 0.85
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.81,
+              "pose": {
+                "arrumado": 0.35
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.91,
+              "pose": {
+                "arrumado": 0.9
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "ur": {
+          "start": {
+            "x": 1150.0,
+            "y": 875,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.23,
+              "pose": {
+                "pulo": 0.6
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.47,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "ab": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.25,
+          "text": "MONSTRINHO NÃO QUER DORMIR!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "flash_in": true,
+      "sing": []
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Pula, pula na caminha!",
+      "duration": 1.7333,
+      "description": "Pula, pula na caminha!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.733,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.05,
+              "dur": 0.8,
+              "height": 150
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm1": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc1": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab1": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "PULA, PULA NA CAMINHA!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "fx": [
+        "estrelas"
+      ],
+      "sing": []
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Monstrinho não quer dormir!",
+      "duration": 1.8,
+      "description": "Monstrinho não quer dormir!",
+      "background": "mon_quarto_zuzu",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 1.8,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.75,
+              "style": "pulinho"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.29,
+          "text": "MONSTRINHO NÃO QUER DORMIR!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Rawr! Só mais uma historinha!",
+      "duration": 1.7667,
+      "description": "Rawr! Só mais uma historinha!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.05,
+              "dur": 0.6
+            },
+            {
+              "do": "segurar",
+              "t": 0.67,
+              "dur": 1.047,
+              "item": "livrinho",
+              "pose": "alto"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s05_refrao",
+      "title": "Monstrinho não quer dormir!",
+      "duration": 1.7666,
+      "description": "Monstrinho não quer dormir!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1360.0,
+            "y": 855,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.05,
+              "dur": 0.8,
+              "height": 150
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "bilu": {
+          "start": {
+            "x": 1150.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.25,
+              "dur": 0.8,
+              "height": 140
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm4": {
+          "start": {
+            "x": 1360.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.1,
+              "pose": {
+                "pula": 0.6
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.35,
+              "pose": {
+                "pula": -0.1
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.81,
+              "pose": {
+                "pula": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.91,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "lc4": {
+          "start": {
+            "x": 1360.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.1,
+              "pose": {
+                "arrumado": 0.55
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.45,
+              "pose": {
+                "arrumado": 0.85
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.81,
+              "pose": {
+                "arrumado": 0.35
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.91,
+              "pose": {
+                "arrumado": 0.9
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "ur4": {
+          "start": {
+            "x": 1210.0,
+            "y": 875,
+            "z": 4,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.23,
+              "pose": {
+                "pulo": 0.6
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.47,
+              "pose": {
+                "pulo": 0.0
+              },
+              "ease": "out"
+            }
+          ]
+        },
+        "ab4": {
+          "start": {
+            "x": 1630.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.26,
+          "text": "MONSTRINHO NÃO QUER DORMIR!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s06_refrao",
+      "title": "Pula, pula na caminha!",
+      "duration": 1.8,
+      "description": "Pula, pula na caminha!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.8,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "teco": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.05,
+              "dur": 0.8,
+              "height": 150
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm5": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc5": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab5": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.06,
+          "text": "PULA, PULA NA CAMINHA!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "fx": [
+        "estrelas"
+      ],
+      "sing": []
+    },
+    {
+      "id": "s07_refrao",
+      "title": "Monstrinho não quer dormir!",
+      "duration": 1.7667,
+      "description": "Monstrinho não quer dormir!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.767,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "gogo": {
+          "start": {
+            "x": 1165.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.717,
+              "style": "pulinho"
+            }
+          ]
+        },
+        "nhoque": {
+          "start": {
+            "x": 1435.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.1,
+              "dur": 1.617,
+              "style": "pulinho"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm6": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc6": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab6": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "MONSTRINHO NÃO QUER DORMIR!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s08_refrao",
+      "title": "Rawr! Só mais uma historinha!",
+      "duration": 2.2,
+      "description": "Rawr! Só mais uma historinha!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 855,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.05,
+              "dur": 0.6
+            },
+            {
+              "do": "segurar",
+              "t": 0.67,
+              "dur": 1.48,
+              "item": "livrinho",
+              "pose": "alto"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm7": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc7": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab7": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "RAWR! SÓ MAIS UMA HISTORINHA!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "E você? Dorme cedinho?",
+      "duration": 3.1333,
+      "description": "E você? Dorme cedinho?",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 3.133,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 1.6
+            },
+            {
+              "do": "bocejar",
+              "t": 1.75,
+              "dur": 1.333
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E VOCÊ? DORME CEDINHO?",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "cortina",
+        "dur": 0.4
+      },
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s10_final",
+      "title": "Dá um joinha!",
+      "duration": 2.2,
+      "description": "Dá um joinha!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 2.05
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 9,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.2334,
+      "description": "Chama o papai e a mamãe",
+      "background": "mon_quarto_zuzu",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.233,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1165.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 1.983
+            }
+          ]
+        },
+        "gogo": {
+          "start": {
+            "x": 1435.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.3,
+              "dur": 1.883
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s12_final",
+      "title": "Pra se inscrever no canal! Rawr!",
+      "duration": 3.0,
+      "description": "Pra se inscrever no canal! Rawr!",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "bilu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 1.783
+            },
+            {
+              "do": "rawr",
+              "t": 2.083,
+              "dur": 0.867
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 9,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 0.763,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.063,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.083,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.383,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s13_final",
+      "title": "agora sim: a turma boceja e senta no cobertor; o Zuzu vai pr",
+      "duration": 2.5666,
+      "description": "",
+      "background": "mon_quarto_zuzu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.567,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "mimi": {
+          "start": {
+            "x": 1160.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bocejar",
+              "t": 0.1,
+              "dur": 1.0
+            },
+            {
+              "do": "dormir",
+              "t": 1.15,
+              "dur": 1.367,
+              "sentado": 1,
+              "lado": 1.0
+            }
+          ]
+        },
+        "bilu": {
+          "start": {
+            "x": 1440.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 6,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bocejar",
+              "t": 0.3,
+              "dur": 1.0
+            },
+            {
+              "do": "dormir",
+              "t": 1.35,
+              "dur": 1.167,
+              "sentado": 1,
+              "lado": -1.0
+            }
+          ]
+        }
+      },
+      "props": {
+        "za": {
+          "start": {
+            "x": 1210.0,
+            "y": 640,
+            "z": 8,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.527,
+              "pose": {
+                "fase": 1.51
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "zb": {
+          "start": {
+            "x": 1490.0,
+            "y": 640,
+            "z": 8,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": -1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.527,
+              "pose": {
+                "fase": 1.51
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "escurece": [
+        0.0,
+        0.15
+      ],
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.3,
+          "text": "QUE SONINHO…",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s14_final",
+      "title": "Fofolucos! Boa noite! Rawr!",
+      "duration": 2.648,
+      "description": "Fofolucos! Boa noite! Rawr!",
+      "transition_in": {
+        "type": "circulo",
+        "dur": 0.4
+      },
+      "transition_out": "fade",
+      "background": "mon_quarto_zuzu",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.648,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 6,
+            "depth": 1.0,
+            "holding": "ursinho",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.287,
+              "dur": 1.3
+            },
+            {
+              "do": "bocejar",
+              "t": 1.637,
+              "dur": 0.961
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm13": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc13": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab13": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.29,
+          "text": "FOFOLUCOS!",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s15_final",
+      "title": "Fofolucos! Boa noite! Rawr!",
+      "duration": 3.0854,
+      "description": "Fofolucos! Boa noite! Rawr!",
+      "transition_out": "fade",
+      "background": "mon_quarto_zuzu",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.085,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "zuzu": {
+          "start": {
+            "x": 1300.0,
+            "y": 855,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "rawr",
+              "t": 0.859,
+              "dur": 0.6
+            },
+            {
+              "do": "dormir",
+              "t": 1.509,
+              "dur": 1.526,
+              "lado": 1.0
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pijama": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cm14": {
+          "start": {
+            "x": 1300.0,
+            "y": 965,
+            "z": 1,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "pula": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "lc14": {
+          "start": {
+            "x": 1300.0,
+            "y": 970,
+            "z": 5,
+            "sem_contorno": 1.0,
+            "depth": 0.76
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "arrumado": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "ab14": {
+          "start": {
+            "x": 1570.0,
+            "y": 970,
+            "z": 2,
+            "sem_contorno": 1.0,
+            "depth": 0.72,
+            "liga": 1.0
+          },
+          "exposure": 1
+        },
+        "zf": {
+          "start": {
+            "x": 1340.0,
+            "y": 600,
+            "z": 8,
+            "sem_contorno": 1.0,
+            "depth": 0.8
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "lado": 1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.045,
+              "pose": {
+                "fase": 1.81
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "BOA NOITE!",
+          "dur": 0.71,
+          "color": "roxo",
+          "y": 170
+        },
+        {
+          "t": 0.86,
+          "text": "RAWR!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": []
+    }
+  ]
+}

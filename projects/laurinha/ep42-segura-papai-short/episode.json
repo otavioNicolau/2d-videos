@@ -1,0 +1,1094 @@
+{
+  "schema": "1.1",
+  "id": "ep42-segura-papai-short",
+  "projeto": "laurinha/ep42-segura-papai",
+  "title": "Segura, Papai! — Short",
+  "logline": "Clipe de \"Segura, Papai!\" — o papai herói que joga o Luisinho pro alto (e queima a pipoca, ronca igual um leão… e é pesado demais pra ser jogado). Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 30.7333,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "LAURINHA",
+      "e Luisinho"
+    ]
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "bic": {
+      "character": "bicicleta"
+    },
+    "nv0": {
+      "character": "nuvem"
+    },
+    "nv1": {
+      "character": "nuvem"
+    },
+    "papai": {
+      "character": "papai"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "pan": {
+      "character": "panelao"
+    },
+    "sofa": {
+      "character": "sofa"
+    },
+    "zz": {
+      "character": "zzz"
+    },
+    "nv2": {
+      "character": "nuvem"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "mamae": {
+      "character": "mamae"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Segura, papai! Lá vou eu!",
+      "duration": 3.4,
+      "description": "Segura, papai! Lá vou eu!",
+      "background": "plano_casa_frente",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.4,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1190.0,
+            "y": 930,
+            "turn": 0.25,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jogar_pro_alto",
+              "t": 2.17,
+              "dur": 0.9
+            },
+            {
+              "do": "pegar",
+              "t": 3.07,
+              "dur": 0.3,
+              "pega": 0.4
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1402.0,
+            "y": 849,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 5,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 2.17,
+              "dur": 1.1,
+              "height": 387
+            }
+          ]
+        }
+      },
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.3,
+          "to": 3.39
+        },
+        {
+          "who": "luisinho",
+          "from": 0.3,
+          "to": 3.39
+        }
+      ],
+      "flash_in": true,
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.25,
+          "text": "SEGURA, PAPAI!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Me joga pro alto, até o céu!",
+      "duration": 3.8667,
+      "description": "Me joga pro alto, até o céu!",
+      "background": "plano_ceu",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.867,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1260.0,
+            "y": 1700,
+            "turn": 0.1,
+            "expr": "joy",
+            "z": 4,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "fly",
+              "t": 0.1,
+              "dur": 2.9,
+              "to_x": 1320.0,
+              "to_y": 990
+            }
+          ]
+        }
+      },
+      "props": {
+        "nv0": {
+          "start": {
+            "x": 1100.0,
+            "y": 250,
+            "z": 1,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "y": 70
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.827,
+              "pose": {
+                "y": 730
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "nv1": {
+          "start": {
+            "x": 1510.0,
+            "y": 560,
+            "z": 1,
+            "depth": 0.5
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 1.0,
+                "y": 380
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.827,
+              "pose": {
+                "y": 1040
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "nv2": {
+          "start": {
+            "x": 1480.0,
+            "y": 1150,
+            "z": 6,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "cara": 0.0,
+                "y": 970
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.827,
+              "pose": {
+                "y": 1630
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [
+        {
+          "t": 2.08,
+          "text": "ATÉ O CÉU!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.28,
+          "to": 3.44
+        }
+      ]
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Segura, papai! Lá vou eu!",
+      "duration": 3.4333,
+      "description": "Segura, papai! Lá vou eu!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.433,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1190.0,
+            "y": 930,
+            "turn": 0.25,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jogar_pro_alto",
+              "t": 1.963,
+              "dur": 0.9
+            },
+            {
+              "do": "pegar",
+              "t": 2.863,
+              "dur": 0.52,
+              "pega": 0.4
+            }
+          ]
+        },
+        "laurinha": {
+          "start": {
+            "x": 1402.0,
+            "y": 849,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 5,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 1.963,
+              "dur": 1.1,
+              "height": 387
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.25,
+          "text": "SEGURA, PAPAI!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.273,
+          "to": 3.193
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Zum, zum! Me pegou! Valeu!",
+      "duration": 2.9667,
+      "description": "Zum, zum! Me pegou! Valeu!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.967,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1190.0,
+            "y": 930,
+            "turn": 0.25,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "pegar",
+              "t": 0.0,
+              "dur": 2.917,
+              "pega": 1.4
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1402.0,
+            "y": -300,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 5,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "abraco",
+              "t": 1.9,
+              "dur": 1.017
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {},
+              "ease": "step"
+            },
+            {
+              "t": 1.4,
+              "pose": {
+                "y": 849.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 1.52,
+              "pose": {
+                "squash": 0.8
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.75,
+              "pose": {
+                "squash": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.05,
+          "text": "ZUM, ZUM!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.5,
+          "text": "ME PEGOU!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.047,
+          "to": 2.957
+        }
+      ]
+    },
+    {
+      "id": "s05_final",
+      "title": "Seu papai te joga pro alto?",
+      "duration": 3.0,
+      "description": "Seu papai te joga pro alto?",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 3.0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.85
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E O SEU PAPAI?",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.273,
+          "to": 2.753
+        }
+      ],
+      "transition_in": {
+        "type": "cortina",
+        "dur": 0.4
+      },
+      "fx": []
+    },
+    {
+      "id": "s06_final",
+      "title": "Dá um joinha!",
+      "duration": 1.7333,
+      "description": "Dá um joinha!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.733,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.583
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 190,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s07_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.1333,
+      "description": "Chama o papai e a mamãe",
+      "background": "plano_casa_frente",
+      "fx": [],
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.133,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1165.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.15,
+              "dur": 1.933
+            }
+          ]
+        },
+        "mamae": {
+          "start": {
+            "x": 1435.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "wave",
+              "t": 0.3,
+              "dur": 1.783
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s08_final",
+      "title": "Pra se inscrever no canal! Zum, zum!",
+      "duration": 3.4,
+      "description": "Pra se inscrever no canal! Zum, zum!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.4,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 930,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 2.297
+            },
+            {
+              "do": "zum",
+              "t": 2.547,
+              "dur": 0.803
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 260,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 1.007,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.307,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.647,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.947,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "Segura, papai! Tchau! Zum, zum!",
+      "duration": 3.2,
+      "description": "Segura, papai! Tchau! Zum, zum!",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.2,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1190.0,
+            "y": 930,
+            "turn": 0.25,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jogar_pro_alto",
+              "t": 0.1,
+              "dur": 0.9
+            },
+            {
+              "do": "pegar",
+              "t": 1.0,
+              "dur": 2.15,
+              "pega": 0.4
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1402.0,
+            "y": 849,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 5,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "jump",
+              "t": 0.1,
+              "dur": 1.1,
+              "height": 387
+            },
+            {
+              "do": "wave",
+              "t": 2.287,
+              "dur": 0.4
+            },
+            {
+              "do": "zum",
+              "t": 2.707,
+              "dur": 0.443
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 2.29,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.307,
+          "to": 3.19
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_esq",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s10_final",
+      "title": "o último zum do Luisinho",
+      "duration": 3.6,
+      "description": "",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.6,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "papai": {
+          "start": {
+            "x": 1180.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "neutral",
+            "z": 3,
+            "depth": 1.105
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "ofegante",
+              "t": 0.1,
+              "dur": 3.45
+            }
+          ]
+        },
+        "luisinho": {
+          "start": {
+            "x": 1450.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 0.85
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bounce",
+              "t": 0.2,
+              "dur": 1.6
+            },
+            {
+              "do": "laugh",
+              "t": 1.9,
+              "dur": 1.65
+            }
+          ]
+        }
+      },
+      "props": {},
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.6,
+          "text": "DE NOVO, PAPAI!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "fx": [],
+      "sing": []
+    }
+  ]
+}

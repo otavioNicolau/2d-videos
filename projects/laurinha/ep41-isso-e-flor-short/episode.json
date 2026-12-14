@@ -1,0 +1,1471 @@
+{
+  "schema": "1.1",
+  "id": "ep41-isso-e-flor-short",
+  "projeto": "laurinha/ep41-isso-e-flor",
+  "title": "Isso é Flor? — Short",
+  "logline": "Clipe de \"Isso é Flor?\" — o Luisinho esqueceu os óculos e confunde tudo com flor (o vestido da vovó, o guarda-chuva, o nariz do vovô); os óculos de sol da Laurinha deixam tudo escuro; no fim a vovó mostra que os óculos estavam na cabeça dele o tempo todo. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 37.37,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "LAURINHA",
+      "e Luisinho"
+    ]
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "gc": {
+      "character": "guarda_chuva"
+    },
+    "cr": {
+      "character": "caracol"
+    },
+    "ct": {
+      "character": "canteiro"
+    },
+    "nv0": {
+      "character": "nuvem"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "cama": {
+      "character": "cama"
+    },
+    "vovo": {
+      "character": "vovo"
+    },
+    "vovozinho": {
+      "character": "vovozinho"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "mamae": {
+      "character": "mamae"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "gc2": {
+      "character": "guarda_chuva"
+    },
+    "cr2": {
+      "character": "caracol"
+    },
+    "ct2": {
+      "character": "canteiro"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Isso é flor? Não é, não!",
+      "duration": 3.4667,
+      "description": "Isso é flor? Não é, não! / Bate as asas, sai do chão!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.467,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1190.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "enxergar_mal",
+              "t": 0.0,
+              "dur": 1.89
+            },
+            {
+              "do": "dance",
+              "t": 1.94,
+              "dur": 1.477,
+              "style": "bate_asas"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 1.0,
+                "oculos_grau": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "gc": {
+          "start": {
+            "x": 1490.0,
+            "y": 1000,
+            "z": 2,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "fase": 0.0,
+                "balanca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.427,
+              "pose": {
+                "fase": 1.73
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "ISSO É FLOR? NÃO É, NÃO!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.94,
+          "text": "BATE AS ASAS, SAI DO CHÃO!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.08,
+          "to": 3.457
+        }
+      ],
+      "flash_in": true
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Isso é flor? Não é, não!",
+      "duration": 3.4333,
+      "description": "Isso é flor? Não é, não! / Zum, zum! Que confusão!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.433,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1140.0,
+            "y": 990,
+            "turn": 0.35,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "enxergar_mal",
+              "t": 0.0,
+              "dur": 1.823
+            },
+            {
+              "do": "zum",
+              "t": 1.873,
+              "dur": 1.51
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 1.0,
+                "oculos_grau": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "vovo": {
+          "start": {
+            "x": 1425.0,
+            "y": 990,
+            "turn": -0.3,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "laugh",
+              "t": 2.173,
+              "dur": 1.21
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vestido": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "ISSO É FLOR? NÃO É, NÃO!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.87,
+          "text": "ZUM, ZUM! QUE CONFUSÃO!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.173,
+          "to": 3.423
+        },
+        {
+          "who": "luisinho",
+          "from": 0.173,
+          "to": 3.423
+        }
+      ]
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Isso é flor? Não é, não!",
+      "duration": 3.4667,
+      "description": "Isso é flor? Não é, não! / Bate as asas, sai do chão!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.467,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1190.0,
+            "y": 990,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "enxergar_mal",
+              "t": 0.0,
+              "dur": 1.87
+            },
+            {
+              "do": "dance",
+              "t": 1.92,
+              "dur": 1.497,
+              "style": "bate_asas"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 1.0,
+                "oculos_grau": 0.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cr": {
+          "start": {
+            "x": 1500.0,
+            "y": 1005,
+            "z": 4,
+            "depth": 0.5
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "esconde": 0.0,
+                "anda": 0.0,
+                "x": 1500.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.24,
+              "pose": {
+                "esconde": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.59,
+              "pose": {
+                "esconde": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.427,
+              "pose": {
+                "anda": 2.08,
+                "x": 1540.0
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "ISSO É FLOR? NÃO É, NÃO!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.92,
+          "text": "BATE AS ASAS, SAI DO CHÃO!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Isso é flor? Não é, não!",
+      "duration": 4.4,
+      "description": "Isso é flor? Não é, não! / Zum, zum! Que confusão!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 4.4,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "look_around",
+              "t": 0.0,
+              "dur": 0.983
+            },
+            {
+              "do": "zum",
+              "t": 1.873,
+              "dur": 1.2
+            },
+            {
+              "do": "laugh",
+              "t": 3.123,
+              "dur": 1.227
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 1.0,
+                "oculos_grau": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.033,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "ISSO É FLOR? NÃO É, NÃO!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        },
+        {
+          "t": 1.87,
+          "text": "ZUM, ZUM! QUE CONFUSÃO!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.213,
+          "to": 4.39
+        }
+      ]
+    },
+    {
+      "id": "s05_refrao",
+      "title": "a festa no jardim: todo mundo batendo as asas",
+      "duration": 2.5,
+      "description": "",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.5,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "cheguei",
+              "t": 0.2,
+              "dur": 1.0
+            },
+            {
+              "do": "sorriso",
+              "t": 1.25,
+              "dur": 1.2
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "ct": {
+          "start": {
+            "x": 1300.0,
+            "y": 960,
+            "z": 1,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vento": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.46,
+              "pose": {
+                "vento": 2.5
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "ISSO É FLOR? É, SIM!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": []
+    },
+    {
+      "id": "s06_final",
+      "title": "E você? Já perdeu alguma coisa?",
+      "duration": 2.547,
+      "description": "E você? Já perdeu alguma coisa?",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.547,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.397
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "E VOCÊ?",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.293,
+          "to": 2.527
+        }
+      ],
+      "transition_in": {
+        "type": "cortina",
+        "dur": 0.4
+      },
+      "fx": []
+    },
+    {
+      "id": "s07_final",
+      "title": "E você? Já perdeu alguma coisa?",
+      "duration": 2.5863,
+      "description": "E você? Já perdeu alguma coisa?",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.586,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "ajeitar_laco",
+              "t": 0.1,
+              "dur": 1.4
+            },
+            {
+              "do": "laugh",
+              "t": 1.55,
+              "dur": 0.986
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "JÁ PERDEU ALGUMA COISA?",
+          "dur": 1.3,
+          "color": "roxo",
+          "y": 170
+        }
+      ],
+      "sing": [],
+      "fx": []
+    },
+    {
+      "id": "s08_final",
+      "title": "Dá um joinha!",
+      "duration": 1.3,
+      "description": "Dá um joinha!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.3,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "vovo": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.15
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vestido": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 250,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s09_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.5667,
+      "description": "Chama o papai e a mamãe",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.567,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1160.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.3,
+              "dur": 2.217
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        },
+        "mamae": {
+          "start": {
+            "x": 1680.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "walk",
+              "t": 0.0,
+              "dur": 0.8,
+              "to_x": 1410.0
+            },
+            {
+              "do": "wave",
+              "t": 0.85,
+              "dur": 1.667
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.16,
+          "to": 2.557
+        }
+      ],
+      "fx": []
+    },
+    {
+      "id": "s10_final",
+      "title": "Pra se inscrever no canal! Zum, zum!",
+      "duration": 4.1666,
+      "description": "Pra se inscrever no canal! Zum, zum!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.167,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 1.783
+            },
+            {
+              "do": "zum",
+              "t": 2.033,
+              "dur": 2.084
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 0.653,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.953,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.133,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.433,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 3.853,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 4.103,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s11_final",
+      "title": "a mamãe já se inscreveu: joinha pro Luisinho",
+      "duration": 1.8334,
+      "description": "",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.833,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "vovozinho": {
+          "start": {
+            "x": 1210.0,
+            "y": 990,
+            "turn": 0.2,
+            "expr": "joy",
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.783,
+              "style": "bate_asas"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "nariz_vermelho": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "gc2": {
+          "start": {
+            "x": 1460.0,
+            "y": 1000,
+            "z": 2,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "fase": 0.0,
+                "balanca": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.793,
+              "pose": {
+                "fase": 0.92
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s12_final",
+      "title": "Isso é flor? Tchau! Zum, zum!",
+      "duration": 2.8,
+      "description": "Isso é flor? Tchau! Zum, zum!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.8,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1190.0,
+            "y": 990,
+            "turn": 0.25,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "sorriso",
+              "t": 0.1,
+              "dur": 1.763
+            },
+            {
+              "do": "wave",
+              "t": 1.913,
+              "dur": 0.48
+            },
+            {
+              "do": "zum",
+              "t": 2.413,
+              "dur": 0.337
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "cr2": {
+          "start": {
+            "x": 1490.0,
+            "y": 1005,
+            "z": 4,
+            "depth": 0.5
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "esconde": 0.0,
+                "anda": 0.0,
+                "x": 1490.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.76,
+              "pose": {
+                "anda": 1.68,
+                "x": 1550.0
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [],
+      "callouts": [
+        {
+          "t": 1.91,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.173,
+          "to": 2.79
+        }
+      ],
+      "transition_in": {
+        "type": "circulo",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s13_final",
+      "title": "o último zum: de óculos, na flor de verdade",
+      "duration": 2.3033,
+      "description": "",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.303,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "zum",
+              "t": 0.953,
+              "dur": 1.0
+            },
+            {
+              "do": "sorriso",
+              "t": 2.003,
+              "dur": 0.3
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "oculos_cabeca": 0.0,
+                "oculos_grau": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "ct2": {
+          "start": {
+            "x": 1300.0,
+            "y": 960,
+            "z": 1,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "vento": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 2.263,
+              "pose": {
+                "vento": 2.3
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 0.95,
+          "text": "ZUM, ZUM!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "fx": [
+        "coracoes"
+      ],
+      "sing": []
+    }
+  ]
+}

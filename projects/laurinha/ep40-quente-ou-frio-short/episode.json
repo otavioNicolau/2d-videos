@@ -1,0 +1,1297 @@
+{
+  "schema": "1.1",
+  "id": "ep40-quente-ou-frio-short",
+  "projeto": "laurinha/ep40-quente-ou-frio",
+  "title": "Quente ou Frio? — Short",
+  "logline": "Clipe de \"Quente ou Frio?\" — BRINCADEIRA DO QUENTE OU FRIO (não é 'Dança': alterna com a 39), na receita viciante (07/12): a VOVÓ esconde um presente no jardim; o LUISINHO procura e a LAURINHA dá as dicas — chegou pertinho é QUENTE (se abana), foi pra longe é FRIO (treme e congela). Refrão-desafio: 'quente ou frio? abana, abana, abanou! quente ou frio? zum, zum! tremeu, congelou!' (abanar com as mãos × tremer e congelar em estátua). Ponte = comandos (quente abana, frio treme, quentinho… achou! pula). Virada com piada: o presente era um PICOLÉ de morango, que ficou embaixo do sol quente — virou suco e o Luisinho se melou inteiro. Montado do roteiro verso a verso (roteiro.json).",
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "background": "plano_parque",
+  "soundtrack": {
+    "file": "musica/trabalho.wav",
+    "analysis": "analise/song.json",
+    "start": 0.0,
+    "end": 31.1667,
+    "fade_out": 0.3,
+    "beat_grid": "full"
+  },
+  "captions": {
+    "lyrics": "analise/letra.json",
+    "style": "palavra_a_palavra"
+  },
+  "overlays": {
+    "logo": true,
+    "channel": [
+      "LAURINHA",
+      "e Luisinho"
+    ]
+  },
+  "cast": {
+    "laurinha": {
+      "character": "laurinha"
+    },
+    "luisinho": {
+      "character": "luisinho"
+    },
+    "sol": {
+      "character": "sol"
+    },
+    "pr": {
+      "character": "presente"
+    },
+    "ct": {
+      "character": "canteiro"
+    },
+    "nv0": {
+      "character": "nuvem"
+    },
+    "bat": {
+      "character": "bateria_show"
+    },
+    "tec": {
+      "character": "teclado_inst"
+    },
+    "mt": {
+      "character": "moita"
+    },
+    "vovo": {
+      "character": "vovo"
+    },
+    "formiguinha": {
+      "character": "formiguinha"
+    },
+    "joaninha": {
+      "character": "joaninha"
+    },
+    "pr6": {
+      "character": "presente"
+    },
+    "pgb0": {
+      "character": "gotinha"
+    },
+    "pgb1": {
+      "character": "gotinha"
+    },
+    "joinha": {
+      "character": "joinha"
+    },
+    "mamae": {
+      "character": "mamae"
+    },
+    "botao": {
+      "character": "botao_inscrever"
+    },
+    "sol2": {
+      "character": "sol"
+    },
+    "pr2": {
+      "character": "presente"
+    },
+    "sol3": {
+      "character": "sol"
+    },
+    "sol4": {
+      "character": "sol"
+    },
+    "pr3": {
+      "character": "presente"
+    }
+  },
+  "approval": {
+    "storyboard": true,
+    "final_render": false,
+    "approved_by": "Otavio",
+    "notes": ""
+  },
+  "scenes": [
+    {
+      "id": "s01_refrao",
+      "title": "Quente ou frio?",
+      "duration": 3.4667,
+      "description": "Quente ou frio? / Abana, abana, abanou!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.467,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1240.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 3.417,
+              "style": "abana"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "suor": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "sol": {
+          "start": {
+            "x": 1470.0,
+            "y": 250,
+            "z": 0,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "giro": 0.0,
+                "boca": 0.0,
+                "lid": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.5,
+              "pose": {
+                "boca": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.9,
+              "pose": {
+                "boca": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.427,
+              "pose": {
+                "giro": 1.39
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "pr": {
+          "start": {
+            "x": 1475.0,
+            "y": 1000,
+            "z": 2,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "abre": 0.0,
+                "picole": 0.0,
+                "derrete": 0.0,
+                "espirra": 0.0,
+                "brilho": 1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.427,
+              "pose": {
+                "fase": 4.16
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "calor"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "QUENTE OU FRIO?",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.5,
+          "text": "ABANA, ABANA, ABANOU!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.12,
+          "to": 3.24
+        }
+      ],
+      "flash_in": true
+    },
+    {
+      "id": "s02_refrao",
+      "title": "Quente ou frio?",
+      "duration": 3.9,
+      "description": "Quente ou frio? / Zum, zum! Tremeu, congelou!",
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "picole",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.483,
+              "style": "treme"
+            },
+            {
+              "do": "zum",
+              "t": 1.533,
+              "dur": 1.37
+            },
+            {
+              "do": "estatua",
+              "t": 2.953,
+              "dur": 0.897
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "frio": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.05,
+              "pose": {
+                "frio": 0.4
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.483,
+              "pose": {
+                "frio": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.9,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "fx": [
+        "neve"
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.153,
+          "to": 3.433
+        }
+      ],
+      "props": {},
+      "callouts": [
+        {
+          "t": 1.53,
+          "text": "ZUM, ZUM! TREMEU, CONGELOU!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ]
+    },
+    {
+      "id": "s03_refrao",
+      "title": "Quente ou frio?",
+      "duration": 3.5,
+      "description": "Quente ou frio? / Abana, abana, abanou!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 3.5,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1340.0,
+            "y": 990,
+            "turn": -0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 3.45,
+              "style": "abana"
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "suor": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "suor": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "props": {
+        "sol2": {
+          "start": {
+            "x": 1130.0,
+            "y": 250,
+            "z": 0,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "giro": 0.0,
+                "boca": 0.0,
+                "lid": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 1.093,
+              "pose": {
+                "boca": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.493,
+              "pose": {
+                "boca": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.46,
+              "pose": {
+                "giro": 1.4
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "pr2": {
+          "start": {
+            "x": 1125.0,
+            "y": 1000,
+            "z": 2,
+            "depth": 0.45
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "abre": 0.0,
+                "picole": 0.0,
+                "derrete": 0.0,
+                "espirra": 0.0,
+                "brilho": 1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 3.46,
+              "pose": {
+                "fase": 4.2
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "calor"
+      ],
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "QUENTE OU FRIO?",
+          "dur": 0.89,
+          "color": "laranja",
+          "y": 170
+        },
+        {
+          "t": 1.09,
+          "text": "ABANA, ABANA, ABANOU!",
+          "dur": 1.3,
+          "color": "vermelho",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.013,
+          "to": 2.813
+        }
+      ]
+    },
+    {
+      "id": "s04_refrao",
+      "title": "Quente ou frio?",
+      "duration": 2.6333,
+      "description": "Quente ou frio? / Zum, zum! Tremeu, congelou!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.633,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "picole",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.133,
+              "style": "treme"
+            },
+            {
+              "do": "zum",
+              "t": 1.183,
+              "dur": 1.1
+            },
+            {
+              "do": "estatua",
+              "t": 2.333,
+              "dur": 0.3
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "frio": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.05,
+              "pose": {
+                "frio": 0.4
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.943,
+              "pose": {
+                "frio": 1.0
+              },
+              "ease": "out"
+            }
+          ]
+        }
+      },
+      "props": {},
+      "fx": [
+        "neve"
+      ],
+      "callouts": [
+        {
+          "t": 1.18,
+          "text": "ZUM, ZUM! TREMEU, CONGELOU!",
+          "dur": 1.3,
+          "color": "azul",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.0,
+          "to": 2.623
+        }
+      ]
+    },
+    {
+      "id": "s05_final",
+      "title": "Você prefere quente ou frio?",
+      "duration": 2.6,
+      "description": "Você prefere quente ou frio?",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 1.95
+          },
+          {
+            "t": 2.6,
+            "x": 1300.0,
+            "y": 580,
+            "zoom": 2.05,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0,
+            "holding": "picole",
+            "hand_n_x": -110,
+            "hand_n_y": 20,
+            "hand_n_bend": 0.5,
+            "paw_n": 1
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "apontar_camera",
+              "t": 0.1,
+              "dur": 2.45
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.1,
+          "text": "E VOCÊ? QUENTE OU FRIO?",
+          "dur": 1.3,
+          "color": "laranja",
+          "y": 170
+        }
+      ],
+      "transition_in": {
+        "type": "deslizar_dir",
+        "dur": 0.4
+      },
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s06_final",
+      "title": "Dá um joinha!",
+      "duration": 1.7333,
+      "description": "Dá um joinha!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 1.733,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "bacana",
+              "t": 0.1,
+              "dur": 1.583
+            }
+          ]
+        }
+      },
+      "props": {
+        "joinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 330,
+            "z": 4,
+            "depth": 0.6
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0
+              }
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "estrelas"
+      ],
+      "callouts": [],
+      "sing": []
+    },
+    {
+      "id": "s07_final",
+      "title": "Chama o papai e a mamãe",
+      "duration": 2.1667,
+      "description": "Chama o papai e a mamãe",
+      "background": "plano_casa_frente",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.167,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1160.0,
+            "y": 930,
+            "turn": 0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.3,
+              "dur": 1.817
+            }
+          ]
+        },
+        "mamae": {
+          "start": {
+            "x": 1680.0,
+            "y": 930,
+            "turn": -0.3,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.3
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "walk",
+              "t": 0.0,
+              "dur": 0.8,
+              "to_x": 1410.0
+            },
+            {
+              "do": "wave",
+              "t": 0.85,
+              "dur": 1.267
+            }
+          ]
+        }
+      },
+      "props": {},
+      "callouts": [
+        {
+          "t": 0.2,
+          "text": "CHAMA O PAPAI E A MAMÃE!",
+          "dur": 1.3,
+          "color": "verde",
+          "y": 170
+        }
+      ],
+      "fx": [],
+      "sing": []
+    },
+    {
+      "id": "s08_final",
+      "title": "Pra se inscrever no canal! Zum, zum!",
+      "duration": 4.3667,
+      "description": "Pra se inscrever no canal! Zum, zum!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.367,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "laurinha": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "point",
+              "t": 0.2,
+              "dur": 1.89
+            },
+            {
+              "do": "zum",
+              "t": 2.14,
+              "dur": 2.177
+            }
+          ]
+        }
+      },
+      "props": {
+        "botao": {
+          "start": {
+            "x": 1300.0,
+            "y": 300,
+            "z": 4,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "escala": 0.0,
+                "aperta": 0.0
+              }
+            },
+            {
+              "t": 0.4,
+              "pose": {
+                "escala": 1.0
+              },
+              "ease": "back"
+            },
+            {
+              "t": 0.78,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 1.08,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            },
+            {
+              "t": 2.24,
+              "pose": {
+                "aperta": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.54,
+              "pose": {
+                "aperta": 0.0
+              },
+              "ease": "in"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "coracoes"
+      ],
+      "callouts": [],
+      "sing": [
+        {
+          "who": "laurinha",
+          "from": 0.04,
+          "to": 3.7
+        }
+      ]
+    },
+    {
+      "id": "s09_final",
+      "title": "Quente ou frio? Tchau! Zum, zum!",
+      "duration": 2.8,
+      "description": "Quente ou frio? Tchau! Zum, zum!",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 2.8,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {
+        "luisinho": {
+          "start": {
+            "x": 1300.0,
+            "y": 990,
+            "turn": 0.15,
+            "expr": "happy",
+            "z": 3,
+            "depth": 1.0
+          },
+          "exposure": 1,
+          "actions": [
+            {
+              "do": "dance",
+              "t": 0.0,
+              "dur": 1.663,
+              "style": "abana"
+            },
+            {
+              "do": "wave",
+              "t": 1.713,
+              "dur": 0.34
+            },
+            {
+              "do": "zum",
+              "t": 2.073,
+              "dur": 0.677
+            }
+          ],
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "suor": 1.0
+              },
+              "ease": "step"
+            }
+          ]
+        }
+      },
+      "props": {
+        "sol3": {
+          "start": {
+            "x": 1470.0,
+            "y": 250,
+            "z": 0,
+            "depth": 0.3
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "giro": 0.0,
+                "boca": 0.0,
+                "lid": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.3,
+              "pose": {
+                "boca": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.7,
+              "pose": {
+                "boca": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.76,
+              "pose": {
+                "giro": 1.12
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "calor"
+      ],
+      "callouts": [
+        {
+          "t": 1.71,
+          "text": "TCHAU!",
+          "dur": 1.3,
+          "color": "amarelo",
+          "y": 170
+        }
+      ],
+      "sing": [
+        {
+          "who": "luisinho",
+          "from": 0.013,
+          "to": 2.79
+        }
+      ],
+      "transition_in": {
+        "type": "circulo",
+        "dur": 0.4
+      }
+    },
+    {
+      "id": "s10_final",
+      "title": "o último zum: congelou!",
+      "duration": 4.0,
+      "description": "",
+      "background": "plano_jardim",
+      "camera": {
+        "keys": [
+          {
+            "t": 0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.808
+          },
+          {
+            "t": 4.0,
+            "x": 1300.0,
+            "y": 544.0,
+            "zoom": 1.9,
+            "ease": "inout"
+          }
+        ],
+        "beat": {
+          "pulse": 0.0,
+          "bar_zoom": 0.04,
+          "sway": 6,
+          "bounce": 0
+        }
+      },
+      "characters": {},
+      "props": {
+        "sol4": {
+          "start": {
+            "x": 1180.0,
+            "y": 300,
+            "z": 0,
+            "depth": 0.4
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "giro": 0.0,
+                "boca": 0.0,
+                "lid": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.6,
+              "pose": {
+                "lid": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 0.9,
+              "pose": {
+                "lid": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.2,
+              "pose": {
+                "boca": 1.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "boca": 0.0
+              },
+              "ease": "out"
+            },
+            {
+              "t": 3.96,
+              "pose": {
+                "giro": 1.6
+              },
+              "ease": "linear"
+            }
+          ]
+        },
+        "pr3": {
+          "start": {
+            "x": 1340.0,
+            "y": 1000,
+            "z": 2,
+            "depth": 0.55
+          },
+          "exposure": 1,
+          "keys": [
+            {
+              "t": 0.0,
+              "pose": {
+                "abre": 1.0,
+                "picole": 1.0,
+                "derrete": 0.0,
+                "espirra": 0.0,
+                "brilho": 1.0,
+                "fase": 0.0
+              },
+              "ease": "step"
+            },
+            {
+              "t": 0.9,
+              "pose": {
+                "derrete": 0.0
+              },
+              "ease": "linear"
+            },
+            {
+              "t": 2.6,
+              "pose": {
+                "derrete": 1.0
+              },
+              "ease": "linear"
+            },
+            {
+              "t": 3.96,
+              "pose": {
+                "fase": 4.8
+              },
+              "ease": "linear"
+            }
+          ]
+        }
+      },
+      "fx": [
+        "calor"
+      ],
+      "flash_in": true,
+      "callouts": [
+        {
+          "t": 1.2,
+          "text": "O PICOLÉ DERRETEU!",
+          "dur": 1.3,
+          "color": "rosa",
+          "y": 170
+        }
+      ],
+      "transition_out": "fade",
+      "sing": []
+    }
+  ]
+}
