@@ -1,7 +1,7 @@
 """Cenários de rotina no estilo oficial (BIBLIA_VISUAL.md): vetor chapado, contorno = cor escurecida, sem gradiente.
 
 Ids:
-  plano_quarto_rosa · plano_quarto_azul   quarto (Laurinha / Luisinho): parede, papel de parede, chão de madeira, tapete
+  plano_quarto_rosa · plano_quarto_azul(_cama: sem abajur, p/ prop cama)   quarto (Laurinha / Luisinho): parede, papel de parede, chão de madeira, tapete
   plano_cozinha                           azulejos, armários, geladeira, relógio
   plano_casa_frente                       fachada da casa com porta em arco, janelas com floreira (despedida na porta)
   plano_escola                            prédio da escola com placa ESCOLA, bandeirinha, caminho
@@ -50,7 +50,7 @@ def _floor(F: Flat, w, col):
             F.line([(x, y0 + 4), (x, y0 + 66)], dark(col, 0.9), w=LINE * 0.8)
 
 
-def quarto(cor: str, rng) -> tuple[skia.Surface, int]:
+def quarto(cor: str, rng, abajur: bool = True) -> tuple[skia.Surface, int]:
     parede, papel, chao = QUARTO[cor]
     s, c = _surf(W_INT, H, ESC_CENA)
     F = Flat(c)
@@ -73,6 +73,8 @@ def quarto(cor: str, rng) -> tuple[skia.Surface, int]:
     pts = [(430 + math.cos(-math.pi / 2 + j * math.pi / 5) * (60 if j % 2 == 0 else 26),
             318 + math.sin(-math.pi / 2 + j * math.pi / 5) * (60 if j % 2 == 0 else 26)) for j in range(10)]
     F.shape(pts, "#FFD23F", smooth=False)
+    if not abajur:                 # variante "_cama": a cama (prop) fica nesse canto e o abajur parecia um chapéu na cabeceira
+        return s, W_INT
     # abajur
     F.shape([(1950, 700), (1990, 700), (1990, 600), (1950, 600)], "#FFFFFF", smooth=False)
     F.shape([(1890, 600), (2050, 600), (2010, 520), (1930, 520)], "#FF8CC6" if cor == "rosa" else "#3C8BF0", smooth=False)
@@ -785,6 +787,7 @@ def arraial(rng) -> tuple[skia.Surface, int]:
 
 
 SCENES = {"plano_banheiro": banheiro, "plano_quarto_rosa": lambda rng: quarto("rosa", rng), "plano_quarto_azul": lambda rng: quarto("azul", rng),
+          "plano_quarto_azul_cama": lambda rng: quarto("azul", rng, abajur=False),
           "plano_cozinha": cozinha, "plano_casa_frente": casa_frente, "plano_rua": rua, "plano_escola": escola, "plano_ceu": ceu,
           "plano_jardim": jardim, "plano_lagoa": lagoa, "plano_sala": sala, "plano_espaco": espaco, "plano_lua": lua_chao, "plano_campo": campo, "plano_gelo": gelo, "plano_mar_gelado": mar_gelado, "plano_praia": praia, "plano_fundo_mar": fundo_mar, "plano_salao": salao, "plano_oficina": oficina, "plano_arraial": arraial}
 

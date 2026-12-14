@@ -63,7 +63,8 @@ def ln(k: Ink, pts, col: str, w: float = LINE, alpha: float = 1.0):
 ITEMS = ("copo_leite", "copo_vazio", "banana", "banana_mordida", "pente", "garrafinha", "carrinho", "sombrinha", "escova",
          "suco", "fatia_bolo", "fatia_grande", "escova_pasta", "escova_guitarra", "apito", "sapato", "estrela_natal", "sorvete",
          "baqueta", "saxofone", "pao_queijo", "pao_queijo_mordido", "baqueta_a4", "limao", "limao_mordido", "limonada",
-         "biscoito", "biscoito_mordido", "lupa", "brigadeiro", "brigadeiro_mordido", "copo_agua", "ursinho", "livrinho")
+         "biscoito", "biscoito_mordido", "lupa", "brigadeiro", "brigadeiro_mordido", "copo_agua", "ursinho", "livrinho",
+         "piao", "sanduiche", "meia")
 
 
 ITEM_SCALE = 1.6
@@ -203,6 +204,15 @@ def draw_item(k: Ink, name: str, H: tuple[float, float], f: float = 1.0, ang: fl
         a1, b1 = q(13 * f, -74)
         box(k, min(a0, a1), b0, max(a0, a1), b1, PAL["tampa"], r=6)
         ln(k, Q([(-20, -30), (20, -30)]), "#FFFFFF", w=LINE * 1.4)
+    elif name == "piao":                                               # Laurinha 43: "voou meia e pião!"
+        x, y = q(0, -40)
+        _piao(k, x, y, S * 1.0, 0.0)
+    elif name == "meia":                                               # Laurinha 43: "abaixa! pega a meia!"
+        x, y = q(0, -10)
+        _meia_mini(k, x, y, S * 0.55, -0.4)
+    elif name == "sanduiche":                                          # Laurinha 43: "e lanche no colchão!"
+        x, y = q(0, -30)
+        _sanduiche(k, x, y, S * 1.0)
     elif name == "carrinho":
         shape(k, Q([(-46, 4), (-46, -18), (-22, -22), (-12, -42), (20, -42), (32, -22), (46, -18), (46, 4)]), PAL["carro"], smooth=False)
         shape(k, Q([(-6, -38), (16, -38), (24, -24), (-10, -24)]), PAL["ceu"], smooth=False)
@@ -471,19 +481,120 @@ class Janela(_Prop):
 
 
 class Cama(_Prop):
-    """Cama vista de frente: cabeceira, colchão e travesseiro (fica ATRÁS do personagem; o lençol vem na frente)."""
+    """Cama vista de frente: cabeceira, colchão e travesseiro (fica ATRÁS do personagem; o lençol vem na frente).
+    Laurinha 43 ("Arruma o Quarto!"): `bagunca` 0→1 = brinquedos escondidos debaixo da cama aparecendo pelas bordas;
+    `sobe` 0→1 = a pilha de brinquedos escondidos LEVANTA a cama (até ~330 u); `treme` = fase do tremelique;
+    `lanche` 1 = sanduíche esquecido em cima do colchão."""
 
     def __init__(self):
-        super().__init__("cama", "Cama", (900, 560), (450, 520), 420, {"pula": 0.0})
+        super().__init__("cama", "Cama", (1000, 940), (500, 900), 420,
+                         {"pula": 0.0, "bagunca": 0.0, "sobe": 0.0, "treme": 0.0, "lanche": 0.0})
 
     def paint(self, k, P):
         cor = P.get("cor", PAL["madeira"])
         pula = max(-0.5, min(1.0, P.get("pula", 0.0)))           # Fofolucos 17: o colchão AFUNDA quando o Zuzu pula (−: estufa)
+        sobe = max(0.0, min(1.0, P.get("sobe", 0.0)))
+        bag = max(0.0, min(1.0, P.get("bagunca", 0.0)))
+        tr = P.get("treme", 0.0)
+        L = 330.0 * sobe
+        if L > 4:                                                  # a pilha de brinquedos que levanta a cama
+            _pilha_brinquedos(k, L)
+        elif bag > 0.02:                                           # escondidos, mas aparecendo pelas bordas
+            _bagunca_bordas(k, bag)
+        k.c.save()
+        k.c.translate(6.0 * math.sin(tr * 2 * math.pi) * (sobe > 0.02 or bag > 0.5), -L)
         shape(k, [(-300, 0), (-300, -330), (-220, -400), (220, -400), (300, -330), (300, 0)], cor)
         box(k, -320, -150 + 24 * pula, 320, -40, PAL["colchao"], line="#C9D6E0", r=24)
         box(k, -200, -230 + 30 * pula, 40, -140 + 24 * pula, PAL["travesseiro"], line="#E2D3A6", r=40)
+        if P.get("lanche", 0.0) > 0.5:
+            _sanduiche(k, 170, -176 + 24 * pula, 1.9)
         for x in (-280, 280):
             box(k, x - 18, -40, x + 18, 0, cor, r=6)
+        k.c.restore()
+
+
+def _piao(k: Ink, x: float, y: float, u: float, fase: float) -> None:
+    """Pião de madeira listrado (corpo de gota de ponta pra baixo); `fase` desliza as listras (girando)."""
+    corpo = [(x - 30 * u, y - 14 * u), (x - 24 * u, y - 30 * u), (x, y - 36 * u), (x + 24 * u, y - 30 * u),
+             (x + 30 * u, y - 14 * u), (x + 16 * u, y + 14 * u), (x + 3 * u, y + 30 * u), (x - 3 * u, y + 30 * u),
+             (x - 16 * u, y + 14 * u)]
+    shape(k, corpo, "#E9545D")
+    off = (fase % 1.0) * 24 * u
+    for j in range(-2, 3):                                         # listras verticais que andam (giro)
+        sx = x - 30 * u + off + j * 24 * u + 12 * u
+        if x - 26 * u < sx < x + 26 * u:
+            ln(k, [(sx, y - 28 * u), (sx * 0.55 + x * 0.45, y + 18 * u)], "#FFD23F", w=LINE * 1.8)
+    ln(k, [(x - 29 * u, y - 14 * u), (x + 29 * u, y - 14 * u)], "#3E7BD6", w=LINE * 2.2)
+    box(k, x - 5 * u, y - 50 * u, x + 5 * u, y - 34 * u, "#C98A4E", r=3 * u)                       # cabinho
+    ln(k, [(x + 2 * u, y + 30 * u), (x, y + 40 * u)], "#5E6A76", w=LINE * 1.4)                    # ponta
+
+
+def _sanduiche(k: Ink, x: float, y: float, u: float) -> None:
+    """Sanduíche (pão, alface, queijo, tomate, pão) visto de lado."""
+    shape(k, [(x - 34 * u, y + 10 * u), (x + 34 * u, y + 10 * u), (x + 32 * u, y + 20 * u), (x - 32 * u, y + 20 * u)],
+          "#F2B95E", smooth=False)                                                                  # pão de baixo
+    shape(k, [(x - 30 * u, y + 2 * u), (x + 30 * u, y + 2 * u), (x + 30 * u, y + 10 * u), (x - 30 * u, y + 10 * u)],
+          "#E9545D", smooth=False)                                                                  # tomate
+    shape(k, [(x - 34 * u, y - 4 * u), (x + 34 * u, y - 4 * u), (x + 26 * u, y + 8 * u), (x + 4 * u, y + 4 * u),
+              (x - 22 * u, y + 9 * u)], "#FFD23F", smooth=False)                                    # queijo pingando
+    pts = [(x - 38 * u + 76 * u * i / 8, y - 6 * u + (5 * u if i % 2 else -1 * u)) for i in range(9)]
+    shape(k, pts + [(x + 36 * u, y - 10 * u), (x - 36 * u, y - 10 * u)], "#6CC24A", smooth=False)  # alface
+    shape(k, [(x - 34 * u, y - 10 * u), (x - 32 * u, y - 26 * u), (x - 14 * u, y - 34 * u), (x + 14 * u, y - 34 * u),
+              (x + 32 * u, y - 26 * u), (x + 34 * u, y - 10 * u)], "#F2B95E")                       # pão de cima
+    for gx, gy in ((-14, -24), (2, -28), (16, -22)):                                                # gergelim
+        shape(k, ellipse_pts(x + gx * u, y + gy * u, 3 * u, 1.8 * u, 0.3, 8), "#FFF6D6", line=None)
+
+
+def _item_grande(k: Ink, nome: str, x: float, y: float, tam: float, ang: float = 0.0) -> None:
+    """um objeto de mão desenhado SOLTO e maior (linha do contorno igual: só a escala do desenho muda)."""
+    global ITEM_SCALE
+    velho = ITEM_SCALE
+    ITEM_SCALE = velho * tam
+    try:
+        if ang:
+            k.c.save()
+            k.c.rotate(math.degrees(ang), x, y - 30 * tam)
+        draw_item(k, nome, (x, y))
+        if ang:
+            k.c.restore()
+    finally:
+        ITEM_SCALE = velho
+
+
+def _pilha_brinquedos(k: Ink, L: float) -> None:
+    """o monte de tudo que foi escondido debaixo da cama, da altura L (a cama fica em cima)."""
+    t = L / 330.0
+    for cx, cy, rx, ry, cor in ((-230, 0.30, 120, 0.34, "#FF8CC6"), (210, 0.32, 130, 0.36, "#9FDCCB"),
+                                (-40, 0.55, 170, 0.46, "#FFD23F"), (-170, 0.72, 110, 0.28, "#B98CFF"),
+                                (140, 0.74, 120, 0.28, "#FF9F5A"), (0, 0.86, 150, 0.16, "#7FC8F8"),
+                                (-10, 0.16, 300, 0.18, "#C5A3FF")):                             # roupas amontoadas
+        shape(k, ellipse_pts(cx, -L * cy, rx, max(14.0, L * ry), 0, 26), cor, line=dark(cor))
+    _item_grande(k, "ursinho", -210, -L * 0.30 + 40, 1.5 * max(0.5, t), -0.3)
+    _item_grande(k, "carrinho", 150, -L * 0.18 + 20, 1.4 * max(0.5, t), 0.2)
+    _item_grande(k, "livrinho", 40, -L * 0.55 + 30, 1.3 * max(0.5, t), 0.15)
+    _item_grande(k, "piao", -60, -L * 0.15 + 30, 1.3 * max(0.5, t), -0.4)
+    shape(k, ellipse_pts(250, -L * 0.45, 46 * max(0.5, t), 46 * max(0.5, t), 0, 24), PAL["bola"])
+    ln(k, [(250 - 46 * max(0.5, t), -L * 0.45), (250 + 46 * max(0.5, t), -L * 0.45)], "#FFFFFF", w=LINE * 1.4)
+    _meia_mini(k, -120, -L * 0.62, 0.9 * max(0.5, t), 0.5)
+
+
+def _meia_mini(k: Ink, x: float, y: float, u: float, ang: float) -> None:
+    k.c.save()
+    k.c.rotate(math.degrees(ang), x, y)
+    pts = [(-30, -80), (14, -80), (14, -30), (60, -18), (68, 0), (60, 10), (-22, 10), (-34, -10)]
+    shape(k, [(x + px * u, y + py * u) for px, py in pts], "#FFFFFF", line="#C9D6E0")
+    shape(k, [(x - 31 * u, y - 72 * u), (x + 15 * u, y - 72 * u), (x + 15 * u, y - 62 * u), (x - 31 * u, y - 62 * u)],
+          "#3C8BF0", smooth=False)
+    k.c.restore()
+
+
+def _bagunca_bordas(k: Ink, b: float) -> None:
+    """escondido debaixo da cama… mas aparecendo: meia pendurada na esquerda, carrinho e bola saindo pela direita."""
+    _meia_mini(k, -330 - 40 * b, -20, 1.1, -1.2)
+    _item_grande(k, "carrinho", 330 + 50 * b, 4, 1.25)
+    if b > 0.5:
+        shape(k, ellipse_pts(-330 - 10 * b, -36, 40, 40, 0, 20), PAL["bola"])
+        _item_grande(k, "piao", 250 + 120 * b, 8, 1.1, 0.5)
 
 
 class Lencol(_Prop):
@@ -5473,3 +5584,58 @@ class Pelucia(_Prop):
 
 
 PROPS.update({"pelucia": Pelucia})
+
+
+class Brinquedo(_Prop):
+    """Laurinha 43: um objeto SOLTO no chão ou voando — `tipo` 0 carrinho · 1 pião · 2 sanduíche · 3 ursinho ·
+    4 livrinho; `tam` escala do desenho (contorno igual); `ang` gira o objeto (voando); `fase` faz o pião girar
+    (listras andando) e balançar. Origem = onde o objeto toca o chão."""
+
+    TIPOS = ("carrinho", "piao", "sanduiche", "ursinho", "livrinho")
+
+    def __init__(self):
+        super().__init__("brinquedo", "Brinquedo solto", (700, 700), (350, 520), 200,
+                         {"tipo": 0.0, "tam": 1.5, "ang": 0.0, "fase": 0.0})
+
+    def paint(self, k, P):
+        t = int(round(max(0, min(len(self.TIPOS) - 1, P["tipo"]))))
+        tam = max(0.3, P["tam"])
+        if t == 1:                                                     # pião rodando de pé, bambeando
+            u = ITEM_SCALE * tam
+            k.c.save()
+            k.c.rotate(math.degrees(P["ang"] + 0.12 * math.sin(P["fase"] * 2 * math.pi * 0.25)), 0, 0)
+            _piao(k, 0, -40 * u, u, P["fase"])
+            k.c.restore()
+            return
+        _item_grande(k, self.TIPOS[t], 0, 0, tam, P["ang"])
+
+
+class Comoda(_Prop):
+    """Laurinha 43 ("carrinho na gaveta"): cômoda de três gavetas; `gaveta` 0→1 a de cima ABRE (sai pra frente) e
+    `carrinho` 1 mostra o carrinho dentro dela; `meia` 1 = uma meia pendurada pra fora da gaveta do meio."""
+
+    def __init__(self):
+        super().__init__("comoda", "Cômoda", (800, 800), (400, 740), 520, {"gaveta": 0.0, "carrinho": 1.0, "meia": 0.0})
+
+    def paint(self, k, P):
+        cor, cor2 = "#7FC8F8", "#A9DBFF"
+        box(k, -230, -500, 230, 0, cor, r=18)                                                       # corpo
+        box(k, -250, -530, 250, -490, dark(cor, 0.9), r=12)                                         # tampo
+        for x in (-200, 200):                                                                       # pezinhos
+            box(k, x - 20, -10, x + 20, 20, PAL["madeira"], r=6)
+        for j, y in enumerate((-470, -320, -170)):                                                  # gavetas
+            box(k, -200, y, 200, y + 130, cor2, r=12)
+            shape(k, ellipse_pts(0, y + 65, 16, 16, 0, 14), "#FFD23F")
+        if P["meia"] > 0.5:
+            _meia_mini(k, 120, -240, 1.0, 2.6)
+        g = max(0.0, min(1.0, P["gaveta"]))
+        if g > 0.02:                                                                                # a gaveta de cima aberta
+            dy = 70 * g
+            box(k, -214, -470 + dy - 18, 214, -470 + dy + 130, dark(cor2, 0.75), r=12)              # fundo/lados
+            if P["carrinho"] > 0.5:
+                _item_grande(k, "carrinho", 20, -470 + dy + 30, 1.35)
+            box(k, -224, -470 + dy + 40, 224, -470 + dy + 150, cor2, r=12)                          # frente da gaveta
+            shape(k, ellipse_pts(0, -470 + dy + 95, 16, 16, 0, 14), "#FFD23F")
+
+
+PROPS.update({"brinquedo": Brinquedo, "comoda": Comoda})

@@ -150,6 +150,20 @@ def guardar(char, st, a):
                               (d, {**REST, "lean": 0.0, **expression("happy")}, "back")], dur=d, ex=1)
 
 
+@action("enfiar", "acting", "AGACHA e ENFIA o objeto debaixo da cama (Laurinha 43): abaixa com o braço lá embaixo, dá o "
+        "empurrão pra dentro, solta e levanta rindo. Mais legível que `guardar` (que é só um gesto curto).", {"dur": "s"})
+def enfiar(char, st, a):
+    d = max(1.0, _d(a, 1.3))
+    return ActionResult(keys=[(0.0, {}, "step"),
+                              (0.25, {"squash": 0.9, "body_y": 18, "lean": 0.22, "hand_n_x": 110, "hand_n_y": 115, "hand_n_bend": 0.2,
+                                      "hand_f_x": 55, "hand_f_y": 70, "hand_f_bend": -0.3, "mouth": "B", "brow_y": -0.3}, "inout"),
+                              (0.45, {"hand_n_x": 165, "hand_n_y": 120, "lean": 0.28}, "back"),          # o empurrão pra dentro
+                              (0.5, {"holding": "", "paw_n": 3}, "step"),
+                              (d * 0.72, {"squash": 0.92, "body_y": 14, "lean": 0.2}, "inout"),          # segura a pose agachada
+                              (d, {**REST, "squash": 1.0, "body_y": 0, "lean": 0.0, "brow_y": 0.0, **expression("joy")}, "back")],
+                        dur=d, ex=1)
+
+
 @action("por_mochila", "acting", "Põe a mochila nas costas (alças) e fica pronto.", {"dur": "s"})
 def por_mochila(char, st, a):
     d = _d(a, 1.0)

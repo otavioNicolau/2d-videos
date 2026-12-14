@@ -353,6 +353,21 @@ CHOREO: dict[str, tuple[float, list[tuple[float, dict]]]] = {
                "rot": 0.0, "body_x": 0, "body_y": 12, "head_tilt": 0.0, "foot_n_bend": 0.35, "foot_f_bend": 0.35}),
         (1.75, {"hand_n_x": -200, "hand_n_y": -175, "hand_n_bend": 0.6, "hand_f_x": 200, "hand_f_y": -175, "hand_f_bend": -0.6}),
     ]),
+    # Laurinha 43 "Arruma o Quarto!": ARRUMA, ARRUMA — pega e joga: uma mão ABAIXA e recolhe do lado dela (o joelho dobra
+    # e o corpo inclina pra lá) enquanto a outra JOGA pro alto por fora do ombro; troca a cada batida. As mãos ficam
+    # sempre do seu lado (nunca cruzam a barriga), pés no chão (movimento B)
+    "arruma": (2, [
+        (0.0, {"hand_n_x": -150, "hand_n_y": 95, "hand_n_bend": 0.3, "paw_n": 3, "hand_f_x": 165, "hand_f_y": -150,
+               "hand_f_bend": -0.5, "paw_f": 3, "rot": -0.08, "lean": -0.06, "body_x": -12, "body_y": 22, "head_tilt": 0.1,
+               "foot_n_bend": 0.45, "foot_f_bend": 0.2}),
+        (0.5, {"hand_n_x": -130, "hand_n_y": -10, "hand_f_x": 130, "hand_f_y": -10, "rot": 0.0, "lean": 0.0, "body_x": 0,
+               "body_y": 4, "head_tilt": 0.0, "foot_n_bend": 0.1, "foot_f_bend": 0.1}),
+        (1.0, {"hand_n_x": -165, "hand_n_y": -150, "hand_n_bend": 0.5, "hand_f_x": 150, "hand_f_y": 95, "hand_f_bend": -0.3,
+               "rot": 0.08, "lean": 0.06, "body_x": 12, "body_y": 22, "head_tilt": -0.1, "foot_n_bend": 0.2,
+               "foot_f_bend": 0.45}),
+        (1.5, {"hand_n_x": -130, "hand_n_y": -10, "hand_f_x": 130, "hand_f_y": -10, "rot": 0.0, "lean": 0.0, "body_x": 0,
+               "body_y": 4, "head_tilt": 0.0, "foot_n_bend": 0.1, "foot_f_bend": 0.1}),
+    ]),
     # Fofolucos 16 "Dança do Fantasminha!": FLUTUA, FLUTUA, LEVINHO — braços molinhos abertos pros lados fazendo ONDINHA
     # (um sobe enquanto o outro desce), o corpo BOIA (sobe e desce devagar) e balança de um lado pro outro, na ponta do pé
     "flutua": (4, [

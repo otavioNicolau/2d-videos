@@ -42,7 +42,7 @@ Já publicadas: 01 Zum Zum, Cheguei!, 02 Bate Palminha, 03 Sorriso Brilhante, 04
 | 13/07/2027 | 40 | Quente ou Frio? | Samba infantil | D | Laurinha |  |
 | 20/07/2027 | 41 | Isso é Flor? | Forró pé de serra | A | Luisinho |  |
 | 26/07/2027 | 42 | Segura, Papai! | Batida nova (suingueira) | R | Luisinho | **Dia dos Pais (08/08/2027)** |
-| 03/08/2027 | 43 | Dança da Minhoca | Forró piseiro | A | Luisinho |  |
+| 03/08/2027 | 43 | Arruma o Quarto! | Forró piseiro | A | Luisinho | tema trocado em 14/12/2026 (a Dança da Minhoca foi guardada: `_guardadas/danca_da_minhoca`) |
 | 10/08/2027 | 44 | Vovó Patinete | Latino infantil (reggaeton/suingueira) | R | Laurinha |  |
 | 17/08/2027 | 45 | Ovinho no Ninho | Sertanejo infantil (country) | F | Laurinha |  |
 | 24/08/2027 | 46 | Pescoço de Girafa | Xote | R | Luisinho |  |
